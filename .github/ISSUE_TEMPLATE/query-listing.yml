@@ -1,0 +1,32 @@
+name: Question a listed tool
+description: A listing is wrong, broken or shouldn't be here.
+title: "Listing query: "
+labels: ["listing query"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's the problem?
+      options:
+        - The link is broken or goes to the wrong place
+        - It isn't free any more
+        - The access label is wrong
+        - The description, creator or category is wrong
+        - It looks unsafe
+        - It's my tool and I'd like it changed or removed
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you saw, and a link if there is one. Please don't include passwords, keys or anything private, because issues are public.
+    validations:
+      required: true

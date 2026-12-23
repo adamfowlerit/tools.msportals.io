@@ -1,0 +1,62 @@
+name: Suggest a tool
+description: Tell us about a free tool that should be on the list.
+title: "New tool: "
+labels: ["new tool"]
+body:
+  - type: markdown
+    attributes:
+      value: The [FAQ](https://tools.msportals.io/faq.html) says what a tool needs to be listed. Only the first three boxes are required.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The tool's own page, not a blog post about it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two sentences, in your own words.
+    validations:
+      required: true
+  - type: dropdown
+    id: price
+    attributes:
+      label: Is it free?
+      options:
+        - Completely free
+        - Has a free level that doesn't expire, plus paid options
+        - Not sure
+  - type: dropdown
+    id: access
+    attributes:
+      label: What does it need?
+      multiple: true
+      options:
+        - Nothing, it works in the browser
+        - Pasting or typing in your data
+        - Signing in
+        - Installing or running it
+        - Permission to change things in a tenant
+        - Not sure
+  - type: input
+    id: source
+    attributes:
+      label: Source code, if it's public
+      placeholder: https://github.com/
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Did you make it?
+      description: Suggesting your own tool is fine.
+      options:
+        - "Yes"
+        - "No"

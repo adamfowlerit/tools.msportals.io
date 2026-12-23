@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A Microsoft portal is missing or wrong
+    url: https://github.com/adamfowlerit/msportals.io/issues/new/choose
+    about: Microsoft's own portals are listed on msportals.io, so report those there.
