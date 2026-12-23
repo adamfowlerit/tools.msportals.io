@@ -22,6 +22,7 @@ input[type=search]:focus, select:focus { border-color:var(--green); }
 .chip { font:inherit; font-size:13px; line-height:1.4; color:var(--text); background:var(--field); border:1px solid var(--line); border-radius:6px; padding:5px 10px; cursor:pointer; }
 .chip span { color:var(--dim); margin-left:6px; font-size:12px; }
 .chip:hover { border-color:var(--green); color:var(--green); }
+.chip:disabled { opacity:.45; cursor:default; border-color:var(--line); color:var(--text); }
 .chip[aria-pressed=true] { background:var(--green); border-color:var(--green); color:var(--on-green); }
 .chip[aria-pressed=true] span { color:inherit; }
 .selects { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px; }
