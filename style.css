@@ -56,7 +56,6 @@ nav a[aria-current] { color:var(--green); text-decoration:none; }
 .bundle { color:var(--note); font-size:12.5px; line-height:1.5; overflow-wrap:anywhere; }
 .bundle b { color:var(--text); }
 .bundle mark { background:var(--green); color:var(--on-green); padding:0 3px; border-radius:2px; }
-.foot { display:flex; flex-wrap:wrap; gap:4px 14px; }
 
 /* FAQ page */
 .faq > * { max-width:760px; }
