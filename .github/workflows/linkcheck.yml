@@ -33,6 +33,8 @@ jobs:
 
       - name: Check links
         id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python .github/scripts/check_links.py index.html report.md
 
       - name: Update the issue

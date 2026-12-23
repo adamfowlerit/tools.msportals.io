@@ -33,6 +33,7 @@ RETRY_WAIT = 20
 GITHUB_GAP = 0.7  # seconds between github.com requests, which it limits when they come too fast
 AGENT = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) '
          'Chrome/140.0 Safari/537.36')
+REPO = re.compile(r'https://github\.com/([\w.-]+)/([\w.-]+?)/?')
 SIGN_IN = ('login.', 'signin.', 'account.live.com', 'accounts.google.com')
 
 
@@ -103,10 +104,36 @@ def fetch(url):
         return 'unsure', (str(e) or type(e).__name__)[:120]
 
 
-def fetch_github(urls):
-    """Check github.com links one at a time, waiting whenever GitHub says to slow down."""
+def find_repos(urls):
+    """Look up plain repository links through the GitHub API, 100 at a time.
+
+    Return {url: result} for the ones the API answered for. The rest are left to be requested as pages.
+    """
+    token = os.environ.get('GH_TOKEN')
+    repos = [(u, m) for u in urls if (m := REPO.fullmatch(u))]
     results = {}
-    for url in urls:
+    for start in range(0, len(repos) if token else 0, 100):
+        batch = repos[start:start + 100]
+        fields = ' '.join(f'r{i}: repository(owner: "{m[1]}", name: "{m[2]}") {{ id }}'
+                          for i, (_, m) in enumerate(batch))
+        request = urllib.request.Request(
+            'https://api.github.com/graphql', json.dumps({'query': f'{{ {fields} }}'}).encode(),
+            {'Authorization': f'Bearer {token}', 'Content-Type': 'application/json', 'User-Agent': 'link-check'})
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                data = json.load(response).get('data') or {}
+        except (OSError, http.client.HTTPException, ValueError) as e:
+            print(f'GitHub lookup failed, so these are checked as pages: {e}')
+            continue
+        # A missing repository comes back empty, so its page is requested to confirm it is gone
+        results.update({u: ('ok', '') for i, (u, _) in enumerate(batch) if data.get(f'r{i}')})
+    return results
+
+
+def fetch_github(urls):
+    """Check github.com links, one at a time where the API can't, waiting when GitHub says to slow down."""
+    results = find_repos(urls)
+    for url in [u for u in urls if u not in results]:
         for _ in range(4):
             results[url] = fetch(url)
             if results[url][1] != 'HTTP 429':
