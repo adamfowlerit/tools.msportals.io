@@ -35,7 +35,7 @@ select.on { border-color:var(--green); color:var(--green); }
 
 #count { color:var(--green); font-size:13px; }
 #list { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap:10px; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:4px; padding:12px 14px; display:flex; flex-direction:column; gap:6px; min-width:0; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:4px; padding:12px 14px; display:flex; flex-direction:column; gap:6px; min-width:0; content-visibility:auto; contain-intrinsic-size:auto 200px; }
 .card:hover { border-color:var(--green); }
 .card h2 { margin:0; font-size:17px; font-weight:normal; }
 .card h2 a { color:var(--green); text-decoration:none; }
