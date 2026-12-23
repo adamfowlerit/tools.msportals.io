@@ -5,7 +5,7 @@ labels: ["new tool"]
 body:
   - type: markdown
     attributes:
-      value: The [FAQ](https://tools.msportals.io/faq.html) says what a tool needs to be listed. Only the first three boxes are required.
+      value: The [FAQ](https://tools.msportals.io/faq.html) says what a tool needs to be listed. PowerShell modules and toolkits are welcome, one-off scripts aren't. Only the first three boxes are required.
   - type: input
     id: name
     attributes:
