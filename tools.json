@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 1818,
+"count": 1943,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -159,6 +159,22 @@
 "sourceCode": "https://github.com/AaronMargosis/AaronLockerV2"
 },
 {
+"name": "Account Lockout and Management Tools",
+"url": "https://www.microsoft.com/en-us/download/details.aspx?id=18465",
+"description": "Find out why Active Directory accounts get locked out.",
+"products": [
+"Windows",
+"Security"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false
+},
+{
 "name": "ACME-ADCS Server",
 "url": "https://github.com/glatzert/ACME-Server-ADCS",
 "description": "Issue certificates automatically from your own Windows certificate authority.",
@@ -192,6 +208,22 @@
 "canChangeTenant": true,
 "notes": "Runs in your own Azure subscription.",
 "sourceCode": "https://github.com/polymind-inc/acmebot"
+},
+{
+"name": "ACR-SyncTool",
+"url": "https://github.com/IvanJosipovic/ACR-SyncTool",
+"description": "Copy public container images to Azure Container Registry.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Ivan Josipovic"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/IvanJosipovic/ACR-SyncTool"
 },
 {
 "name": "Action1",
@@ -334,6 +366,23 @@
 "sourceCode": "https://github.com/canix1/ADACLScanner"
 },
 {
+"name": "AD Just-in-Time Management",
+"url": "https://github.com/dakhama-mehdi/AD-Just-In-Time-Management",
+"description": "Give admins time-limited Active Directory rights.",
+"products": [
+"Windows",
+"Security"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Dakhama Mehdi"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dakhama-mehdi/AD-Just-In-Time-Management"
+},
+{
 "name": "AD Manager",
 "url": "https://github.com/karanikn/AD_Manager",
 "description": "Manage Active Directory, DNS, DHCP and shares from one window.",
@@ -455,6 +504,23 @@
 "sourceCode": "https://github.com/VikrantSingh01/adaptive-cards-mcp"
 },
 {
+"name": "ADAtlas",
+"url": "https://github.com/SanthoshSivarajan/ADAtlas",
+"description": "Draw an interactive map of an Active Directory forest.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/ADAtlas"
+},
+{
 "name": "ADAudit",
 "url": "https://www.powershellgallery.com/packages/ADAudit",
 "description": "Record and test the state of Active Directory.",
@@ -471,6 +537,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/markwragg/Test-ActiveDirectory"
+},
+{
+"name": "ADCanvas",
+"url": "https://github.com/SanthoshSivarajan/ADCanvas",
+"description": "Create an HTML report on a whole Active Directory forest.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/ADCanvas"
 },
 {
 "name": "ADCSTools",
@@ -590,6 +673,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Callidus2000/ADGraph"
+},
+{
+"name": "ADHunt",
+"url": "https://github.com/cisagov/ADHunt",
+"description": "Find weak spots and misconfigurations in Active Directory.",
+"products": [
+"Security",
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"CISA"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/cisagov/ADHunt"
 },
 {
 "name": "Adjutant",
@@ -915,6 +1015,23 @@
 "canChangeTenant": false,
 "notes": "Runs on your own server.",
 "sourceCode": "https://github.com/ffquintella/adrapi"
+},
+{
+"name": "ADReportingTools",
+"url": "https://github.com/jdhitsolutions/ADReportingTools",
+"description": "Report on Active Directory users, groups and domains.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Jeff Hicks"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/jdhitsolutions/ADReportingTools"
 },
 {
 "name": "ADSec",
@@ -1436,6 +1553,22 @@
 "sourceCode": "https://github.com/ALM4Dataverse/ALM4Dataverse"
 },
 {
+"name": "almops",
+"url": "https://github.com/devpro/almops",
+"description": "Work with Azure DevOps builds and projects from the command line.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"devpro"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/devpro/almops"
+},
+{
 "name": "AlpineWSL",
 "url": "https://github.com/yuk7/AlpineWSL",
 "description": "Run Alpine Linux on WSL.",
@@ -1548,6 +1681,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "notes": "Asks for a client secret or certificate. For testing only; rotate the secret afterwards."
+},
+{
+"name": "APIOps CLI",
+"url": "https://github.com/Azure/apiops-cli",
+"description": "Save Azure API Management settings as files and deploy them.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Azure/apiops-cli"
 },
 {
 "name": "App Control Policy Wizard",
@@ -1696,6 +1845,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/griffin31-public/argus"
+},
+{
+"name": "ARI for .NET",
+"url": "https://github.com/devlead/ARI",
+"description": "Document your Azure resources as Markdown files.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Mattias Karlsson"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/devlead/ARI"
 },
 {
 "name": "Ark Format for PowerShell",
@@ -2297,6 +2462,22 @@
 "sourceCode": "https://github.com/ugurkocde/awesomeintune"
 },
 {
+"name": "aws-azure-login",
+"url": "https://github.com/aws-azure-login/aws-azure-login",
+"description": "Sign in to the AWS command line with your Entra account.",
+"products": [
+"Entra"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"aws-azure-login"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/aws-azure-login/aws-azure-login"
+},
+{
 "name": "Axial SQL Tools",
 "url": "https://github.com/Axial-SQL/AxialSqlTools",
 "description": "Add productivity features to SQL Server Management Studio.",
@@ -2496,6 +2677,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/ankitbko/vscode-pull-request-azdo"
+},
+{
+"name": "azdo-cli",
+"url": "https://github.com/alkampfergit/azdo-cli",
+"description": "Read and update Azure DevOps work items in the terminal.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"alkampfergit"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/alkampfergit/azdo-cli"
 },
 {
 "name": "azdo-kube-operator",
@@ -2711,6 +2908,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/aristosvo/aztfmove"
+},
+{
+"name": "aztft",
+"url": "https://github.com/magodo/aztft",
+"description": "Find the Terraform resource type for an Azure resource ID.",
+"products": [
+"Azure",
+"Terraform"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"magodo"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/magodo/aztft"
 },
 {
 "name": "Azure AI Speech Toolkit",
@@ -3589,6 +3803,25 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/cmb211087/azure-diagrams-skill"
+},
+{
+"name": "Azure Estate Viewer",
+"url": "https://github.com/cloudwithusamah/AEV",
+"description": "See Microsoft 365, Entra, Intune and Azure in one window.",
+"products": [
+"Azure",
+"Entra",
+"Intune",
+"Microsoft 365"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"cloudwithusamah"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/cloudwithusamah/AEV"
 },
 {
 "name": "Azure Export for Terraform",
@@ -5493,6 +5726,40 @@
 "notes": "Proof of concept."
 },
 {
+"name": "BlobHunter",
+"url": "https://github.com/cyberark/BlobHunter",
+"description": "Find Azure storage containers that are open to the public.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"CyberArk"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/cyberark/BlobHunter"
+},
+{
+"name": "Blobify",
+"url": "https://github.com/devlead/Blobify",
+"description": "Move files from a local folder to Azure Blob Storage.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Mattias Karlsson"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "Moves files, so they leave the local folder.",
+"sourceCode": "https://github.com/devlead/Blobify"
+},
+{
 "name": "BlobLens",
 "url": "https://github.com/haseeb-140/bloblens",
 "description": "Search inside documents kept in Azure Blob Storage.",
@@ -6025,6 +6292,22 @@
 "freeTier": "Monitoring and alerts are free. Undoing changes needs a paid product"
 },
 {
+"name": "CBSEnum",
+"url": "https://github.com/himselfv/CBSEnum",
+"description": "View and remove Windows component packages.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"himselfv"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/himselfv/CBSEnum"
+},
+{
 "name": "cert-manager Key Vault Sync",
 "url": "https://github.com/rdvansloten/cert-manager-key-vault-sync",
 "description": "Copy Kubernetes certificates to Azure Key Vault.",
@@ -6383,6 +6666,56 @@
 "sourceCode": "https://github.com/pnp/cli-microsoft365-mcp-server"
 },
 {
+"name": "ClickPaste",
+"url": "https://github.com/Collective-Software/ClickPaste",
+"description": "Type the clipboard into consoles and remote windows that block pasting.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Collective Software"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Collective-Software/ClickPaste"
+},
+{
+"name": "Client Center for Configuration Manager",
+"url": "https://github.com/rzander/sccmclictr",
+"description": "Troubleshoot the Configuration Manager client on remote PCs.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Roger Zander"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/rzander/sccmclictr"
+},
+{
+"name": "ClientInspector",
+"url": "https://github.com/KnudsenMorten/ClientInspectorV2",
+"description": "Collect Windows client health and security data into Log Analytics.",
+"products": [
+"Azure",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Morten Knudsen"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/KnudsenMorten/ClientInspectorV2"
+},
+{
 "name": "Cloud Custodian",
 "url": "https://github.com/cloud-custodian/cloud-custodian",
 "description": "Write rules that find and fix risky or wasteful cloud resources.",
@@ -6714,6 +7047,23 @@
 "sourceCode": "https://github.com/colindembovsky/cols-agent-tasks"
 },
 {
+"name": "Collect-MemoryDump",
+"url": "https://github.com/LETHAL-FORENSICS/Collect-MemoryDump",
+"description": "Capture memory from a live Windows PC as evidence.",
+"products": [
+"Security",
+"Windows"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"LETHAL FORENSICS"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/LETHAL-FORENSICS/Collect-MemoryDump"
+},
+{
 "name": "CollectSFData",
 "url": "https://github.com/microsoft/CollectServiceFabricData",
 "description": "Download Service Fabric logs for troubleshooting.",
@@ -6911,6 +7261,24 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
+},
+{
+"name": "ConfigureDefender",
+"url": "https://github.com/AndyFul/ConfigureDefender",
+"description": "View and change Microsoft Defender Antivirus settings on one PC.",
+"products": [
+"Windows",
+"Defender",
+"Security"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"AndyFul"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/AndyFul/ConfigureDefender"
 },
 {
 "name": "Connect-365",
@@ -7321,6 +7689,22 @@
 "canChangeTenant": true
 },
 {
+"name": "CRM Power Pane",
+"url": "https://github.com/onurmenal/crm-power-pane",
+"description": "Add shortcuts and form tools to Dynamics 365 in the browser.",
+"products": [
+"Dynamics 365"
+],
+"type": "Browser extension",
+"access": "Install or run it",
+"madeBy": [
+"Onur Menal"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/onurmenal/crm-power-pane"
+},
+{
 "name": "CrossBusExplorer",
 "url": "https://github.com/Carael/CrossBusExplorer",
 "description": "Browse and manage Azure Service Bus on any computer.",
@@ -7451,6 +7835,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/abhishek-t-67/D365EnvironmentComparison"
+},
+{
+"name": "D365 F&O MCP Server",
+"url": "https://github.com/dynamics365ninja/d365fo-mcp-server",
+"description": "Give an AI assistant your finance and operations classes, tables and forms.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"dynamics365ninja"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dynamics365ninja/d365fo-mcp-server"
 },
 {
 "name": "D365 Finance and Operations MCP",
@@ -8078,6 +8480,23 @@
 "canChangeTenant": false
 },
 {
+"name": "dbaclone",
+"url": "https://github.com/dataplat/dbaclone",
+"description": "Make small, quick copies of SQL Server databases for testing.",
+"products": [
+"SQL Server",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"dataplat"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dataplat/dbaclone"
+},
+{
 "name": "dbatools",
 "url": "https://dbatools.io/",
 "description": "Migrate, back up, test and manage SQL Server from PowerShell.",
@@ -8231,6 +8650,25 @@
 "sourceCode": "https://github.com/dbt-msft/dbt-sqlserver"
 },
 {
+"name": "DCToolbox",
+"url": "https://github.com/DanielChronlund/DCToolbox",
+"description": "PowerShell tools for Entra, Conditional Access and Microsoft 365 security.",
+"products": [
+"Entra",
+"Security",
+"Microsoft 365",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Daniel Chronlund"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/DanielChronlund/DCToolbox"
+},
+{
 "name": "DebianDC",
 "url": "https://github.com/eesmer/DebianDC",
 "description": "Run an Active Directory domain controller on Debian with a graphical interface.",
@@ -8329,6 +8767,24 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
+},
+{
+"name": "DelegationCanvas",
+"url": "https://github.com/SanthoshSivarajan/DelegationCanvas",
+"description": "Report on who has which permissions in Active Directory.",
+"products": [
+"Windows",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/DelegationCanvas"
 },
 {
 "name": "DeltaPulse",
@@ -8653,6 +9109,23 @@
 "sourceCode": "https://github.com/LasCC/DFIRHub"
 },
 {
+"name": "DFIR ORC",
+"url": "https://github.com/DFIR-ORC/dfir-orc",
+"description": "Collect forensic evidence from Windows at scale.",
+"products": [
+"Security",
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"ANSSI"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/DFIR-ORC/dfir-orc"
+},
+{
 "name": "DFIRWS",
 "url": "https://github.com/reuteras/dfirws",
 "description": "Investigate suspicious files inside Windows Sandbox.",
@@ -8884,6 +9357,38 @@
 "sourceCode": "https://github.com/alt3/Docusaurus.Powershell"
 },
 {
+"name": "dotnet-appsettings",
+"url": "https://github.com/NetLah/dotnet-appsettings",
+"description": "Turn appsettings.json files into Azure App Service settings.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"NetLah"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/NetLah/dotnet-appsettings"
+},
+{
+"name": "dotnet-sqltest",
+"url": "https://github.com/cagrin/dotnet-sqltest",
+"description": "Run tSQLt database tests in a temporary SQL Server container.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"cagrin"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/cagrin/dotnet-sqltest"
+},
+{
 "name": "DPI",
 "url": "https://github.com/devlead/DPI",
 "description": "List a project's dependencies and send them to Azure Monitor.",
@@ -8900,6 +9405,22 @@
 "sourceCode": "https://github.com/devlead/DPI"
 },
 {
+"name": "Dredge",
+"url": "https://github.com/mthalman/dredge",
+"description": "Inspect container images and registries, including Azure Container Registry.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"mthalman"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/mthalman/dredge"
+},
+{
 "name": "DriveDeck",
 "url": "https://github.com/sweatshopking/DriveDeck",
 "description": "Use OneDrive on Linux.",
@@ -8914,6 +9435,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/sweatshopking/DriveDeck"
+},
+{
+"name": "Driver Store Explorer",
+"url": "https://github.com/lostindark/DriverStoreExplorer",
+"description": "View, add and remove drivers in the Windows driver store.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"lostindark"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/lostindark/DriverStoreExplorer"
 },
 {
 "name": "Driver Store Manager",
@@ -9311,6 +9848,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Simsen/Edge-Favorit-Builder"
+},
+{
+"name": "Edit",
+"url": "https://github.com/microsoft/edit",
+"description": "Edit text files in the terminal.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/microsoft/edit"
 },
 {
 "name": "EF Core Power Tools",
@@ -9806,6 +10359,22 @@
 "sourceCode": "https://github.com/darrenjrobinson/EntraProvisionOnDemand"
 },
 {
+"name": "Entra Registration Campaign Simulator",
+"url": "https://nudge.janbakker.tech/",
+"description": "Check whether a user would be prompted to register a sign-in method.",
+"products": [
+"Entra",
+"Security"
+],
+"type": "Web",
+"access": "No access or data needed",
+"madeBy": [
+"Jan Bakker"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false
+},
+{
 "name": "Entra RoleLens",
 "url": "https://entrarolelens.aboutcloud.io/",
 "description": "Describe an admin task and find the smallest Entra role that can do it.",
@@ -9957,6 +10526,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/fortytwoservices/powershell-module-entraidaccesstoken"
+},
+{
+"name": "EntraIDCanvas",
+"url": "https://github.com/SanthoshSivarajan/EntraIDCanvas",
+"description": "Create an HTML report on an Entra tenant.",
+"products": [
+"Entra",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/EntraIDCanvas"
 },
 {
 "name": "EntraMap",
@@ -10326,6 +10912,22 @@
 "canChangeTenant": false,
 "notes": "Needs Everything to be installed.",
 "sourceCode": "https://github.com/srwi/EverythingToolbar"
+},
+{
+"name": "Evolve",
+"url": "https://github.com/lecaillon/Evolve",
+"description": "Apply SQL scripts to a database in order, and track them.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Philippe Lécaillon"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/lecaillon/Evolve"
 },
 {
 "name": "EWS AppID Lookup",
@@ -11150,6 +11752,24 @@
 "sourceCode": "https://github.com/20000419/fauxnix"
 },
 {
+"name": "Feature Update Controller",
+"url": "https://github.com/MSEndpointMgr/FeatureUpdateController",
+"description": "Control and customise Windows upgrades on Intune devices.",
+"products": [
+"Intune",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"MSEndpointMgr"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/MSEndpointMgr/FeatureUpdateController"
+},
+{
 "name": "Fedora Remix for WSL",
 "url": "https://github.com/WhitewaterFoundry/Fedora-Remix-for-WSL",
 "description": "Run a version of Fedora tuned for WSL.",
@@ -11360,6 +11980,23 @@
 "sourceCode": "https://github.com/files-community/Files"
 },
 {
+"name": "Find-OpenFile",
+"url": "https://github.com/ironmansoftware/findopenfiles",
+"description": "Find which process has a file open.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Ironman Software"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/ironmansoftware/findopenfiles"
+},
+{
 "name": "FinOps toolkit",
 "url": "https://microsoft.github.io/finops-toolkit/",
 "description": "Reports, workbooks and automation for understanding and cutting Azure costs.",
@@ -11482,6 +12119,40 @@
 "canChangeTenant": false,
 "notes": "Runs inside XrmToolBox.",
 "sourceCode": "https://github.com/DynamicsNinja/FlowExecutionHistory"
+},
+{
+"name": "FlowForger",
+"url": "https://github.com/TomDam/FlowForger",
+"description": "Write Power Automate and Logic Apps flows in TypeScript.",
+"products": [
+"Power Platform",
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"TomDam"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/TomDam/FlowForger"
+},
+{
+"name": "Flowline",
+"url": "https://github.com/RemyDuijkeren/Flowline",
+"description": "Manage Dataverse solutions with Git from the command line.",
+"products": [
+"Power Platform",
+"Dynamics 365"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"RemyDuijkeren"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/RemyDuijkeren/Flowline"
 },
 {
 "name": "Fluent Store",
@@ -11698,6 +12369,24 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "Get-WindowsAutopilotInfo Community",
+"url": "https://github.com/andrew-s-taylor/WindowsAutopilotInfo",
+"description": "Collect Autopilot hardware hashes and import devices.",
+"products": [
+"Intune",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"andrew-s-taylor"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/andrew-s-taylor/WindowsAutopilotInfo"
 },
 {
 "name": "GetCert2",
@@ -12132,6 +12821,24 @@
 "sourceCode": "https://github.com/OpenAdminOS/greybeard"
 },
 {
+"name": "Group Membership Management",
+"url": "https://github.com/microsoftgraph/group-membership-management",
+"description": "Keep Entra group members in step with other groups and data.",
+"products": [
+"Entra",
+"Azure"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Runs in your own Azure subscription, which has a cost.",
+"sourceCode": "https://github.com/microsoftgraph/group-membership-management"
+},
+{
 "name": "Group Policy Search",
 "url": "https://gpsearch.azurewebsites.net/",
 "description": "Search Group Policy settings.",
@@ -12163,6 +12870,41 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/michaelmsonne/GSAClientDiagnosticsToolkit"
+},
+{
+"name": "GSA Policy Workbench",
+"url": "https://github.com/microsoft/GSA-Policy-Workbench",
+"description": "See all Global Secure Access policies and rules in one table.",
+"products": [
+"Entra",
+"Security"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "You run it yourself. Read-only.",
+"sourceCode": "https://github.com/microsoft/GSA-Policy-Workbench"
+},
+{
+"name": "gsudo",
+"url": "https://github.com/gerardog/gsudo",
+"description": "Run a command as administrator from your current console.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"gerardog"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/gerardog/gsudo"
 },
 {
 "name": "Guerrilla",
@@ -12253,6 +12995,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/xGreeny/hardening-lens"
+},
+{
+"name": "HardeningAuditor",
+"url": "https://github.com/cottinghamd/HardeningAuditor",
+"description": "Compare Windows and Office with Australian Cyber Security Centre hardening guides.",
+"products": [
+"Security",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"cottinghamd"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/cottinghamd/HardeningAuditor"
 },
 {
 "name": "HardeningKitty",
@@ -12470,6 +13230,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/HorizunGroup/horizun-pbi-mcp"
+},
+{
+"name": "HostBadger",
+"url": "https://github.com/G4bri-3l3/HostBadger",
+"description": "Check and fix Windows hardening settings.",
+"products": [
+"Windows",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"G4bri-3l3"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/G4bri-3l3/HostBadger"
 },
 {
 "name": "HTML Content for Power BI",
@@ -12707,6 +13485,23 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "Icinga PowerShell Framework",
+"url": "https://github.com/Icinga/icinga-powershell-framework",
+"description": "Monitor Windows servers with Icinga.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Icinga"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Icinga/icinga-powershell-framework"
 },
 {
 "name": "Identity Atlas",
@@ -12957,6 +13752,24 @@
 "notes": "Says nothing you paste is uploaded or stored."
 },
 {
+"name": "Incident Response PowerShell",
+"url": "https://github.com/Bert-JanP/Incident-Response-Powershell",
+"description": "Collect evidence from Windows devices during an incident.",
+"products": [
+"Security",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Bert-Jan Pals"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Bert-JanP/Incident-Response-Powershell"
+},
+{
 "name": "Infracost",
 "url": "https://github.com/infracost/infracost",
 "description": "Estimate the cost of a change before applying it.",
@@ -13073,6 +13886,24 @@
 "sourceCode": "https://github.com/farag2/Install-Office"
 },
 {
+"name": "Install-Exchange15",
+"url": "https://github.com/michelderooij/Install-Exchange15",
+"description": "Install Exchange Server and its prerequisites unattended.",
+"products": [
+"Exchange",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Michel de Rooij"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/michelderooij/Install-Exchange15"
+},
+{
 "name": "InstallerClean",
 "url": "https://github.com/no-faff/InstallerClean",
 "description": "Free up space by removing leftover Windows installer files.",
@@ -13172,6 +14003,41 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/JayRHa/intune-app-creator"
+},
+{
+"name": "Intune App Deploy",
+"url": "https://github.com/tabs-not-spaces/Intune-App-Deploy",
+"description": "Package Win32 apps and deploy them to Intune from VS Code.",
+"products": [
+"Intune",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"tabs-not-spaces"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/tabs-not-spaces/Intune-App-Deploy"
+},
+{
+"name": "Intune App Factory",
+"url": "https://github.com/MSEndpointMgr/IntuneAppFactory",
+"description": "Package and publish Win32 apps to Intune from an Azure DevOps pipeline.",
+"products": [
+"Intune",
+"Azure",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"MSEndpointMgr"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/MSEndpointMgr/IntuneAppFactory"
 },
 {
 "name": "Intune App Wrapping Tool for iOS",
@@ -13507,6 +14373,24 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "Intune Firewall Migration",
+"url": "https://github.com/ennnbeee/IntuneFirewallMigration",
+"description": "Move Windows firewall rules from Group Policy to Intune.",
+"products": [
+"Intune",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Nick Benton"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/ennnbeee/IntuneFirewallMigration"
 },
 {
 "name": "Intune Guardian",
@@ -13985,6 +14869,23 @@
 "canChangeTenant": true
 },
 {
+"name": "IntuneCanvas",
+"url": "https://github.com/SanthoshSivarajan/IntuneCanvas",
+"description": "Create an HTML report on an Intune tenant.",
+"products": [
+"Intune",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/IntuneCanvas"
+},
+{
 "name": "IntuneCD",
 "url": "https://github.com/almenscorner/IntuneCD",
 "description": "Back up Intune configuration and deliver changes from source control.",
@@ -14086,6 +14987,24 @@
 "notes": "JSON import works without signing in."
 },
 {
+"name": "IntuneEndpointTools",
+"url": "https://github.com/djust270/IntuneEndpointTools",
+"description": "Diagnose Intune management on Windows devices.",
+"products": [
+"Intune",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"djust270"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/djust270/IntuneEndpointTools"
+},
+{
 "name": "IntuneGet",
 "url": "https://www.intuneget.com/",
 "description": "Deploy Winget apps to Intune.",
@@ -14154,6 +15073,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/gilburns/IntuneLogWatch"
+},
+{
+"name": "IntuneMacODC",
+"url": "https://github.com/markstan/IntuneMacODC",
+"description": "Collect logs from Macs managed by Intune.",
+"products": [
+"Intune",
+"Apple"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Mark Stanfill"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/markstan/IntuneMacODC"
 },
 {
 "name": "IntuneManagement",
@@ -14443,6 +15379,22 @@
 "sourceCode": "https://github.com/imabdk/intunewin-contextprep"
 },
 {
+"name": "Invoke-Build",
+"url": "https://github.com/nightroman/Invoke-Build",
+"description": "Run build and test tasks written in PowerShell.",
+"products": [
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"nightroman"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/nightroman/Invoke-Build"
+},
+{
 "name": "Invoke-DQVTesting",
 "url": "https://www.powershellgallery.com/packages/Invoke-DQVTesting",
 "description": "Run automated tests on Power BI models.",
@@ -14720,6 +15672,42 @@
 ]
 },
 {
+"name": "Jsign",
+"url": "https://github.com/ebourg/jsign",
+"description": "Sign Windows files and scripts from any system, including with Azure Key Vault.",
+"products": [
+"Windows",
+"Security",
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"ebourg"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/ebourg/jsign"
+},
+{
+"name": "JUMP-IN",
+"url": "https://github.com/pathaksomesh06/JUMP-IN",
+"description": "Move Macs from another management service to Intune.",
+"products": [
+"Intune",
+"Apple"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Somesh Pathak"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Archived, so it no longer gets updates.",
+"sourceCode": "https://github.com/pathaksomesh06/JUMP-IN"
+},
+{
 "name": "Jupyter Notebook for Azure DevOps",
 "url": "https://marketplace.visualstudio.com/items?itemName=ms-air-aiagility.ipynb-renderer",
 "description": "View notebook files in Azure DevOps.",
@@ -14749,6 +15737,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/kartas39/k1drive"
+},
+{
+"name": "Kansa",
+"url": "https://github.com/davehull/Kansa",
+"description": "Collect incident response data from many Windows PCs at once.",
+"products": [
+"Security",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Dave Hull"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/davehull/Kansa"
 },
 {
 "name": "Kaplan",
@@ -15184,6 +16190,23 @@
 "sourceCode": "https://github.com/DesktopECHO/kWSL"
 },
 {
+"name": "LabBuilder",
+"url": "https://github.com/PlagueHO/LabBuilder",
+"description": "Build a Hyper-V lab from a configuration file.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Daniel Scott-Raynsford"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/PlagueHO/LabBuilder"
+},
+{
 "name": "Label Decision Builder",
 "url": "https://www.tiagoscarvalho.com/security-compliance/sensitivity-labels-decision-builder-2026",
 "description": "Work through sensitivity label choices.",
@@ -15278,6 +16301,24 @@
 "sourceCode": "https://github.com/schorschii/LAPS4LINUX"
 },
 {
+"name": "LAPSLens",
+"url": "https://github.com/joshua-d-miller/LAPSLens",
+"description": "Look up LAPS passwords from a Mac.",
+"products": [
+"Security",
+"Apple",
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Joshua D. Miller"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/joshua-d-miller/LAPSLens"
+},
+{
 "name": "Layer8",
 "url": "https://github.com/JBoogieman/layer8",
 "description": "Adds right-click checks and fixes to the Configuration Manager console.",
@@ -15325,6 +16366,21 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/PejmanNik/lazvard-message"
+},
+{
+"name": "LDAP Admin",
+"url": "https://www.ldapadmin.org/",
+"description": "Browse, search and edit LDAP directories.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"LDAP Admin"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false
 },
 {
 "name": "LDAP-wrapper for Entra ID",
@@ -15578,6 +16634,23 @@
 "sourceCode": "https://github.com/lithnet/access-manager"
 },
 {
+"name": "Lithnet AutoSync",
+"url": "https://github.com/lithnet/miis-autosync",
+"description": "Run Microsoft Identity Manager sync jobs automatically.",
+"products": [
+"Windows",
+"Entra"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Lithnet"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/lithnet/miis-autosync"
+},
+{
 "name": "Lithnet Idle Logoff",
 "url": "https://github.com/lithnet/idle-logoff",
 "description": "Log off, restart or shut down idle Windows sessions using Group Policy.",
@@ -15592,6 +16665,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/lithnet/idle-logoff"
+},
+{
+"name": "Lithnet MIIS PowerShell",
+"url": "https://github.com/lithnet/miis-powershell",
+"description": "Manage the Microsoft Identity Manager sync service with PowerShell.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Lithnet"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/lithnet/miis-powershell"
 },
 {
 "name": "Lithnet Password Protection",
@@ -15764,6 +16854,23 @@
 "sourceCode": "https://github.com/JPCERTCC/LogonTracer"
 },
 {
+"name": "logsieve",
+"url": "https://github.com/abbasi26/logsieve",
+"description": "Read ConfigMgr, Intune and Windows logs on one timeline.",
+"products": [
+"Intune",
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"abbasi26"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/abbasi26/logsieve"
+},
+{
 "name": "LogVice",
 "url": "https://github.com/Baldissera88/LogVice",
 "description": "Read Configuration Manager, Intune and Windows logs in a CMTrace-style viewer.",
@@ -15814,6 +16921,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/nagyesta/lowkey-vault"
+},
+{
+"name": "LSUClient",
+"url": "https://github.com/jantari/LSUClient",
+"description": "Update drivers, BIOS and firmware on Lenovo PCs with PowerShell.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"jantari"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/jantari/LSUClient"
 },
 {
 "name": "M365 Archive",
@@ -16359,6 +17483,40 @@
 "sourceCode": "https://github.com/pfstr/MailHeaderAnalyzer"
 },
 {
+"name": "Mailozaurr",
+"url": "https://github.com/EvotecIT/Mailozaurr",
+"description": "Send and read email from PowerShell with SMTP, IMAP or Graph.",
+"products": [
+"PowerShell",
+"Exchange"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Evotec"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/EvotecIT/Mailozaurr"
+},
+{
+"name": "Managed Identity Graph Permissions Manager",
+"url": "https://managedidentity.tech/",
+"description": "Give managed identities Microsoft Graph permissions.",
+"products": [
+"Azure",
+"Entra"
+],
+"type": "Web",
+"access": "Needs a sign-in",
+"madeBy": [
+"Jan Bakker"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "You paste an access token. The site says it stays in your browser."
+},
+{
 "name": "ManageEngine Free Windows Admin Tools",
 "url": "https://www.manageengine.com/au/products/free-windows-tools/",
 "description": "Remote control, inventory and everyday admin jobs for Windows computers.",
@@ -16640,6 +17798,24 @@
 "sourceCode": "https://github.com/ArthurJDurand/MDT-Zero-Touch-Deployment"
 },
 {
+"name": "Meerkat",
+"url": "https://github.com/TonyPhipps/Meerkat",
+"description": "Collect security data from Windows devices without an agent.",
+"products": [
+"Security",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Tony Phipps"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/TonyPhipps/Meerkat"
+},
+{
 "name": "MEM Patching Optimizer",
 "url": "https://patchmypc.com/product/#free-tools",
 "description": "Tune Configuration Manager and WSUS for software updates.",
@@ -16670,6 +17846,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Ceiridge/WinFsp-MemFs-Extended"
+},
+{
+"name": "MemProcFS-Analyzer",
+"url": "https://github.com/LETHAL-FORENSICS/MemProcFS-Analyzer",
+"description": "Analyse Windows memory dumps during an investigation.",
+"products": [
+"Security",
+"Windows"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"LETHAL FORENSICS"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/LETHAL-FORENSICS/MemProcFS-Analyzer"
 },
 {
 "name": "Mermaid to Dataverse Converter",
@@ -16720,6 +17913,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/iMeshall/MeshalBox"
+},
+{
+"name": "MeshCentral",
+"url": "https://github.com/Ylianst/MeshCentral",
+"description": "Manage and remote control Windows PCs and servers from your own server.",
+"products": [
+"Windows"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Ylianst"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own server.",
+"sourceCode": "https://github.com/Ylianst/MeshCentral"
 },
 {
 "name": "Message Center Agent Skill",
@@ -17330,6 +18540,23 @@
 "sourceCode": "https://github.com/merill/msgraph"
 },
 {
+"name": "Microsoft Graph Console GUI Search",
+"url": "https://github.com/jorgeasaurus/MgConsoleGuiGraphSearch",
+"description": "Search Microsoft 365 with Graph from the terminal.",
+"products": [
+"Microsoft 365",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"jorgeasaurus"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/jorgeasaurus/MgConsoleGuiGraphSearch"
+},
+{
 "name": "Microsoft Graph Contact Sync",
 "url": "https://github.com/grahamr975/EWS-Office365-Contact-Sync",
 "description": "Put your company directory into everyone's Outlook contacts.",
@@ -17856,6 +19083,23 @@
 "sourceCode": "https://github.com/deminimis/minimalfirewall"
 },
 {
+"name": "MISA",
+"url": "https://github.com/pathaksomesh06/MISA",
+"description": "Troubleshoot Intune management on a Mac.",
+"products": [
+"Intune",
+"Apple"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Somesh Pathak"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/pathaksomesh06/MISA"
+},
+{
 "name": "Model Alchemist",
 "url": "https://github.com/goreckir/model_alchemist",
 "description": "Compare Power BI models and deploy only the changes you pick.",
@@ -17870,6 +19114,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/goreckir/model_alchemist"
+},
+{
+"name": "Modern Active Directory",
+"url": "https://github.com/dakhama-mehdi/Modern_ActiveDirectory",
+"description": "Create an interactive HTML report on Active Directory.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Dakhama Mehdi"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dakhama-mehdi/Modern_ActiveDirectory"
 },
 {
 "name": "ModuleTools",
@@ -18145,6 +19406,24 @@
 "sourceCode": "https://github.com/vadyaravadim/msi-mode-utility"
 },
 {
+"name": "MSIdentityTools",
+"url": "https://github.com/AzureAD/MSIdentityTools",
+"description": "Extra PowerShell commands for Entra ID, such as decoding tokens.",
+"products": [
+"Entra",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Archived, so it no longer gets updates.",
+"sourceCode": "https://github.com/AzureAD/MSIdentityTools"
+},
+{
 "name": "MSIX Hero",
 "url": "https://msixhero.net/",
 "description": "Inspect, edit, sign and manage MSIX packages.",
@@ -18310,6 +19589,24 @@
 "sourceCode": "https://github.com/microsoft/vscode-mssql"
 },
 {
+"name": "MSSQL MCP Reader",
+"url": "https://github.com/ConnorBritain/mssql-mcp-reader",
+"description": "Let an AI assistant read SQL Server without changing data.",
+"products": [
+"SQL Server",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"ConnorBritain"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/ConnorBritain/mssql-mcp-reader"
+},
+{
 "name": "MSSQL MCP server (Richard Han)",
 "url": "https://github.com/RichardHan/mssql_mcp_server",
 "description": "Let an AI assistant query a SQL Server database.",
@@ -18326,6 +19623,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/RichardHan/mssql_mcp_server"
+},
+{
+"name": "mssql-mcp",
+"url": "https://github.com/codegiveness/mssql-mcp",
+"description": "Let an AI assistant query SQL Server with safety checks.",
+"products": [
+"SQL Server",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"codegiveness"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/codegiveness/mssql-mcp"
 },
 {
 "name": "mssql.nvim",
@@ -18389,6 +19704,22 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "multi-pwsh",
+"url": "https://github.com/Devolutions/multi-pwsh",
+"description": "Install and switch between several PowerShell versions.",
+"products": [
+"PowerShell"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Devolutions"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Devolutions/multi-pwsh"
 },
 {
 "name": "MultiOS-USB",
@@ -18613,6 +19944,24 @@
 "canChangeTenant": false,
 "notes": "Installs as a WordPress plugin.",
 "sourceCode": "https://github.com/NeosIT/active-directory-integration2"
+},
+{
+"name": "NHICanvas",
+"url": "https://github.com/SanthoshSivarajan/NHICanvas",
+"description": "List service accounts and app identities in Active Directory and Entra.",
+"products": [
+"Entra",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/NHICanvas"
 },
 {
 "name": "NirSoft utilities",
@@ -19034,6 +20383,39 @@
 "canChangeTenant": false
 },
 {
+"name": "NuGet Package Explorer",
+"url": "https://github.com/NuGetPackageExplorer/NuGetPackageExplorer",
+"description": "Open and inspect NuGet packages.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"NuGetPackageExplorer"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/NuGetPackageExplorer/NuGetPackageExplorer"
+},
+{
+"name": "NuGetKeyVaultSignTool",
+"url": "https://github.com/novotnyllc/NuGetKeyVaultSignTool",
+"description": "Sign NuGet packages with a certificate in Azure Key Vault.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Claire Novotny"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/novotnyllc/NuGetKeyVaultSignTool"
+},
+{
 "name": "NukeTune",
 "url": "https://www.nuketune.com/",
 "description": "Bulk-delete objects from an Intune tenant.",
@@ -19169,6 +20551,24 @@
 "sourceCode": "https://github.com/thorstenfoltz/octa"
 },
 {
+"name": "Octofleet",
+"url": "https://github.com/BenediktSchackenberg/octofleet",
+"description": "Inventory, patch and monitor Windows PCs from your own server.",
+"products": [
+"Windows",
+"Security"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Benedikt Schackenberg"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own server.",
+"sourceCode": "https://github.com/BenediktSchackenberg/octofleet"
+},
+{
 "name": "ODIN for Azure Local",
 "url": "https://azure.github.io/odinforazurelocal/",
 "description": "Plan and size an Azure Local deployment in your browser.",
@@ -19269,6 +20669,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/desjarlais/Office-File-Explorer-v2"
+},
+{
+"name": "Office Inspectors for Fiddler",
+"url": "https://github.com/OfficeDev/Office-Inspectors-for-Fiddler",
+"description": "Read Outlook, Exchange and Office traffic in Fiddler.",
+"products": [
+"Exchange",
+"Microsoft 365"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Needs Fiddler.",
+"sourceCode": "https://github.com/OfficeDev/Office-Inspectors-for-Fiddler"
 },
 {
 "name": "Office Janitor",
@@ -19507,6 +20925,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/OpenAdminOS/OpenAdminOS"
+},
+{
+"name": "OpenAuthenticode",
+"url": "https://github.com/jborean93/PowerShell-OpenAuthenticode",
+"description": "Sign scripts and Windows files from PowerShell on any system.",
+"products": [
+"PowerShell",
+"Security"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Jordan Borean"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/jborean93/PowerShell-OpenAuthenticode"
 },
 {
 "name": "OpenDBDiff",
@@ -20101,6 +21536,24 @@
 "sourceCode": "https://github.com/pbi-tools/pbi-tools"
 },
 {
+"name": "pbidriver",
+"url": "https://github.com/speak2jerome/pbidriver",
+"description": "Let an AI assistant build and check Power BI Desktop reports.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Zynxtech"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/speak2jerome/pbidriver"
+},
+{
 "name": "PBIP Documenter",
 "url": "https://jonathanjihwankim.github.io/pbip-documenter/",
 "description": "Document Power BI semantic models.",
@@ -20394,6 +21847,24 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": true
+},
+{
+"name": "PIMSCAN",
+"url": "https://github.com/canix1/PIMSCAN",
+"description": "Report on Entra role assignments.",
+"products": [
+"Entra",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"canix1"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/canix1/PIMSCAN"
 },
 {
 "name": "Ping Castle",
@@ -20695,6 +22166,21 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/WiiMusic/poor-mans-t-sql-formatter-vscode-extension"
+},
+{
+"name": "PortQry",
+"url": "https://www.microsoft.com/en-us/download/details.aspx?id=17148",
+"description": "Check whether a TCP or UDP port is open on a server.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false
 },
 {
 "name": "Portra",
@@ -21343,6 +22829,89 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": true,
+"includes": [
+"Agent Manifest Studio",
+"Agent Nameplate",
+"AI Builder Credit Analyzer",
+"Audit Restore",
+"Auditing Manager",
+"Bulk Data Studio",
+"Command Bar Studio",
+"Connection Reference Governance",
+"Contact Center Map",
+"Copilot Studio Action Mapper",
+"Custom API & Events Manager",
+"Customer Journey Explorer",
+"Data Dictionary Builder",
+"Data Importer",
+"Data Migrator",
+"Data Validation",
+"Dataverse Dev Proxy",
+"Dataverse Excel Reporter",
+"Dataverse M Builder",
+"Dataverse Request Studio",
+"Dataverse Trace Analyzer",
+"Dataverse Translation Tool",
+"Document Template Deployment Manager",
+"Dual Write Map Viewer",
+"dvload",
+"Dynamics 365 Mockup",
+"Early Bound Generator",
+"Easy Translator",
+"Entity Field Catalog",
+"Entity Fields Analyzer",
+"Environment Manager",
+"Environment Variable Manager",
+"EnvVar & ConnRef Matrix",
+"ERD Generator",
+"Expression Builder",
+"Fast Record Counter",
+"FetchXML Studio",
+"Field Reference Finder",
+"Field Service Resource Updater",
+"Flow Documentation Generator",
+"FlowFinder",
+"Forge SQL",
+"Form TypeScript Generator",
+"Functional Location De-duplicator",
+"Managed Identity Wizard",
+"MergeIt",
+"Metadata Browser",
+"Mockaroo Data Munger",
+"NameBuilder",
+"OptionSet Manager",
+"Ownership Mover",
+"PCF Builder",
+"Pipeline Visualiser",
+"Plugin Documentation Generator",
+"Plugin Registration",
+"Polymorphic Lookups",
+"Power Pages Server Logic",
+"Power Platform Solution Blueprint Generator",
+"Root Cause Analyzer",
+"Security Role Comparator",
+"Security Roles Explorer",
+"ServiceBus Explorer for Dataverse",
+"Side Pane Studio",
+"Solution Creator",
+"Solution Dependency Analyzer",
+"Solution Explorer",
+"Solution Layer Manager",
+"Solution Transfer Tool",
+"Solution XRay",
+"SQL 4 CDS",
+"Table Icons",
+"Table Logic Map",
+"Teams Integration Enabler",
+"Theme Studio",
+"Universal Search",
+"User & Team Security Documentation Generator",
+"User Access Explorer",
+"User Security Manager",
+"View Layout Copier",
+"View Manager",
+"Web Resource Manager"
+],
 "sourceCode": "https://github.com/PowerPlatformToolBox/desktop-app"
 },
 {
@@ -21449,6 +23018,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/ilyafainberg/PowerAppsControl"
+},
+{
+"name": "PowerBGInfo",
+"url": "https://github.com/EvotecIT/PowerBGInfo",
+"description": "Put computer details on the desktop background with PowerShell.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Evotec"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/EvotecIT/PowerBGInfo"
 },
 {
 "name": "PowerDataOps",
@@ -21562,6 +23148,24 @@
 "sourceCode": "https://github.com/sbroenne/mcp-server-powerpoint"
 },
 {
+"name": "PowerPUG!",
+"url": "https://github.com/jakehildreth/PowerPUG",
+"description": "Check admins before adding them to the Protected Users group.",
+"products": [
+"Windows",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Jake Hildreth"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/jakehildreth/PowerPUG"
+},
+{
 "name": "PowerShell 7",
 "url": "https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell",
 "description": "The current version of PowerShell, for Windows, Mac and Linux.",
@@ -21577,6 +23181,23 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/PowerShell/PowerShell"
+},
+{
+"name": "PowerShell Community Extensions",
+"url": "https://github.com/Pscx/Pscx",
+"description": "Extra PowerShell commands for files, archives and Windows.",
+"products": [
+"PowerShell",
+"Windows"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Pscx"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Pscx/Pscx"
 },
 {
 "name": "PowerShell Extension Pack",
@@ -21874,6 +23495,22 @@
 "canChangeTenant": false
 },
 {
+"name": "Process Governor",
+"url": "https://github.com/lowleveldesign/process-governor",
+"description": "Limit the memory and CPU a Windows process can use.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"lowleveldesign"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/lowleveldesign/process-governor"
+},
+{
 "name": "Profile Explorer",
 "url": "https://github.com/microsoft/profile-explorer",
 "description": "Find what slows a Windows program down.",
@@ -21922,6 +23559,25 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/tomkerkhove/promitor"
+},
+{
+"name": "Provision Assist",
+"url": "https://github.com/pnp/provision-assist-m365",
+"description": "Let staff request Teams, groups and sites, with approval.",
+"products": [
+"Teams",
+"SharePoint",
+"Microsoft 365"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft 365 and Power Platform Community"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "Runs in your own Azure subscription, which has a cost.",
+"sourceCode": "https://github.com/pnp/provision-assist-m365"
 },
 {
 "name": "Prowler",
@@ -22112,6 +23768,24 @@
 "canChangeTenant": false
 },
 {
+"name": "PSAuthClient",
+"url": "https://github.com/alflokken/PSAuthClient",
+"description": "Test OAuth and OpenID Connect sign-ins from PowerShell.",
+"products": [
+"Entra",
+"PowerShell",
+"Security"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"alflokken"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/alflokken/PSAuthClient"
+},
+{
 "name": "PSBlackListChecker",
 "url": "https://github.com/EvotecIT/PSBlackListChecker",
 "description": "Check whether an IP address is on email blocklists.",
@@ -22215,6 +23889,23 @@
 "sourceCode": "https://github.com/rezanid/PSDataverse"
 },
 {
+"name": "PSDiscoveryProtocol",
+"url": "https://github.com/lahell/PSDiscoveryProtocol",
+"description": "Find which switch and port a Windows PC is connected to.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"lahell"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/lahell/PSDiscoveryProtocol"
+},
+{
 "name": "PSDocs for Azure",
 "url": "https://azure.github.io/PSDocs.Azure/",
 "description": "Generate documentation from Azure templates and Bicep.",
@@ -22230,6 +23921,22 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Azure/PSDocs.Azure"
+},
+{
+"name": "PSEdit",
+"url": "https://github.com/ironmansoftware/psedit",
+"description": "Edit PowerShell scripts in the terminal.",
+"products": [
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Ironman Software"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/ironmansoftware/psedit"
 },
 {
 "name": "PSEventViewer",
@@ -22332,6 +24039,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/PowerShellOrg/PSKoans"
+},
+{
+"name": "PSmRemoteNG",
+"url": "https://github.com/realslacker/PSmRemoteNG",
+"description": "Create mRemoteNG connection files with PowerShell.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"realslacker"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/realslacker/PSmRemoteNG"
 },
 {
 "name": "PSMSAL",
@@ -22882,6 +24606,23 @@
 "sourceCode": "https://github.com/ittytheitstar/PurviewPS"
 },
 {
+"name": "PuTTY CAC",
+"url": "https://github.com/NoMoreFood/putty-cac",
+"description": "Sign in to SSH servers with smart cards and Windows certificates.",
+"products": [
+"Windows",
+"Security"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"NoMoreFood"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/NoMoreFood/putty-cac"
+},
+{
 "name": "Pynsist",
 "url": "https://github.com/takluyver/pynsist",
 "description": "Build Windows installers for Python programs.",
@@ -23183,6 +24924,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/5a9awneh/Rebuild-WinREPartition"
+},
+{
+"name": "RECmd",
+"url": "https://github.com/EricZimmerman/RECmd",
+"description": "Search and export registry files from the command line.",
+"products": [
+"Windows",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Eric Zimmerman"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/EricZimmerman/RECmd"
 },
 {
 "name": "Refined Microsoft Learn",
@@ -24004,6 +25762,22 @@
 "sourceCode": "https://github.com/NeroDOC/sccm-mcp"
 },
 {
+"name": "SCD Merge Wizard",
+"url": "https://github.com/azure-player/SCD-Merge-Wizard",
+"description": "Create T-SQL merge statements between two tables.",
+"products": [
+"SQL Server"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Kamil Nowinski"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/azure-player/SCD-Merge-Wizard"
+},
+{
 "name": "ScEntra",
 "url": "https://github.com/azurekid/ScEntra",
 "description": "Find risky permissions and escalation paths in Entra.",
@@ -24020,6 +25794,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/azurekid/ScEntra"
+},
+{
+"name": "Schema Zen",
+"url": "https://github.com/sethreno/schemazen",
+"description": "Script a SQL Server database to files and create it again.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"sethreno"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/sethreno/schemazen"
 },
 {
 "name": "Schema3D",
@@ -24136,6 +25926,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/NickeManarin/ScreenToGif"
+},
+{
+"name": "ScubaConnect",
+"url": "https://github.com/cisagov/ScubaConnect",
+"description": "Run ScubaGear checks on Microsoft 365 automatically from Azure.",
+"products": [
+"Security",
+"Microsoft 365",
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"CISA"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/cisagov/ScubaConnect"
 },
 {
 "name": "ScubaGear",
@@ -24564,6 +26372,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/mariavaladas/sentinel-onboarding-planner"
+},
+{
+"name": "Sentinel Pester Framework",
+"url": "https://github.com/f-bader/SentinelPesterFramework",
+"description": "Test your Sentinel setup with PowerShell.",
+"products": [
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Fabian Bader"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/f-bader/SentinelPesterFramework"
 },
 {
 "name": "Sentinel Triage Assistant (STAT)",
@@ -25081,6 +26906,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/finezzo/signature-portal"
+},
+{
+"name": "SignToolGUI",
+"url": "https://github.com/michaelmsonne/SignToolGUI",
+"description": "Sign Windows files without the command line.",
+"products": [
+"Windows",
+"Security"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Michael Morten Sonne"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/michaelmsonne/SignToolGUI"
 },
 {
 "name": "Simple LAPS GUI",
@@ -26032,6 +27874,22 @@
 "sourceCode": "https://github.com/ian-cowley/MCPSqlServer"
 },
 {
+"name": "SQL Server Metadata Toolkit",
+"url": "https://github.com/keif888/SQLServerMetadata",
+"description": "Map how databases, SSIS packages and reports depend on each other.",
+"products": [
+"SQL Server"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"keif888"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/keif888/SQLServerMetadata"
+},
+{
 "name": "SQL Server Migration Assistant",
 "url": "https://learn.microsoft.com/en-us/sql/ssma/sql-server-migration-assistant",
 "description": "Move Oracle, MySQL, Access and other databases to SQL Server.",
@@ -26361,6 +28219,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/shashisadasivan/SSD365VSAddIn"
+},
+{
+"name": "SSHFS-Win",
+"url": "https://github.com/winfsp/sshfs-win",
+"description": "Map a folder on an SSH server as a Windows drive.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"WinFsp"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/winfsp/sshfs-win"
 },
 {
 "name": "SSIS Multiple Hash",
@@ -27007,6 +28881,22 @@
 ]
 },
 {
+"name": "SysNocturnals Tools",
+"url": "https://github.com/AaronMargosis/Aaron-Margosis-SysNocturnals-tools",
+"description": "Signed utilities for diagnosing Windows problems.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Aaron Margosis"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/AaronMargosis/Aaron-Margosis-SysNocturnals-tools"
+},
+{
 "name": "System Informer",
 "url": "https://systeminformer.io/",
 "description": "Look closely at Windows processes, services and resources.",
@@ -27326,6 +29216,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/RatioJuris/TeamViewer-Cleanup-Tool"
+},
+{
+"name": "Template Analyzer",
+"url": "https://github.com/Azure/template-analyzer",
+"description": "Check Bicep and ARM templates for security problems.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Azure/template-analyzer"
 },
 {
 "name": "Tenant Availability Check",
@@ -27889,6 +29796,40 @@
 "sourceCode": "https://github.com/fabienbutz/microsoft-todo-mcp"
 },
 {
+"name": "Toast Notification Script",
+"url": "https://github.com/imabdk/Toast-Notification-Script",
+"description": "Show notifications to users with Intune Remediations.",
+"products": [
+"Intune",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Martin Bengtsson"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/imabdk/Toast-Notification-Script"
+},
+{
+"name": "Tomix",
+"url": "https://github.com/bgarcevic/tomix",
+"description": "Browse, edit and deploy Power BI semantic models in the terminal.",
+"products": [
+"Power BI"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"bgarcevic"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/bgarcevic/tomix"
+},
+{
 "name": "Topaz",
 "url": "https://topaz.thecloudtheory.com/",
 "description": "Imitates several Azure services on your own computer for development.",
@@ -27903,6 +29844,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/TheCloudTheory/Topaz"
+},
+{
+"name": "Total Registry",
+"url": "https://github.com/zodiacon/TotalRegistry",
+"description": "View and edit the registry with search, undo and more detail than Regedit.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"zodiacon"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/zodiacon/TotalRegistry"
 },
 {
 "name": "Total-Uninstall",
@@ -28054,6 +30011,24 @@
 "sourceCode": "https://github.com/TrudAX/TRUDUtilsD365"
 },
 {
+"name": "TrustM365",
+"url": "https://github.com/antoporter/trustm365",
+"description": "Spot changes to Microsoft 365 settings against a baseline.",
+"products": [
+"Microsoft 365",
+"Security"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"antoporter"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "Runs on your own server. Archived, so it no longer gets updates.",
+"sourceCode": "https://github.com/antoporter/trustm365"
+},
+{
 "name": "TsGui",
 "url": "https://github.com/MikePohatu/TsGui",
 "description": "Add custom question screens to Configuration Manager task sequences.",
@@ -28120,6 +30095,22 @@
 "sourceCode": "https://github.com/uclobby/UCLobbyTeams"
 },
 {
+"name": "ULogViewer",
+"url": "https://github.com/carina-studio/ULogViewer",
+"description": "Read and filter log files, including Windows event logs.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"Carina Studio"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/carina-studio/ULogViewer"
+},
+{
 "name": "Ultra",
 "url": "https://github.com/xoofx/ultra",
 "description": "Profile .NET and native Windows apps.",
@@ -28183,6 +30174,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/memstechtips/UnattendedWinstall"
+},
+{
+"name": "UnattendGen",
+"url": "https://github.com/CodingWonders/UnattendGen",
+"description": "Create Windows unattended setup files from the command line.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"CodingWonders"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/CodingWonders/UnattendGen"
 },
 {
 "name": "UniGetUI",
@@ -28251,6 +30258,22 @@
 "sourceCode": "https://github.com/CrazyWolf13/unix-pwsh"
 },
 {
+"name": "UnpackDacPac",
+"url": "https://github.com/devlead/UnpackDacPac",
+"description": "Create a deployment script from a dacpac without a database.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Mattias Karlsson"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/devlead/UnpackDacPac"
+},
+{
 "name": "Untitled Goose Tool",
 "url": "https://github.com/cisagov/untitledgoosetool",
 "description": "Collect logs and settings from Entra, Azure and Microsoft 365 during an incident.",
@@ -28302,6 +30325,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/dsccommunity/UpdateServicesDsc"
+},
+{
+"name": "UrBackup",
+"url": "https://github.com/uroni/urbackup_backend",
+"description": "Back up Windows PCs and servers to your own server.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"uroni"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own server.",
+"sourceCode": "https://github.com/uroni/urbackup_backend"
 },
 {
 "name": "usbipd-win",
@@ -28796,6 +30836,22 @@
 "sourceCode": "https://github.com/Yamato-Security/WELA"
 },
 {
+"name": "Wg Server for Windows",
+"url": "https://github.com/micahmo/WgServerforWindows",
+"description": "Set up and manage a WireGuard VPN server on Windows.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"micahmo"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/micahmo/WgServerforWindows"
+},
+{
 "name": "What is my tenant ID",
 "url": "https://www.whatismytenantid.com",
 "description": "Get a tenant ID from a domain name.",
@@ -29055,6 +31111,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/winapps-org/winapps"
+},
+{
+"name": "WinAutopilotImport",
+"url": "https://github.com/tugich/WinAutopilotImport",
+"description": "Let customers import their own devices to Windows Autopilot.",
+"products": [
+"Intune",
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"tugich"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/tugich/WinAutopilotImport"
 },
 {
 "name": "Winbindex",
@@ -30333,6 +32406,24 @@
 "sourceCode": "https://github.com/NoMoreFood/WinPriv"
 },
 {
+"name": "WinRE Customization",
+"url": "https://github.com/MHimken/WinRE-Customization",
+"description": "Patch the Windows recovery environment and add drivers.",
+"products": [
+"Windows",
+"Intune",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Martin Himken"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/MHimken/WinRE-Customization"
+},
+{
 "name": "WinRE Manager",
 "url": "https://github.com/ArthurJDurand/WinRE-Manager",
 "description": "Repair the Windows Recovery Environment on one or many PCs.",
@@ -30528,6 +32619,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/WoeUSB/WoeUSB-ng"
+},
+{
+"name": "Work IQ Dev Tools",
+"url": "https://github.com/microsoft/wiqd",
+"description": "Build, test and publish plugins for Microsoft 365 Copilot.",
+"products": [
+"Microsoft 365",
+"Copilot and AI"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/microsoft/wiqd"
 },
 {
 "name": "Work IQ MCP Server",
@@ -31019,6 +33127,40 @@
 "sourceCode": "https://github.com/Locietta/xanmod-kernel-WSL2"
 },
 {
+"name": "XCA",
+"url": "https://github.com/chris2511/xca",
+"description": "Create and manage certificates, keys and requests.",
+"products": [
+"Security",
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"chris2511"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/chris2511/xca"
+},
+{
+"name": "XDR Story Parser",
+"url": "https://github.com/f-bader/XDRStoryParser",
+"description": "View Defender XDR attack stories as a process tree.",
+"products": [
+"Defender",
+"Security"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Fabian Bader"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/f-bader/XDRStoryParser"
+},
+{
 "name": "XDRConverter",
 "url": "https://www.powershellgallery.com/packages/XDRConverter",
 "description": "Convert Defender XDR detection rules between formats.",
@@ -31206,6 +33348,23 @@
 "sourceCode": "https://github.com/context-and-oss/XrmDefinitelyTyped"
 },
 {
+"name": "XrmSync",
+"url": "https://github.com/Context-and-oss/XrmSync",
+"description": "Deploy Dataverse plugins, custom APIs and web resources from your code.",
+"products": [
+"Power Platform",
+"Dynamics 365"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Context&"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Context-and-oss/XrmSync"
+},
+{
 "name": "XrmToolBox",
 "url": "https://www.xrmtoolbox.com/",
 "description": "Windows app that runs hundreds of community plugins for Dataverse and Dynamics 365.",
@@ -31317,6 +33476,38 @@
 "sourceCode": "https://github.com/f2calv/yamlizr"
 },
 {
+"name": "Yo Office",
+"url": "https://github.com/OfficeDev/generator-office",
+"description": "Create an Office add-in project from the command line.",
+"products": [
+"Microsoft 365"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/OfficeDev/generator-office"
+},
+{
+"name": "yuniql",
+"url": "https://github.com/rdagumampan/yuniql",
+"description": "Version and deploy SQL Server databases with plain SQL files.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"rdagumampan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/rdagumampan/yuniql"
+},
+{
 "name": "Zactra Terraform Plan Viewer",
 "url": "https://tools.zactra.com/terraform-plan-viewer",
 "description": "View a plan in a structured layout.",
@@ -31348,6 +33539,24 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": false
+},
+{
+"name": "ZeroTrustCanvas",
+"url": "https://github.com/SanthoshSivarajan/ZeroTrustCanvas",
+"description": "Check a Microsoft 365 tenant against Zero Trust principles.",
+"products": [
+"Security",
+"Microsoft 365",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Santhosh Sivarajan"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/SanthoshSivarajan/ZeroTrustCanvas"
 },
 {
 "name": "ZoneStripper",

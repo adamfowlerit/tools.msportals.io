@@ -1,10 +1,11 @@
 # Defender tools
 
-39 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+41 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
+- ConfigureDefender | https://github.com/AndyFul/ConfigureDefender | View and change Microsoft Defender Antivirus settings on one PC. | Desktop app | Install or run it
 - ContentOps | https://github.com/SecM8/ContentOps | Manage Sentinel and Defender detection rules as code. | Command line | Install or run it | Can change your tenant
 - Defender for Endpoint Client Analyzer | https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-windows | Check why a device has trouble with Defender for Endpoint. | Command line | Install or run it
 - Defender for Office 365 Policy Builder | https://www.tiagoscarvalho.com/security-compliance/defender-office-365-policy-builder-2026 | Choose between Standard, Strict and Custom protection. | Web | No access or data needed
@@ -41,5 +42,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SIGMA Rule Generator | https://wadforth.github.io/sigma-generator/ | Build Sigma rules and convert them to KQL. | Web | No access or data needed
 - Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: not tested | Free tier: The site also has paid plans
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
+- XDR Story Parser | https://github.com/f-bader/XDRStoryParser | View Defender XDR attack stories as a process tree. | Web | Install or run it
 - XDRConverter | https://www.powershellgallery.com/packages/XDRConverter | Convert Defender XDR detection rules between formats. | PowerShell | Install or run it
 - XDRInternals | https://github.com/MSCloudInternals/XDRInternals | Work with the Defender XDR portal from PowerShell. | PowerShell | Install or run it | Can change your tenant

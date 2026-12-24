@@ -1,6 +1,6 @@
 # SQL Server tools
 
-120 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+130 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -23,6 +23,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DBA database | https://github.com/amtwo/dba-database | Helper procedures and community tools for running SQL Server. | Command line | Install or run it
 - DBA MultiTool | https://github.com/lowlydba/dba-multitool | Document and tune SQL Server databases. | Command line | Install or run it
 - dbachecks | https://www.powershellgallery.com/packages/dbachecks | Check that SQL Server follows good practice. | PowerShell | Install or run it
+- dbaclone | https://github.com/dataplat/dbaclone | Make small, quick copies of SQL Server databases for testing. | PowerShell | Install or run it
 - dbatools | https://dbatools.io/ | Migrate, back up, test and manage SQL Server from PowerShell. | PowerShell | Install or run it
 - DBCode | https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode | Browse, query and edit SQL Server and other databases in VS Code. | Editor extension | Install or run it | Free tier: Core features are free, including for commercial use. Paid plans add more
 - dbForge SQL Complete Express | https://marketplace.visualstudio.com/items?itemName=DevartSoftware.dbForgeSQLCompleteExpress | T-SQL completion and basic formatting for SSMS and Visual Studio. | Editor extension | Install or run it | Free tier: The Express edition is free. Paid editions add more
@@ -33,8 +34,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - dbt for Azure Synapse | https://github.com/microsoft/dbt-synapse | Use dbt to transform data in Azure Synapse. | Command line | Install or run it | Can change your tenant
 - dbt for SQL Server | https://github.com/dbt-msft/dbt-sqlserver | Use dbt to transform data in SQL Server. | Command line | Install or run it
 - DeployCube | https://www.powershellgallery.com/packages/DeployCube | Deploy Analysis Services models. | PowerShell | Install or run it
+- dotnet-sqltest | https://github.com/cagrin/dotnet-sqltest | Run tSQLt database tests in a temporary SQL Server container. | Command line | Install or run it
 - EF Core Power Tools | https://github.com/ErikEJ/EFCorePowerTools | Create .NET data models from a database in Visual Studio. | Editor extension | Install or run it
 - EFCore.Visualizer | https://github.com/Giorgi/EFCore.Visualizer | See how Entity Framework queries will run. | Editor extension | Install or run it
+- Evolve | https://github.com/lecaillon/Evolve | Apply SQL scripts to a database in order, and track them. | Command line | Install or run it
 - ExpressProfiler | https://github.com/OleksiiKovalov/expressprofiler | A small, simple replacement for SQL Server Profiler. | Desktop app | Install or run it
 - Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
 - Fabric Data Warehouse MCP Server | https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server | Let an AI assistant run T-SQL against a Fabric warehouse. | AI agent tool | Needs a sign-in | Can change your tenant
@@ -48,7 +51,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Mostly On | https://github.com/strdco/mostly-on | Back up SQL Server and ship logs without SQL Server Agent. | Desktop app | Install or run it
 - MS SQL Manager | https://github.com/jakubkozera/vsc-ms-sql-manager | Manage SQL Server databases in VS Code. | Editor extension | Install or run it
 - MSSQL for VS Code | https://github.com/microsoft/vscode-mssql | Query and manage SQL Server and Azure SQL in VS Code. | Editor extension | Install or run it | Can change your tenant
+- MSSQL MCP Reader | https://github.com/ConnorBritain/mssql-mcp-reader | Let an AI assistant read SQL Server without changing data. | AI agent tool | Install or run it
 - MSSQL MCP server (Richard Han) | https://github.com/RichardHan/mssql_mcp_server | Let an AI assistant query a SQL Server database. | AI agent tool | Install or run it
+- mssql-mcp | https://github.com/codegiveness/mssql-mcp | Let an AI assistant query SQL Server with safety checks. | AI agent tool | Install or run it
 - mssql.nvim | https://github.com/Kurren123/mssql.nvim | Query SQL Server from Neovim. | Editor extension | Install or run it
 - mssqlsuite | https://github.com/potatoqualitee/mssqlsuite | Install SQL Server and its tools in a GitHub workflow. | Command line | Install or run it
 - OpenDBDiff | https://github.com/OpenDBDiff/OpenDBDiff | Compare two SQL Server databases and script the differences. | Desktop app | Install or run it
@@ -63,6 +68,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Reporting Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftReportProjectsforVisualStudio2022 | Design SQL Server Reporting Services reports in Visual Studio. | Editor extension | Install or run it
 - ReportingServicesTools | https://www.powershellgallery.com/packages/ReportingServicesTools | Manage SQL Server Reporting Services in bulk. | PowerShell | Install or run it
 - RestDb | https://github.com/jchristn/RestDb | Put a web API in front of SQL Server tables. | Web | Install or run it
+- SCD Merge Wizard | https://github.com/azure-player/SCD-Merge-Wizard | Create T-SQL merge statements between two tables. | Desktop app | Install or run it
+- Schema Zen | https://github.com/sethreno/schemazen | Script a SQL Server database to files and create it again. | Command line | Install or run it
 - Schema3D | https://schema3d.com | Explore a database schema in 3D from pasted T-SQL. | Web | Paste or type: not tested
 - SchemaSmith | https://github.com/Schema-Smith/SchemaSmith | Deploy database structure from files. | Command line | Install or run it | Free tier: Community edition. Paid edition adds more
 - Setup SSIS DevOps Tools action | https://github.com/jonlabelle/setup-ssis-devops-tools | Install Microsoft's SSIS DevOps Tools in GitHub Actions. | Command line | Install or run it
@@ -90,6 +97,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Server MCP server (Aaronontheweb) | https://github.com/Aaronontheweb/mssql-mcp | Let an AI assistant query SQL Server. | AI agent tool | Install or run it
 - SQL Server MCP server (ConnorBritain) | https://github.com/ConnorBritain/mssql-mcp-server | Give AI assistants controlled access to several SQL Servers. | AI agent tool | Install or run it
 - SQL Server MCP server (Ian Cowley) | https://github.com/ian-cowley/MCPSqlServer | Let an AI assistant work with SQL Server. | AI agent tool | Install or run it
+- SQL Server Metadata Toolkit | https://github.com/keif888/SQLServerMetadata | Map how databases, SSIS packages and reports depend on each other. | Desktop app | Install or run it
 - SQL Server Migration Assistant | https://learn.microsoft.com/en-us/sql/ssma/sql-server-migration-assistant | Move Oracle, MySQL, Access and other databases to SQL Server. | Desktop app | Install or run it
 - SQL Server Performance Monitor | https://github.com/erikdarlingdata/PerformanceMonitor | Monitor SQL Server performance, with alerts and query plans. | Desktop app | Install or run it
 - SQL Server PowerShell | https://learn.microsoft.com/en-us/powershell/sql-server/sql-server-powershell | Manage SQL Server from PowerShell. | PowerShell | Install or run it | Can change your tenant
@@ -123,4 +131,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - TDSProxy | https://github.com/tech-software/TDSProxy | Control sign-in to SQL Server through a proxy. | Command line | Install or run it
 - TSQLLint | https://github.com/tsqllint/tsqllint | Check T-SQL code for mistakes and bad habits. | Command line | Install or run it
 - TSQLLint for VS Code | https://github.com/tsqllint/tsqllint-vscode-extension | Check T-SQL scripts for problems in VS Code. | Editor extension | Install or run it
+- UnpackDacPac | https://github.com/devlead/UnpackDacPac | Create a deployment script from a dacpac without a database. | Command line | Install or run it
 - WorkloadTools | https://github.com/spaghettidba/WorkloadTools | Capture a SQL Server workload and replay it elsewhere to compare. | Command line | Install or run it
+- yuniql | https://github.com/rdagumampan/yuniql | Version and deploy SQL Server databases with plain SQL files. | Command line | Install or run it

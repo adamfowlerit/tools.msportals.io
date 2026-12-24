@@ -1,6 +1,6 @@
 # Apple tools
 
-24 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+28 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -19,11 +19,15 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - intune-uploader | https://github.com/almenscorner/intune-uploader | Automate uploading Mac apps to Intune. | Command line | Install or run it | Can change your tenant
 - IntuneBrew | https://www.intunebrew.com/ | Deploy macOS apps to Intune. | Web | Needs a sign-in | Can change your tenant
 - IntuneLogWatch | https://github.com/gilburns/IntuneLogWatch | Analyse Intune logs on a Mac. | Desktop app | Install or run it
+- IntuneMacODC | https://github.com/markstan/IntuneMacODC | Collect logs from Macs managed by Intune. | Command line | Install or run it
 - Intuneomator | https://github.com/gilburns/Intuneomator | Automate the life cycle of Mac apps in Intune. | Desktop app | Install or run it | Can change your tenant
+- JUMP-IN | https://github.com/pathaksomesh06/JUMP-IN | Move Macs from another management service to Intune. | Desktop app | Install or run it
+- LAPSLens | https://github.com/joshua-d-miller/LAPSLens | Look up LAPS passwords from a Mac. | Desktop app | Install or run it
 - macOS Device Control Editor | https://macdevicecontrol.sastu-insights.com | Edit Defender device control policies for macOS. | Web | No access or data needed
 - macOSLAPS | https://github.com/joshua-d-miller/macOSLAPS | Rotate a Mac's local admin password and store it for IT. | Command line | Install or run it
 - MacPPPC | https://macpppc.com | Create macOS privacy (PPPC) profiles for Intune. | Web | Sign-in optional | Can change your tenant
 - Microsoft Mac Downloads | https://mofa.cocolabs.dev | Microsoft app downloads and update information for Mac. | Web | No access or data needed
+- MISA | https://github.com/pathaksomesh06/MISA | Troubleshoot Intune management on a Mac. | Desktop app | Install or run it
 - SupportCompanion | https://github.com/macadmins/SupportCompanion | Give Mac users quick access to information and fixes. | Desktop app | Install or run it
 - swiftDialog ESP Configurator | https://www.mac-esp.com/ | Build progress dialog packages for Mac enrolment. | Web | Paste or type: not tested
 - Third Party Patcher | https://github.com/gilburns/Third-Party-Patcher | Patch third-party apps on Macs. | Desktop app | Install or run it | Can change your tenant

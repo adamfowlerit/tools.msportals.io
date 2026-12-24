@@ -1,6 +1,6 @@
 # Exchange tools
 
-52 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+55 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -31,9 +31,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Hawk | https://github.com/T0pCyber/hawk | Collect Microsoft 365 log evidence when you suspect an account is compromised. | PowerShell | Install or run it
 - HybridScope | https://thonno.github.io/hybridscope/ | One report across Active Directory, on-premises Exchange and Microsoft 365. | PowerShell | Install or run it
 - Icewolf.EXO.SpamAnalyze | https://www.powershellgallery.com/packages/Icewolf.EXO.SpamAnalyze | See why Exchange Online treated a message as spam. | PowerShell | Install or run it
+- Install-Exchange15 | https://github.com/michelderooij/Install-Exchange15 | Install Exchange Server and its prerequisites unattended. | PowerShell | Install or run it
 - Killer Tools | https://killertools.net/ | Lookups for Windows errors, events, licence names and Exchange bounces, plus email record checks. | Web | Paste or type: not tested | Includes: Domain Lookup, Email Header Parser, Email Record Generator, Exchange NDR Lookup, Group Policy Reference, Killer Modules, Killer Scripts, M365 License SKU Decoder, PowerShell Builder, Windows Error Code Lookup, Windows Event Lookup
 - Mail Flow Decision Builder | https://www.tiagoscarvalho.com/exchange-online/mail-flow-decision-builder-2026 | Choose mail flow rules, connectors and sending options. | Web | No access or data needed
 - Mail Header Analyzer | https://github.com/pfstr/MailHeaderAnalyzer | Read email headers offline to trace delays and failed checks. | PowerShell | Install or run it
+- Mailozaurr | https://github.com/EvotecIT/Mailozaurr | Send and read email from PowerShell with SMTP, IMAP or Graph. | PowerShell | Install or run it
 - Message Header Analyzer | https://mha.azurewebsites.net/ | Read email headers in Outlook or on a web page. | Web | Paste or type: not tested
 - MET | https://github.com/pthoor/MET | Check email and Teams security settings. | PowerShell | Install or run it
 - MFCMAPI | https://microsoft.github.io/mfcmapi/ | Look inside Outlook and Exchange mailbox data to troubleshoot problems. | Desktop app | Install or run it
@@ -41,6 +43,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - msgReader | https://rasalas.github.io/msg-reader/ | Open Outlook .msg and .eml files in your browser. | Web | Paste or type: not tested
 - MustMail | https://github.com/bechoforest/MustMail | Small mail relay that sends messages through Microsoft Graph. | Command line | Install or run it
 - O365Synchronizer | https://github.com/EvotecIT/O365Synchronizer | Copy staff and guest contacts into people's mailboxes. | PowerShell | Install or run it | Can change your tenant
+- Office Inspectors for Fiddler | https://github.com/OfficeDev/Office-Inspectors-for-Fiddler | Read Outlook, Exchange and Office traffic in Fiddler. | Desktop app | Install or run it
 - ORCA | https://github.com/cammurray/orca | Compare Defender for Office 365 settings with recommended practice. | PowerShell | Install or run it
 - Outlook Assistant | https://github.com/littlebearapps/outlook-assistant | Manage Outlook mail, calendar and contacts from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Outlook Classic MCP | https://github.com/anasahmed07/Outlook-Classic-MCP | Let an AI assistant use classic Outlook on your computer. | AI agent tool | Install or run it

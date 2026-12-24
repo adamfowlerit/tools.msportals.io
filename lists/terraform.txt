@@ -1,6 +1,6 @@
 # Terraform tools
 
-41 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+42 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -8,6 +8,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Atlantis | https://github.com/runatlantis/atlantis | Run Terraform from pull requests, self-hosted. | Command line | Install or run it | Can change your tenant
 - AzAPI provider | https://registry.terraform.io/providers/Azure/azapi/latest | Use any Azure API from Terraform, including new features. | Terraform provider | Install or run it | Can change your tenant
 - aztfmove | https://github.com/aristosvo/aztfmove | Move Azure resources and keep Terraform state in step. | Command line | Install or run it | Can change your tenant
+- aztft | https://github.com/magodo/aztft | Find the Terraform resource type for an Azure resource ID. | Command line | Install or run it
 - Azure DevOps provider | https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs | Manage Azure DevOps projects, repositories and pipelines with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Azure Export for Terraform | https://github.com/Azure/aztfexport | Bring existing Azure resources under Terraform. | Command line | Install or run it
 - Azure Landing Zones Accelerator | https://github.com/Azure/ALZ-PowerShell-Module | Set up Microsoft's recommended Azure foundation with Bicep or Terraform. | PowerShell | Install or run it | Can change your tenant

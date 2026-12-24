@@ -1,6 +1,6 @@
 # AI/MCP tools
 
-177 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+181 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -50,6 +50,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Copilot Studio MCP | https://marketplace.visualstudio.com/items?itemName=GijsTromp.copilot-studio-mcp | Build Copilot Studio agents from files with an AI assistant. | Editor extension | Install or run it | Can change your tenant
 - Copilot Studio MCP Server | https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp | Let an AI assistant build, test and publish Copilot Studio agents. | AI agent tool | Install or run it | Can change your tenant
 - Copilot Studio Skills | https://marketplace.visualstudio.com/items?itemName=coatsy.copilot-studio-skills | Write and test Copilot Studio agents with GitHub Copilot. | Editor extension | Install or run it | Can change your tenant
+- D365 F&O MCP Server | https://github.com/dynamics365ninja/d365fo-mcp-server | Give an AI assistant your finance and operations classes, tables and forms. | AI agent tool | Install or run it
 - D365 Finance and Operations MCP | https://github.com/zhound420/D365FO-claude-connector | Let an AI assistant query Finance and Operations data. | AI agent tool | Install or run it
 - d365fo-cli | https://github.com/dynamics365ninja/d365fo-cli | Give AI agents facts about your Finance and Operations X++ code. | Command line | Install or run it
 - Data API Builder skills for Copilot | https://marketplace.visualstudio.com/items?itemName=jerry-nixon.agent-data-api-builder | Help Copilot set up REST and GraphQL APIs over a database. | Editor extension | Install or run it
@@ -121,7 +122,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Release Communications MCP Server | https://learn.microsoft.com/en-us/microsoft-365/change-management/mrc-mcp | Ask an AI assistant about the Microsoft 365 roadmap and Azure updates. | AI agent tool | No access or data needed
 - Microsoft Sentinel MCP Server | https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview | Let an AI assistant hunt through and triage your Sentinel data. | AI agent tool | Needs a sign-in
 - Microsoft To Do MCP | https://github.com/jordanburke/microsoft-todo-mcp-server | Manage Microsoft To Do lists and tasks from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- MSSQL MCP Reader | https://github.com/ConnorBritain/mssql-mcp-reader | Let an AI assistant read SQL Server without changing data. | AI agent tool | Install or run it
 - MSSQL MCP server (Richard Han) | https://github.com/RichardHan/mssql_mcp_server | Let an AI assistant query a SQL Server database. | AI agent tool | Install or run it
+- mssql-mcp | https://github.com/codegiveness/mssql-mcp | Let an AI assistant query SQL Server with safety checks. | AI agent tool | Install or run it
 - NuGet MCP Server | https://learn.microsoft.com/en-us/nuget/concepts/nuget-mcp-server | Let an AI assistant update .NET packages and fix vulnerable ones. | AI agent tool | Install or run it
 - Office 365 MCP Server | https://github.com/hvkshetry/office-365-mcp-server | Work with mail, files, Teams and tasks from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Office Coding Agent | https://github.com/sbroenne/office-coding-agent | Use GitHub Copilot inside Excel, Word, PowerPoint and Outlook. | AI agent tool | Install or run it
@@ -136,6 +139,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PBI Lens | https://marketplace.visualstudio.com/items?itemName=duckduck-beps.pbi-lens-vscode | View Power BI reports in VS Code and show them to an AI assistant. | Editor extension | Install or run it
 - pbi-cli | https://github.com/MinaSaad1/pbi-cli | Command line for Power BI models and reports, designed for AI coding agents. | Command line | Install or run it
 - pbi-context | https://github.com/Osc2405/pbi-context | Give AI assistants a readable copy of a Power BI model. | AI agent tool | Install or run it
+- pbidriver | https://github.com/speak2jerome/pbidriver | Let an AI assistant build and check Power BI Desktop reports. | AI agent tool | Install or run it
 - pbix-mcp | https://github.com/d0nk3yhm/pbix-mcp | Let an AI assistant read and edit Power BI files without Power BI Desktop. | AI agent tool | Install or run it
 - PnP PowerShell MCP Server | https://github.com/pnp/pnp-powershell-mcp-server | Let AI assistants write and run PnP PowerShell commands. | AI agent tool | Install or run it | Can change your tenant
 - PostgreSQL MCP Server (Microsoft) | https://github.com/microsoft/postgres-mcp | Let an AI assistant query and tune PostgreSQL, including on Azure. | AI agent tool | Install or run it | Can change your tenant

@@ -1,6 +1,6 @@
 # Teams tools
 
-25 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+26 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -21,6 +21,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - OpenMinutes | https://github.com/dennisklappe/openminutes | Record and summarise Teams meetings on your own server. | Web | Install or run it
 - Playwright Teams Reporter | https://github.com/estruyf/playwright-msteams-reporter | Post Playwright test results to a Teams channel. | Command line | Install or run it | Can change your tenant
 - PnP PowerShell | https://github.com/pnp/powershell | Hundreds of commands for SharePoint, Teams and other Microsoft 365 services. | PowerShell | Install or run it | Can change your tenant
+- Provision Assist | https://github.com/pnp/provision-assist-m365 | Let staff request Teams, groups and sites, with approval. | Web | Install or run it | Can change your tenant
 - send2teams | https://github.com/atc0005/send2teams | Send messages to a Teams channel from a script. | Command line | Install or run it | Can change your tenant
 - SIP Decoder | https://sipdecoder.ucmadscientist.com/ | Decode Teams Direct Routing call traces. | Web | Paste or type: not tested
 - Teams for Linux | https://github.com/IsmaelMartinez/teams-for-linux | Unofficial Teams desktop app for Linux. | Desktop app | Install or run it
