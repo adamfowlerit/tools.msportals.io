@@ -1,6 +1,6 @@
 # PowerShell tools
 
-447 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+442 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -211,7 +211,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - IntuneWinAppUtil GUI | https://kb.gioxx.org/Projects/M365/intunewinapputilgui | A graphical front end for Microsoft's app packaging tool. | PowerShell | Install or run it | Can change your tenant
 - Invoke-DQVTesting | https://www.powershellgallery.com/packages/Invoke-DQVTesting | Run automated tests on Power BI models. | PowerShell | Install or run it
 - IROD | https://github.com/markorr321/IROD | Run Intune remediations on demand for one or many devices. | PowerShell | Install or run it | Can change your tenant
-- ITT (Install Tweaks Tool) | https://github.com/emadadeldev/ittea | Install apps and change Windows settings from one window. | PowerShell | Install or run it
 - Kerberos Crypto tools | https://github.com/microsoft/Kerberos-Crypto | Find accounts and devices still using weak Kerberos encryption. | PowerShell | Install or run it
 - KuShu-Shimon | https://github.com/KuShuSec/KuShu-Shimon | Fingerprint Cloud PCs and virtual desktops so clones are spotted. | PowerShell | Install or run it
 - KustoHawk | https://github.com/Bert-JanP/KustoHawk | Collect signs of compromise for a user or device from Defender and Sentinel. | PowerShell | Install or run it
@@ -259,7 +258,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft365DSC | https://microsoft365dsc.com/ | Manage Microsoft 365 tenant configuration as code. | PowerShell | Install or run it
 - ModuleTools | https://github.com/belibug/ModuleTools | Build PowerShell modules quickly. | PowerShell | Install or run it
 - monarch-kit | https://github.com/pm-global/monarch-kit | Audit an Active Directory domain and create an HTML report. | PowerShell | Install or run it
-- MonitorConfig | https://github.com/MartinGC94/MonitorConfig | Change monitor brightness and other settings from PowerShell. | PowerShell | Install or run it
 - move-wsl | https://github.com/pxlrbt/move-wsl | Move a WSL installation to another drive. | PowerShell | Install or run it
 - MPARR Collector | https://github.com/microsoft/Microsoft-Purview-Advanced-Rich-Reports-MPARR-Collector | Gather Purview data for detailed Power BI reports. | PowerShell | Install or run it
 - MSCatalogLTS | https://github.com/Marco-online/MSCatalogLTS | Search and download from the Microsoft Update Catalog in PowerShell. | PowerShell | Install or run it
@@ -320,7 +318,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PSBlackListChecker | https://github.com/EvotecIT/PSBlackListChecker | Check whether an IP address is on email blocklists. | PowerShell | Install or run it
 - PSBlitz | https://github.com/VladDBA/PSBlitz | Check SQL Server health and performance in one report. | PowerShell | Install or run it
 - PSCertificateEnrollment | https://github.com/Sleepw4lker/PSCertificateEnrollment | Create certificate requests and self-signed certificates on Windows. | PowerShell | Install or run it
-- PSClock | https://www.powershellgallery.com/packages/PSClock | Show a clock or countdown on your desktop. | PowerShell | Install or run it
 - PSCloudPC | https://pscloudpc.com/ | Manage Windows 365 Cloud PCs, images and settings from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - PsDac | https://www.powershellgallery.com/packages/PsDac | Deploy and export SQL Server databases as packages. | PowerShell | Install or run it
 - PSDataverse | https://github.com/rezanid/PSDataverse | Fast bulk work on Dataverse from PowerShell. | PowerShell | Install or run it | Can change your tenant
@@ -414,7 +411,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - UpdateHub | https://github.com/CameronCodesStuff/UpdateHub | Pick which drivers, apps and Windows updates to install. | PowerShell | Install or run it
 - UpdateServicesDsc | https://github.com/dsccommunity/UpdateServicesDsc | Set up Windows Server Update Services with DSC. | PowerShell | Install or run it
 - VcRedist | https://vcredist.com/ | Download, install and deploy the Visual C++ runtimes. | PowerShell | Install or run it
-- VirtualDesktop PowerShell module | https://github.com/MScholtes/PSVirtualDesktop | Manage Windows virtual desktops from PowerShell. | PowerShell | Install or run it
 - Visual Studio Code | https://code.visualstudio.com/ | Code editor that many Azure, PowerShell and Power Platform extensions run in. | Desktop app | Install or run it
 - WDAC Framework | https://github.com/NathanJepson/WDAC-Framework | Create and roll out Windows application control policies. | PowerShell | Install or run it
 - WELA | https://github.com/Yamato-Security/WELA | Check and fix which Windows events your computers actually record. | PowerShell | Install or run it
@@ -438,7 +434,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - WinGet-PSADT-GUI-Tool | https://github.com/Dhirajdh/WinGet-PSADT-GUI-Tool | Package WinGet apps with the deployment toolkit. | PowerShell | Install or run it | Can change your tenant
 - WinGetLookup | https://www.powershellgallery.com/packages/WinGetLookup | Check whether an app is in WinGet. | PowerShell | Install or run it
 - Wingetter | https://github.com/SysAdminDoc/Wingetter | Pick and install many Windows apps at once. | PowerShell | Install or run it
-- WinOpt | https://github.com/filippobrundia/WinOpt | Change Windows 11 privacy and app settings, with an undo. | PowerShell | Install or run it
 - WinPE Builder | https://github.com/cmartineztech/WinPEBuilder | Build Windows recovery media with your own drivers. | PowerShell | Install or run it
 - WinRE Manager | https://github.com/ArthurJDurand/WinRE-Manager | Repair the Windows Recovery Environment on one or many PCs. | PowerShell | Install or run it
 - WinSoftwareUpdate | https://github.com/rwidmark/WinSoftwareUpdate | Update installed software through WinGet. | PowerShell | Install or run it

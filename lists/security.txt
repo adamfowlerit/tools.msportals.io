@@ -1,6 +1,6 @@
 # Security tools
 
-250 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+249 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -204,7 +204,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ScubaGear | https://github.com/cisagov/ScubaGear | Check tenant settings against US government security baselines. | PowerShell | Install or run it
 - SecretManagement and SecretStore | https://learn.microsoft.com/en-us/powershell/utility-modules/secretmanagement/overview | Keep passwords and keys out of your PowerShell scripts. | PowerShell | Install or run it
 - Secure Boot Triage | https://endpointweekly.com/tools/secure-boot-triage.html | Explain Secure Boot status exports. | Web | Paste or type: not tested
-- SecureAppLocker | https://github.com/osmanonurkoc/SecureAppLocker | Put a password on Windows apps. | Desktop app | Install or run it
 - Security Compliance Toolkit | https://www.microsoft.com/en-us/download/details.aspx?id=55319 | Security baselines and policy analysis tools for Windows. | Desktop app | Install or run it | Includes: GPO to Policy Rules, LGPO, Policy Analyzer, Set Object Security
 - Security Copilot Snippets | https://marketplace.visualstudio.com/items?itemName=mrbrahmbhatt.security-copilot-snippets | Snippets and templates for Microsoft Security Copilot agents and plugins. | Editor extension | Install or run it
 - Security Events Explorer | https://github.com/Balzu/Security-Events-Explorer | Make sense of Windows security events. | Desktop app | Install or run it

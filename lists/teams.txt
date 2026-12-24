@@ -1,41 +1,31 @@
 # Teams tools
 
-35 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+25 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
+- a365cli | https://github.com/sozercan/a365cli | Work with mail, Teams, Planner and more from a terminal. | Command line | Install or run it | Can change your tenant
 - Adaptive Cards MCP | https://github.com/VikrantSingh01/adaptive-cards-mcp | Help AI assistants build valid Adaptive Cards for Teams and Outlook. | AI agent tool | Install or run it
-- cb365 | https://github.com/nz365guy/cb365 | Work with mail, tasks, Teams and SharePoint from a terminal. | Command line | Install or run it | Can change your tenant
 - CLI for Microsoft 365 | https://pnp.github.io/cli-microsoft365/ | Manage a Microsoft 365 tenant from Windows, macOS or Linux. | Command line | Install or run it | Can change your tenant
 - Copilot Adoption Bot | https://github.com/pnp/copilot-adoption-bot | Send staff helpful Copilot tips in Teams. | Web | Install or run it | Can change your tenant
-- Crews | https://github.com/jnavb/crews | Lightweight Microsoft Teams app for Mac, Linux and Windows. | Desktop app | Install or run it | Can change your tenant
-- graph-cli | https://github.com/afroze9/graph-cli | Manage mail, calendars, Teams chats and tasks from the command line. | Command line | Needs a sign-in | Can change your tenant
-- LazyTeams | https://github.com/agmonetti/lazyteams | Use Teams chat from the keyboard in a terminal. | Command line | Install or run it | Can change your tenant
-- Live Captions Saver | https://github.com/Zerg00s/Live-Captions-Saver | Save the live captions from a Teams meeting. | Browser extension | Install or run it
 - M365 Call Flow Visualizer | https://github.com/mozziemozz/M365CallFlowVisualizer | Draw Teams auto attendants and call queues as flowcharts. | PowerShell | Install or run it
 - m365-mcp | https://github.com/StuMason/m365-mcp | Let an AI assistant read your mail, calendar and Teams. | AI agent tool | Install or run it
 - MCP Teams Server | https://github.com/InditexTech/mcp-teams-server | Read and post Teams channel messages from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - MessageX | https://github.com/EvotecIT/PSTeams | Send notifications to Teams, Slack and Discord. Replaces PSTeams. | PowerShell | Install or run it | Can change your tenant
 - MET | https://github.com/pthoor/MET | Check email and Teams security settings. | PowerShell | Install or run it
 - Microsoft 365 Agents Toolkit | https://github.com/OfficeDev/microsoft-365-agents-toolkit | Build apps and agents for Teams and Copilot. | Editor extension | Install or run it | Can change your tenant
+- Microsoft 365 MCP Server | https://github.com/Softeria/ms-365-mcp-server | Let AI assistants work with your mail, calendar, files and Teams. | AI agent tool | Install or run it | Can change your tenant
+- Microsoft Graph MCP | https://github.com/nitin27may/ms-graph-mcp | Let an AI assistant use your mail, calendar, Teams and files. | AI agent tool | Install or run it | Can change your tenant
 - Microsoft Teams PowerShell | https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-install | Manage Teams, policies and phone settings from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Office 365 MCP Server | https://github.com/hvkshetry/office-365-mcp-server | Work with mail, files, Teams and tasks from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - OpenMinutes | https://github.com/dennisklappe/openminutes | Record and summarise Teams meetings on your own server. | Web | Install or run it
 - Playwright Teams Reporter | https://github.com/estruyf/playwright-msteams-reporter | Post Playwright test results to a Teams channel. | Command line | Install or run it | Can change your tenant
 - PnP PowerShell | https://github.com/pnp/powershell | Hundreds of commands for SharePoint, Teams and other Microsoft 365 services. | PowerShell | Install or run it | Can change your tenant
-- Rusty Teams | https://github.com/danieldaeschle/rusty-teams | Fast, unofficial Teams chat app for Windows, Linux and macOS. | Desktop app | Install or run it
 - send2teams | https://github.com/atc0005/send2teams | Send messages to a Teams channel from a script. | Command line | Install or run it | Can change your tenant
 - SIP Decoder | https://sipdecoder.ucmadscientist.com/ | Decode Teams Direct Routing call traces. | Web | Paste or type: not tested
-- Teams Chat Exporter | https://github.com/gediz/teams-web-chat-exporter | Export your own Teams chats to PDF, HTML, CSV or JSON. | Browser extension | Install or run it
-- Teams Chat Extractor | https://github.com/ingo/microsoft-teams-chat-extractor | Save chat transcripts from Teams on the web. | Browser extension | Install or run it
-- teams CLI | http://msteamscli.com/ | Read and send Teams messages from the command line. | Command line | Install or run it | Can change your tenant
-- Teams Control for Stream Deck | https://github.com/danswett/streamdeck-teams-control | Control Teams meetings from a Stream Deck. | Desktop app | Install or run it
 - Teams for Linux | https://github.com/IsmaelMartinez/teams-for-linux | Unofficial Teams desktop app for Linux. | Desktop app | Install or run it
 - Teams for Linux (Rust) | https://github.com/gutopardini/teams-linux-rs | Use Teams on Linux with an unofficial native app. | Desktop app | Install or run it | Can change your tenant
 - Teams MCP | https://github.com/floriscornel/teams-mcp | Search and send Teams chats from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Teams MCP server | https://github.com/m0nkmaster/msteams-mcp | Let an AI assistant search and read Teams messages. | AI agent tool | Install or run it | Can change your tenant
 - Teams Policy Export | https://github.com/disintegr8te/teams-policy-export | Export and document every Teams policy. | PowerShell | Install or run it
-- teams-chats-export | https://github.com/codeforkjeff/teams-chats-export | Save your Microsoft Teams chats as web pages. | Command line | Install or run it
-- teams-tui-go | https://github.com/nospor/teams-tui-go | Use Teams chat in a terminal. | Command line | Install or run it | Can change your tenant
-- teams4e | https://github.com/guibor/teams4e | Read and reply to Teams chats in Emacs. | Editor extension | Install or run it | Can change your tenant
-- Teamsly | https://teamsly.app/ | Keyboard-first way to use Microsoft Teams. | Web | Needs a sign-in | Can change your tenant
 - UcLobbyTeams | https://www.powershellgallery.com/packages/UcLobbyTeams | Check Teams versions, phones and call settings. | PowerShell | Install or run it

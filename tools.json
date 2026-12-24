@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 1910,
+"count": 1763,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -74,22 +74,6 @@
 "sourceCode": "https://github.com/soteria-security/365Inspect"
 },
 {
-"name": "7+ Taskbar Tweaker",
-"url": "https://github.com/m417z/7-Taskbar-Tweaker",
-"description": "Fine-tune the taskbar on Windows 10 and older.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"m417z"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/m417z/7-Taskbar-Tweaker"
-},
-{
 "name": "7Zip4Powershell",
 "url": "https://www.powershellgallery.com/packages/7Zip4Powershell",
 "description": "Create and open 7-Zip archives in PowerShell.",
@@ -111,7 +95,9 @@
 "description": "Work with mail, Teams, Planner and more from a terminal.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"Teams",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -208,22 +194,6 @@
 "sourceCode": "https://github.com/polymind-inc/acmebot"
 },
 {
-"name": "ACQ",
-"url": "https://github.com/ratesquant/ACQ",
-"description": "Add interpolation functions to Excel.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"ratesquant"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ratesquant/ACQ"
-},
-{
 "name": "Action1",
 "url": "https://www.action1.com/free-edition/",
 "description": "Patch and manage Windows computers from the cloud.",
@@ -263,7 +233,8 @@
 "description": "Let an AI assistant manage and audit Active Directory over LDAP.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -280,7 +251,8 @@
 "description": "Let an AI assistant manage Active Directory for several clients.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -470,7 +442,8 @@
 "description": "Help AI assistants build valid Adaptive Cards for Teams and Outlook.",
 "products": [
 "Copilot and AI",
-"Teams"
+"Teams",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -625,7 +598,8 @@
 "products": [
 "Exchange",
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Needs a sign-in",
@@ -879,7 +853,8 @@
 "description": "Give AI agents a compact command line for Azure DevOps.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -1134,7 +1109,8 @@
 "description": "Let an AI assistant work with your AKS clusters.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -1185,7 +1161,8 @@
 "description": "Agents and skills that help AI assistants write Business Central extensions.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -1439,22 +1416,6 @@
 "sourceCode": "https://github.com/yuk7/AlpineWSL"
 },
 {
-"name": "ALTRun",
-"url": "https://github.com/zhugecaomao/ALTRun",
-"description": "Find and launch apps from the keyboard.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"zhugecaomao"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/zhugecaomao/ALTRun"
-},
-{
 "name": "Anabolic",
 "url": "https://github.com/RaptorTwentyOne/Anabolic",
 "description": "A Task Manager that keeps working when the PC is overloaded.",
@@ -1568,22 +1529,6 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/MicrosoftDocs/WDAC-Toolkit"
-},
-{
-"name": "App Group",
-"url": "https://github.com/iandiv/AppGroup",
-"description": "Group apps under one taskbar icon.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"iandiv"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/iandiv/AppGroup"
 },
 {
 "name": "App Packager Desktop",
@@ -1840,7 +1785,8 @@
 "description": "Read-only command line that lets AI assistants read your Microsoft 365 mail and files.",
 "products": [
 "Copilot and AI",
-"Microsoft 365"
+"Microsoft 365",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -1850,22 +1796,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/ask-marcel/ask-marcel-office-cli"
-},
-{
-"name": "Astur",
-"url": "https://github.com/Page011/Astur",
-"description": "Arrange windows into tiles across nine workspaces.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Page011"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Page011/Astur"
 },
 {
 "name": "Atlantis",
@@ -1987,22 +1917,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Jinssi/AuthFlowMap"
-},
-{
-"name": "AutoCenter",
-"url": "https://github.com/jihedkdiss/AutoCenter",
-"description": "Centre and resize windows automatically.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"jihedkdiss"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/jihedkdiss/AutoCenter"
 },
 {
 "name": "AutoGraphPS",
@@ -2295,23 +2209,6 @@
 "canChangeTenant": true,
 "notes": "Azure charges for the alerts you use.",
 "sourceCode": "https://github.com/durrante/AVDMonitoringBaseline"
-},
-{
-"name": "Aviary",
-"url": "https://github.com/Catvert/aviary",
-"description": "Mail, calendar and task board app for Microsoft 365 and other accounts.",
-"products": [
-"Microsoft 365",
-"Exchange"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Catvert"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/Catvert/aviary"
 },
 {
 "name": "Awesome Entra",
@@ -3039,7 +2936,8 @@
 "description": "Let AI agents search and query Cosmos DB.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3137,7 +3035,8 @@
 "description": "Write AI agent workflows for Azure DevOps in Markdown.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -3202,7 +3101,8 @@
 "description": "Handle Azure DevOps work inside the GitHub Copilot app.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3299,7 +3199,8 @@
 "description": "Let an AI assistant work with Azure DevOps.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3316,7 +3217,8 @@
 "description": "Switch Azure DevOps accounts by folder for AI assistants.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3333,7 +3235,8 @@
 "description": "Connect AI assistants to Azure DevOps, in the cloud or on-premises.",
 "products": [
 "Copilot and AI",
-"Azure"
+"Azure",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3350,7 +3253,8 @@
 "description": "Microsoft's own connection between AI assistants and Azure DevOps.",
 "products": [
 "Copilot and AI",
-"Azure"
+"Azure",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3482,7 +3386,8 @@
 "description": "Let an AI assistant work with on-premises Azure DevOps.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3548,7 +3453,8 @@
 "description": "Describe an Azure design and get a diagram back.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -3582,7 +3488,8 @@
 "description": "Teach an AI assistant to draw Azure diagrams.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -4133,7 +4040,8 @@
 "description": "Ask an AI assistant what Azure services cost.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -4329,7 +4237,8 @@
 "description": "Teach AI coding agents how to plan and run Azure work.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -4458,7 +4367,8 @@
 "description": "Ask AI agents to investigate and explain your Azure tenant.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Web",
 "access": "Install or run it",
@@ -5038,7 +4948,8 @@
 "description": "Give your AI assistant Business Central development know-how.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -5071,7 +4982,8 @@
 "description": "Ask questions about Business Central telemetry in plain language.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -5365,22 +5277,6 @@
 "notes": "Proof of concept."
 },
 {
-"name": "Bloatynosy",
-"url": "https://github.com/builtbybel/Bloatynosy",
-"description": "Remove unwanted parts of Windows.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Belim"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/builtbybel/Bloatynosy"
-},
-{
 "name": "BlobLens",
 "url": "https://github.com/haseeb-140/bloblens",
 "description": "Search inside documents kept in Azure Blob Storage.",
@@ -5449,22 +5345,6 @@
 "sourceCode": "https://github.com/sql-bi/Bravo"
 },
 {
-"name": "Breeze Shell",
-"url": "https://github.com/std-microblock/breeze-shell",
-"description": "A faster, animated right-click menu for Windows.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"std-microblock"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/std-microblock/breeze-shell"
-},
-{
 "name": "Brotli-IIS",
 "url": "https://github.com/saucecontrol/Brotli-IIS",
 "description": "Add Brotli compression to IIS.",
@@ -5495,22 +5375,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/gilburns/BrowserConfigEditor"
-},
-{
-"name": "BrowseRouter",
-"url": "https://github.com/nref/BrowseRouter",
-"description": "Open each web link in the browser you choose for it.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"nref"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/nref/BrowseRouter"
 },
 {
 "name": "Build Quality Checks",
@@ -5608,7 +5472,8 @@
 "description": "Let an AI assistant manage Business Central environments.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -5625,7 +5490,8 @@
 "description": "Let an AI assistant open pages and fill in fields in Business Central.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -5907,24 +5773,6 @@
 "freeTier": "Monitoring and alerts are free. Undoing changes needs a paid product"
 },
 {
-"name": "cb365",
-"url": "https://github.com/nz365guy/cb365",
-"description": "Work with mail, tasks, Teams and SharePoint from a terminal.",
-"products": [
-"Microsoft 365",
-"Teams",
-"SharePoint"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"nz365guy"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/nz365guy/cb365"
-},
-{
 "name": "cert-manager Key Vault Sync",
 "url": "https://github.com/rdvansloten/cert-manager-key-vault-sync",
 "description": "Copy Kubernetes certificates to Azure Key Vault.",
@@ -6197,7 +6045,8 @@
 "description": "Use Claude Code inside Visual Studio.",
 "products": [
 "Copilot and AI",
-"Windows"
+"Windows",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -6269,7 +6118,8 @@
 "products": [
 "Microsoft 365",
 "SharePoint",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -6628,22 +6478,6 @@
 "sourceCode": "https://github.com/microsoft/CollectServiceFabricData"
 },
 {
-"name": "CompactRS",
-"url": "https://github.com/IRedDragonICY/compactrs",
-"description": "Shrink games and folders with Windows' built-in compression.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"IRedDragonICY"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/IRedDragonICY/compactrs"
-},
-{
 "name": "Company Portal Icons",
 "url": "https://companyportalicons.com/",
 "description": "Download app icons for Company Portal.",
@@ -6913,22 +6747,6 @@
 "sourceCode": "https://github.com/SecM8/ContentOps"
 },
 {
-"name": "Context Menu Manager (medallyon)",
-"url": "https://github.com/medallyon/ContextMenuManager",
-"description": "Manage the modern and classic Windows 11 right-click menus.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"medallyon"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/medallyon/ContextMenuManager"
-},
-{
 "name": "ContextMenu mklink",
 "url": "https://github.com/qwertycxz/ContextMenu-mklink",
 "description": "Create file and folder links from the right-click menu.",
@@ -6960,22 +6778,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/kkamegawa/ContextRelay"
-},
-{
-"name": "ContextShell",
-"url": "https://github.com/TheRayJohnson/ContextShell",
-"description": "Manage the File Explorer right-click menu. Based on Nilesoft Shell.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"TheRayJohnson"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/TheRayJohnson/ContextShell"
 },
 {
 "name": "ContinuMail Converter",
@@ -7063,22 +6865,6 @@
 "sourceCode": "https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit"
 },
 {
-"name": "Copilot Key Remapper",
-"url": "https://github.com/A-4-Atom/CopilotKeyRemap",
-"description": "Make the laptop Copilot key act as right Ctrl.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"A-4-Atom"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/A-4-Atom/CopilotKeyRemap"
-},
-{
 "name": "Copilot Studio Agent Analyser",
 "url": "https://github.com/Roelzz/mcs-agent-analyser",
 "description": "See what a Copilot Studio agent did from its export or transcript.",
@@ -7118,7 +6904,8 @@
 "description": "Build Copilot Studio agents from files with an AI assistant.",
 "products": [
 "Copilot and AI",
-"Power Platform"
+"Power Platform",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -7135,7 +6922,8 @@
 "description": "Write and test Copilot Studio agents with GitHub Copilot.",
 "products": [
 "Copilot and AI",
-"Power Platform"
+"Power Platform",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -7145,22 +6933,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/coatsy/skills-for-copilot-studio"
-},
-{
-"name": "Copilot to Markdown",
-"url": "https://github.com/ITSC-GmbH/copilot2markdown",
-"description": "Copy Copilot answers as Markdown.",
-"products": [
-"Copilot and AI"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"ITSC"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ITSC-GmbH/copilot2markdown"
 },
 {
 "name": "CopilotScope",
@@ -7179,23 +6951,6 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/microsoft/CopilotScope"
-},
-{
-"name": "Copy to Markdown",
-"url": "https://github.com/nuitsjp/CopyToMarkdownAddIn",
-"description": "Copy Excel tables as Markdown and back.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"nuitsjp"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Installs as an Excel add-in.",
-"sourceCode": "https://github.com/nuitsjp/CopyToMarkdownAddIn"
 },
 {
 "name": "Coreutils for Windows",
@@ -7277,23 +7032,6 @@
 "canChangeTenant": true
 },
 {
-"name": "Crews",
-"url": "https://github.com/jnavb/crews",
-"description": "Lightweight Microsoft Teams app for Mac, Linux and Windows.",
-"products": [
-"Teams"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"jnavb"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"notes": "Unofficial.",
-"sourceCode": "https://github.com/jnavb/crews"
-},
-{
 "name": "CrossBusExplorer",
 "url": "https://github.com/Carael/CrossBusExplorer",
 "description": "Browse and manage Azure Service Bus on any computer.",
@@ -7343,22 +7081,6 @@
 "sourceCode": "https://github.com/microsoft/CSS-Exchange"
 },
 {
-"name": "CSV to Excel Converter",
-"url": "https://marketplace.visualstudio.com/items?itemName=bigintech.csv-to-excel-converter",
-"description": "Turn a CSV file into an Excel workbook from the right-click menu.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"allenlin527"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/allenlin527/csv-to-excel"
-},
-{
 "name": "Cube Explorer for Excel",
 "url": "https://github.com/danaenayati/excel-ssas-mac",
 "description": "Connect Excel for Mac to Analysis Services cubes.",
@@ -7391,22 +7113,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/culpritsql/culprit-sql-studio"
-},
-{
-"name": "Cursor Installer Creator",
-"url": "https://github.com/Der-Floh/Cursor-Installer-Creator",
-"description": "Package mouse cursors so they install easily.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Der-Floh"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Der-Floh/Cursor-Installer-Creator"
 },
 {
 "name": "Custom SIT Builder",
@@ -7463,7 +7169,8 @@
 "description": "Let an AI assistant query Finance and Operations data.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -7582,7 +7289,8 @@
 "description": "Give AI agents facts about your Finance and Operations X++ code.",
 "products": [
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -7667,7 +7375,8 @@
 "description": "Help Copilot set up REST and GraphQL APIs over a database.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -7768,7 +7477,8 @@
 "products": [
 "Power Platform",
 "Dynamics 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -8132,7 +7842,8 @@
 "description": "Connect AI assistants to SQL Server and other databases.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -8282,7 +7993,8 @@
 "products": [
 "Defender",
 "Security",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -8309,22 +8021,6 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
-},
-{
-"name": "Definition for PowerToys Run",
-"url": "https://github.com/ruslanlap/PowerToysRun-Definition",
-"description": "Look up word meanings from PowerToys Run.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"ruslanlap"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ruslanlap/PowerToysRun-Definition"
 },
 {
 "name": "DeltaPulse",
@@ -8476,22 +8172,6 @@
 "madeByMicrosoft": true,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/PowerShell/DSC"
-},
-{
-"name": "Desktop Icon Backup Manager",
-"url": "https://github.com/mapi68/desktop-icon-backup-manager",
-"description": "Save and restore desktop icon positions.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"mapi68"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/mapi68/desktop-icon-backup-manager"
 },
 {
 "name": "Detection Rule Health",
@@ -8874,22 +8554,6 @@
 "sourceCode": "https://github.com/alt3/Docusaurus.Powershell"
 },
 {
-"name": "DPEdit",
-"url": "https://github.com/programmer2514/DPEdit",
-"description": "Set the exact position of each display.",
-"products": [
-"Windows"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"programmer2514"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/programmer2514/DPEdit"
-},
-{
 "name": "DPI",
 "url": "https://github.com/devlead/DPI",
 "description": "List a project's dependencies and send them to Azure Monitor.",
@@ -8954,22 +8618,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/thomastysong/PSDriverManagement"
-},
-{
-"name": "DropPoint",
-"url": "https://github.com/GameGodS3/DropPoint",
-"description": "Drag and drop files without lining up two windows.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"GameGodS3"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/GameGodS3/DropPoint"
 },
 {
 "name": "DSInternals",
@@ -9055,22 +8703,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/danielpetri666/DUDE-Manager"
-},
-{
-"name": "Dupe Clear",
-"url": "https://github.com/antikmozib/Dupe-Clear",
-"description": "Find and remove duplicate files.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"antikmozib"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/antikmozib/Dupe-Clear"
 },
 {
 "name": "Durable Functions Monitor",
@@ -9349,7 +8981,8 @@
 "description": "Let an AI assistant use Outlook, Gmail and other mail.",
 "products": [
 "Exchange",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Needs a sign-in",
@@ -9426,22 +9059,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/soulbit-nl/endpoint-toolbelt"
-},
-{
-"name": "Energy Star X",
-"url": "https://github.com/JasonWei512/EnergyStarX",
-"description": "Get longer battery life on Windows 11.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"JasonWei512"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/JasonWei512/EnergyStarX"
 },
 {
 "name": "Enterprise Azure Policy as Code",
@@ -9666,7 +9283,8 @@
 "description": "Search the Entra.News newsletter archive from an AI assistant.",
 "products": [
 "Entra",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -9977,7 +9595,8 @@
 "description": "Ask questions of Microsoft Graph and documentation with AI.",
 "products": [
 "Entra",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Desktop app",
 "access": "Install or run it",
@@ -10288,23 +9907,6 @@
 "notes": "Data test, 23 December 2026. In our test, the page downloaded its lookup list and searched it without sending the app ID anywhere."
 },
 {
-"name": "Excel Dark Theme Fix",
-"url": "https://github.com/matafokka/ExcelDarkThemeFix",
-"description": "Fix how Excel looks with custom dark Windows themes.",
-"products": [
-"Microsoft 365",
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"matafokka"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/matafokka/ExcelDarkThemeFix"
-},
-{
 "name": "Excel formula formatter",
 "url": "https://marketplace.visualstudio.com/items?itemName=MiguelGaray.excel-formula",
 "description": "Format, indent and highlight Excel formulas.",
@@ -10336,28 +9938,13 @@
 "canChangeTenant": false
 },
 {
-"name": "Excel Markup",
-"url": "https://github.com/Excel-projects/Excel-Markup",
-"description": "Mark up revisions in Excel workbooks.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Excel-projects"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Excel-projects/Excel-Markup"
-},
-{
 "name": "Excel MCP server (jwadow)",
 "url": "https://github.com/jwadow/mcp-excel",
 "description": "Let an AI assistant analyse Excel workbooks.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -10374,7 +9961,8 @@
 "description": "Let an AI assistant read and edit Excel workbooks.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -10401,38 +9989,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/ewc3labs/excel-power-query-editor"
-},
-{
-"name": "Excel to Graphviz",
-"url": "https://github.com/jjlong150/ExcelToGraphviz",
-"description": "Turn Excel data into relationship diagrams.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"jjlong150"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/jjlong150/ExcelToGraphviz"
-},
-{
-"name": "Excel to Markdown table",
-"url": "https://marketplace.visualstudio.com/items?itemName=csholmq.excel-to-markdown-table",
-"description": "Paste cells copied from Excel as a Markdown table.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"csholmq"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/csholmq/vscode-excel-to-markdown-table"
 },
 {
 "name": "Excel VBA Extension",
@@ -10490,7 +10046,8 @@
 "description": "Let AI assistants work in the real Excel app, including Power Query and PivotTables.",
 "products": [
 "Copilot and AI",
-"Microsoft 365"
+"Microsoft 365",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -10603,22 +10160,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Feel11ng/ExitEcho"
-},
-{
-"name": "ExplorerBlurMica",
-"url": "https://github.com/Maplespe/ExplorerBlurMica",
-"description": "Add blur, Acrylic or Mica effects to File Explorer.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Maplespe"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Maplespe/ExplorerBlurMica"
 },
 {
 "name": "Export-MDOConfig",
@@ -10742,7 +10283,8 @@
 "description": "Manage Microsoft Fabric from a terminal or an AI agent.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -10792,7 +10334,8 @@
 "products": [
 "Power BI",
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -10825,7 +10368,8 @@
 "products": [
 "Power BI",
 "Copilot and AI",
-"Azure"
+"Azure",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -11001,38 +10545,6 @@
 "sourceCode": "https://github.com/intikhab49/fairfax"
 },
 {
-"name": "Fake Beamer",
-"url": "https://github.com/sbryngelson/Fake-Beamer",
-"description": "Make PowerPoint look like LaTeX Beamer slides.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"Spencer Bryngelson"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/sbryngelson/Fake-Beamer"
-},
-{
-"name": "FancyWM",
-"url": "https://github.com/FancyWM/fancywm",
-"description": "Arrange windows in tiles automatically.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"FancyWM"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/FancyWM/fancywm"
-},
-{
 "name": "Farmer",
 "url": "https://compositionalit.github.io/farmer/",
 "description": "Write Azure deployments in F# and turn them into templates.",
@@ -11054,7 +10566,8 @@
 "description": "Run Linux-style commands on Windows without a virtual machine.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -11276,22 +10789,6 @@
 "sourceCode": "https://github.com/files-community/Files"
 },
 {
-"name": "Files and Folders on Taskbar",
-"url": "https://github.com/Valer100/Files-and-Folders-on-Taskbar",
-"description": "Pin files and folders to the taskbar.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Valer100"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Valer100/Files-and-Folders-on-Taskbar"
-},
-{
 "name": "FinOps toolkit",
 "url": "https://microsoft.github.io/finops-toolkit/",
 "description": "Reports, workbooks and automation for understanding and cutting Azure costs.",
@@ -11432,38 +10929,6 @@
 "sourceCode": "https://github.com/yoshiask/FluentStore"
 },
 {
-"name": "FluentCleaner",
-"url": "https://github.com/builtbybel/FluentCleaner",
-"description": "Clean up unneeded files on Windows.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Belim"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/builtbybel/FluentCleaner"
-},
-{
-"name": "FluentFlyout",
-"url": "https://github.com/unchihugo/FluentFlyout",
-"description": "Get better-looking media and volume pop-ups on Windows 11.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"unchihugo"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/unchihugo/FluentFlyout"
-},
-{
 "name": "FluentTaskScheduler",
 "url": "https://github.com/TRGamer-tech/FluentTaskScheduler",
 "description": "A modern view of Windows Task Scheduler.",
@@ -11493,38 +10958,6 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": true
-},
-{
-"name": "FolderMarker",
-"url": "https://github.com/ZetlHNem/FolderMarker",
-"description": "Mark Windows folders with colours.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"ZetlHNem"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ZetlHNem/FolderMarker"
-},
-{
-"name": "FolderPainter",
-"url": "https://github.com/sizwinz/FolderPainter",
-"description": "Give folders colours and symbols.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"sizwinz"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/sizwinz/FolderPainter"
 },
 {
 "name": "Foundry OSD",
@@ -11643,22 +11076,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/rikardronnkvist/G2G"
-},
-{
-"name": "GEmojiSharp",
-"url": "https://github.com/hlaueriksson/GEmojiSharp",
-"description": "Find and copy emoji from PowerToys or a terminal.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"hlaueriksson"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/hlaueriksson/GEmojiSharp"
 },
 {
 "name": "Generate Release Notes",
@@ -11969,24 +11386,6 @@
 "sourceCode": "https://github.com/merill/graphxray"
 },
 {
-"name": "graph-cli",
-"url": "https://github.com/afroze9/graph-cli",
-"description": "Manage mail, calendars, Teams chats and tasks from the command line.",
-"products": [
-"Microsoft 365",
-"Teams",
-"Exchange"
-],
-"type": "Command line",
-"access": "Needs a sign-in",
-"madeBy": [
-"afroze9"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/afroze9/graph-cli"
-},
-{
 "name": "Graph.EasyPIM",
 "url": "https://github.com/rakheshster/PowerShell-GraphEasyPIM",
 "description": "Activate your own Entra admin roles from PowerShell.",
@@ -12078,7 +11477,8 @@
 "products": [
 "Copilot and AI",
 "Microsoft 365",
-"Intune"
+"Intune",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -12121,22 +11521,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/michaelmsonne/GSAClientDiagnosticsToolkit"
-},
-{
-"name": "GTweak",
-"url": "https://github.com/Greedeks/GTweak",
-"description": "Change Windows privacy, look and service settings.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Greedeks"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Greedeks/GTweak"
 },
 {
 "name": "Guerrilla",
@@ -12347,22 +11731,6 @@
 "sourceCode": "https://github.com/minamijoyo/hcledit"
 },
 {
-"name": "HDRTray",
-"url": "https://github.com/res2k/HDRTray",
-"description": "Turn HDR on and off from the system tray.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"res2k"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/res2k/HDRTray"
-},
-{
 "name": "HeatWave for Visual Studio",
 "url": "https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17",
 "description": "Build WiX Toolset installers in Visual Studio.",
@@ -12427,22 +11795,6 @@
 "notes": "Says your data stays in your browser."
 },
 {
-"name": "Hide Icons",
-"url": "https://github.com/emp0ry/Hide-Icons",
-"description": "Show or hide desktop icons with a hotkey.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"emp0ry"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/emp0ry/Hide-Icons"
-},
-{
 "name": "Himmelblau",
 "url": "https://himmelblau-idm.org/",
 "description": "Sign in to Linux computers with Entra ID and check Intune compliance.",
@@ -12465,7 +11817,8 @@
 "description": "Build and fix Power BI reports by describing what you want.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -12583,7 +11936,8 @@
 "description": "Let an AI assistant manage Hyper-V machines.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -12634,7 +11988,8 @@
 "description": "Give an AI agent a Hyper-V machine it can use and roll back.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -12796,22 +12151,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/g4bri-3l3/IDWolf"
-},
-{
-"name": "IguanaTex",
-"url": "https://github.com/Jonathan-LeRoux/IguanaTex",
-"description": "Insert LaTeX equations into PowerPoint.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Jonathan Le Roux"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Jonathan-LeRoux/IguanaTex"
 },
 {
 "name": "IIS Administration API",
@@ -13124,28 +12463,13 @@
 "sourceCode": "https://github.com/mthorngaard/InstallScout-releases"
 },
 {
-"name": "Instrumenta",
-"url": "https://github.com/iappyx/Instrumenta",
-"description": "Add a consultant's toolbar to PowerPoint.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"iappyx"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/iappyx/Instrumenta"
-},
-{
 "name": "Intelligent Terminal",
 "url": "https://github.com/microsoft/intelligent-terminal",
 "description": "Windows Terminal with AI agents built in.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Desktop app",
 "access": "Install or run it",
@@ -13247,7 +12571,8 @@
 "description": "Ask an AI assistant who an Intune policy applies to.",
 "products": [
 "Intune",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -13615,7 +12940,8 @@
 "products": [
 "Intune",
 "Entra",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -14475,22 +13801,6 @@
 "sourceCode": "https://github.com/imabdk/intunewin-contextprep"
 },
 {
-"name": "Invisiwind",
-"url": "https://github.com/radiantly/Invisiwind",
-"description": "Hide chosen windows while you share your screen.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"radiantly"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/radiantly/Invisiwind"
-},
-{
 "name": "Invoke-DQVTesting",
 "url": "https://www.powershellgallery.com/packages/Invoke-DQVTesting",
 "description": "Run automated tests on Power BI models.",
@@ -14645,23 +13955,6 @@
 "sourceCode": "https://github.com/iswix-llc/IsWiX"
 },
 {
-"name": "ITT (Install Tweaks Tool)",
-"url": "https://github.com/emadadeldev/ittea",
-"description": "Install apps and change Windows settings from one window.",
-"products": [
-"Windows",
-"PowerShell"
-],
-"type": "PowerShell",
-"access": "Install or run it",
-"madeBy": [
-"emadadeldev"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/emadadeldev/ittea"
-},
-{
 "name": "J365 IntunePSApp",
 "url": "https://github.com/sesantanajr/J365-IntunePSApp",
 "description": "Package, test and publish Windows apps to Intune without scripting.",
@@ -14692,22 +13985,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Wisser/Jailer"
-},
-{
-"name": "JigsawWM",
-"url": "https://github.com/klesh/JigsawWM",
-"description": "Arrange windows automatically and script shortcuts.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"klesh"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/klesh/JigsawWM"
 },
 {
 "name": "Jira to Azure DevOps migrator",
@@ -14801,22 +14078,6 @@
 ]
 },
 {
-"name": "JPEG AutoRotator",
-"url": "https://github.com/chrdavis/JPEGAutoRotator",
-"description": "Turn photos the right way up from the right-click menu.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Chris Davis"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/chrdavis/JPEGAutoRotator"
-},
-{
 "name": "Jupyter Notebook for Azure DevOps",
 "url": "https://marketplace.visualstudio.com/items?itemName=ms-air-aiagility.ipynb-renderer",
 "description": "View notebook files in Azure DevOps.",
@@ -14830,22 +14091,6 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": false
-},
-{
-"name": "jxl-winthumb",
-"url": "https://github.com/saschanaz/jxl-winthumb",
-"description": "Show JPEG XL thumbnails in File Explorer.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"saschanaz"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/saschanaz/jxl-winthumb"
 },
 {
 "name": "k1drive",
@@ -15184,7 +14429,8 @@
 "description": "Ask questions of Azure Data Explorer from an AI assistant.",
 "products": [
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -15390,22 +14636,6 @@
 "sourceCode": "https://github.com/schorschii/LAPS4LINUX"
 },
 {
-"name": "LauncherX",
-"url": "https://github.com/Apollo199999999/LauncherX",
-"description": "Keep files, folders and websites in one launcher.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Apollo199999999"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Apollo199999999/LauncherX"
-},
-{
 "name": "Layer8",
 "url": "https://github.com/JBoogieman/layer8",
 "description": "Adds right-click checks and fixes to the Configuration Manager console.",
@@ -15453,22 +14683,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/PejmanNik/lazvard-message"
-},
-{
-"name": "LazyTeams",
-"url": "https://github.com/agmonetti/lazyteams",
-"description": "Use Teams chat from the keyboard in a terminal.",
-"products": [
-"Teams"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"agmonetti"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/agmonetti/lazyteams"
 },
 {
 "name": "LDAP-wrapper for Entra ID",
@@ -15772,39 +14986,6 @@
 "sourceCode": "https://github.com/lithnet/resourcemanagement-powershell"
 },
 {
-"name": "Live Captions Saver",
-"url": "https://github.com/Zerg00s/Live-Captions-Saver",
-"description": "Save the live captions from a Teams meeting.",
-"products": [
-"Teams"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"Zerg00s"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Follow your organisation's rules on recording meetings.",
-"sourceCode": "https://github.com/Zerg00s/Live-Captions-Saver"
-},
-{
-"name": "Lively Wallpaper",
-"url": "https://livelywallpaper.net",
-"description": "Use videos and web pages as your wallpaper.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Lively community"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/lively-community/lively"
-},
-{
 "name": "Locksmith",
 "url": "https://github.com/jakehildreth/Locksmith",
 "description": "Find and fix common misconfigurations in Active Directory Certificate Services.",
@@ -15964,7 +15145,8 @@
 "products": [
 "Entra",
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -15974,22 +15156,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/merill/lokka"
-},
-{
-"name": "loopd",
-"url": "https://github.com/stuffbucket/loopd",
-"description": "Export Loop pages to Markdown.",
-"products": [
-"Microsoft 365"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"stuffbucket"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/stuffbucket/loopd"
 },
 {
 "name": "Lowkey Vault",
@@ -16124,41 +15290,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/BojanBuhac/M365-Copilot-Audit-Report"
-},
-{
-"name": "M365 Copilot Chat Export",
-"url": "https://github.com/site-speed/M365-Copilot-Chat-Export-extension",
-"description": "Export Microsoft 365 Copilot chats.",
-"products": [
-"Copilot and AI",
-"Microsoft 365"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"site-speed"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/site-speed/M365-Copilot-Chat-Export-extension"
-},
-{
-"name": "M365 Copilot Chat Exporter",
-"url": "https://github.com/ingo/m365-copilot-chat-exporter",
-"description": "Export many Microsoft 365 Copilot chats at once.",
-"products": [
-"Copilot and AI",
-"Microsoft 365"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"ingo"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Needs a userscript manager.",
-"sourceCode": "https://github.com/ingo/m365-copilot-chat-exporter"
 },
 {
 "name": "M365 Incident Response Console",
@@ -16308,7 +15439,8 @@
 "products": [
 "Microsoft 365",
 "Teams",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16552,22 +15684,6 @@
 "sourceCode": "https://github.com/maester365/maester"
 },
 {
-"name": "Magpie",
-"url": "https://github.com/Blinue/Magpie",
-"description": "Enlarge a window to full screen while keeping it sharp.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Blinue"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Blinue/Magpie"
-},
-{
 "name": "Mail Flow Decision Builder",
 "url": "https://www.tiagoscarvalho.com/exchange-online/mail-flow-decision-builder-2026",
 "description": "Choose mail flow rules, connectors and sending options.",
@@ -16636,24 +15752,6 @@
 "notes": "ManageEngine's paid products are separate."
 },
 {
-"name": "Markdown in Outlook",
-"url": "https://github.com/chunliu/outlook-markdown",
-"description": "Write Outlook emails in Markdown.",
-"products": [
-"Exchange",
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"chunliu"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Installs as an Outlook add-in.",
-"sourceCode": "https://github.com/chunliu/outlook-markdown"
-},
-{
 "name": "MarkItDown",
 "url": "https://github.com/microsoft/markitdown",
 "description": "Convert Office files, PDFs and more to Markdown.",
@@ -16669,24 +15767,6 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/microsoft/markitdown"
-},
-{
-"name": "Markout",
-"url": "https://github.com/SierraSoftworks/markout",
-"description": "Write Outlook emails in Markdown.",
-"products": [
-"Exchange",
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"Sierra Softworks"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Installs as an Outlook add-in.",
-"sourceCode": "https://github.com/SierraSoftworks/markout"
 },
 {
 "name": "MCD",
@@ -16709,7 +15789,8 @@
 "description": "Let AI assistants work with Dataverse tables and data.",
 "products": [
 "Copilot and AI",
-"Power Platform"
+"Power Platform",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16726,7 +15807,8 @@
 "description": "Let AI assistants write and run KQL queries.",
 "products": [
 "Copilot and AI",
-"Azure"
+"Azure",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16743,7 +15825,8 @@
 "description": "Let AI assistants inspect, check and edit your Power Automate flows.",
 "products": [
 "Copilot and AI",
-"Power Platform"
+"Power Platform",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16760,7 +15843,8 @@
 "description": "Let an AI assistant work with Office files on your computer.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16777,7 +15861,8 @@
 "description": "Read-only SQL Server queries from an AI assistant.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16794,7 +15879,8 @@
 "description": "Read and post Teams channel messages from an AI assistant.",
 "products": [
 "Teams",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -16804,22 +15890,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/InditexTech/mcp-teams-server"
-},
-{
-"name": "md2pptx",
-"url": "https://github.com/MartinPacker/md2pptx",
-"description": "Turn Markdown into a PowerPoint presentation.",
-"products": [
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"Martin Packer"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/MartinPacker/md2pptx"
 },
 {
 "name": "MDE API GUI",
@@ -16906,22 +15976,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/ArthurJDurand/MDT-Zero-Touch-Deployment"
-},
-{
-"name": "MediaFlyout",
-"url": "https://github.com/krlvm/MediaFlyout",
-"description": "Control music and video from the system tray.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"krlvm"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/krlvm/MediaFlyout"
 },
 {
 "name": "MEM Patching Optimizer",
@@ -17011,7 +16065,8 @@
 "description": "Lets an AI agent search Message Center and Roadmap posts.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -17180,7 +16235,8 @@
 "products": [
 "Microsoft 365",
 "Security",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -17286,7 +16342,8 @@
 "description": "Use Microsoft 365 Copilot search and chat from another AI assistant.",
 "products": [
 "Copilot and AI",
-"Microsoft 365"
+"Microsoft 365",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -17336,7 +16393,9 @@
 "description": "Let AI assistants work with your mail, calendar, files and Teams.",
 "products": [
 "Copilot and AI",
-"Microsoft 365"
+"Microsoft 365",
+"Teams",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -17423,7 +16482,8 @@
 "products": [
 "Defender",
 "Security",
-"PowerShell"
+"PowerShell",
+"AI/MCP"
 ],
 "type": "PowerShell",
 "access": "Install or run it",
@@ -17539,7 +16599,8 @@
 "description": "Gives AI agents searchable knowledge of Microsoft Graph, and can call it.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -17574,7 +16635,9 @@
 "description": "Let an AI assistant use your mail, calendar, Teams and files.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"Teams",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -17758,7 +16821,8 @@
 "description": "Manage Microsoft To Do lists and tasks from an AI assistant.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -18009,22 +17073,6 @@
 "sourceCode": "https://github.com/belibug/ModuleTools"
 },
 {
-"name": "mog",
-"url": "https://github.com/visionik/mogcli",
-"description": "Work with mail, calendar, files and tasks from the command line.",
-"products": [
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"visionik"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/visionik/mogcli"
-},
-{
 "name": "monarch-kit",
 "url": "https://github.com/pm-global/monarch-kit",
 "description": "Audit an Active Directory domain and create an HTML report.",
@@ -18041,23 +17089,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/pm-global/monarch-kit"
-},
-{
-"name": "MonitorConfig",
-"url": "https://github.com/MartinGC94/MonitorConfig",
-"description": "Change monitor brightness and other settings from PowerShell.",
-"products": [
-"Windows",
-"PowerShell"
-],
-"type": "PowerShell",
-"access": "Install or run it",
-"madeBy": [
-"MartinGC94"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/MartinGC94/MonitorConfig"
 },
 {
 "name": "Monkey365",
@@ -18093,22 +17124,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/strdco/mostly-on"
-},
-{
-"name": "Mouse Without Borders for Mac",
-"url": "https://github.com/Somiona/mwb-client-macos",
-"description": "Share a mouse and keyboard between a Mac and PowerToys.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Somiona"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Somiona/mwb-client-macos"
 },
 {
 "name": "move-wsl",
@@ -18244,39 +17259,6 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
-},
-{
-"name": "MSEdgeRedirect",
-"url": "https://github.com/rcmaehl/MSEdgeRedirect",
-"description": "Open Windows search and widget links in your own browser.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Robert C. Maehl"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/rcmaehl/MSEdgeRedirect"
-},
-{
-"name": "msgcli",
-"url": "https://github.com/skylarbpayne/msgcli",
-"description": "Work with Outlook mail and calendars from the command line.",
-"products": [
-"Exchange",
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Needs a sign-in",
-"madeBy": [
-"skylarbpayne"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/skylarbpayne/msgcli"
 },
 {
 "name": "MSGraphPermissions",
@@ -18518,7 +17500,8 @@
 "description": "Let an AI assistant query a SQL Server database.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -18738,22 +17721,6 @@
 "sourceCode": "https://github.com/RogerCibrian/notapkgtool"
 },
 {
-"name": "Natural Voice SAPI Adapter",
-"url": "https://github.com/gexgd0419/NaturalVoiceSAPIAdapter",
-"description": "Use Microsoft's natural voices in older text-to-speech apps.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"gexgd0419"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/gexgd0419/NaturalVoiceSAPIAdapter"
-},
-{
 "name": "neo42 PSADT Extensions",
 "url": "https://github.com/neo42-GmbH/PSAppDeployToolKitExtensions",
 "description": "Extra functions for PSAppDeployToolkit packages.",
@@ -18770,22 +17737,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/neo42-GmbH/PSAppDeployToolKitExtensions"
-},
-{
-"name": "NetSpeedTray",
-"url": "https://github.com/erez-c137/NetSpeedTray",
-"description": "Show network speed on the Windows taskbar.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"erez-c137"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/erez-c137/NetSpeedTray"
 },
 {
 "name": "NETworkManager",
@@ -18847,22 +17798,6 @@
 "canChangeTenant": false,
 "notes": "Installs as a WordPress plugin.",
 "sourceCode": "https://github.com/NeosIT/active-directory-integration2"
-},
-{
-"name": "Nilesoft Shell",
-"url": "https://github.com/moudey/Shell",
-"description": "Customise the File Explorer right-click menu.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Nilesoft"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/moudey/Shell"
 },
 {
 "name": "NirSoft utilities",
@@ -19203,38 +18138,6 @@
 "sourceCode": "https://github.com/NexusOne23/noid-privacy"
 },
 {
-"name": "NoteExport",
-"url": "https://github.com/DilecPadovani/OneNote-Ink-Exporter",
-"description": "Export OneNote to HTML and PDF with handwriting kept.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"DilecPadovani"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/DilecPadovani/OneNote-Ink-Exporter"
-},
-{
-"name": "NoteHighlight2016",
-"url": "https://github.com/elvirbrk/NoteHighlight2016",
-"description": "Add coloured code blocks to OneNote.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"elvirbrk"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/elvirbrk/NoteHighlight2016"
-},
-{
 "name": "Notepad++",
 "url": "https://github.com/notepad-plus-plus/notepad-plus-plus",
 "description": "Text and code editor for Windows.",
@@ -19456,7 +18359,9 @@
 "description": "Work with mail, files, Teams and tasks from an AI assistant.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"Teams",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -19488,7 +18393,8 @@
 "description": "Use GitHub Copilot inside Excel, Word, PowerPoint and Outlook.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -19584,29 +18490,14 @@
 "sourceCode": "https://github.com/JanDeDobbeleer/oh-my-posh"
 },
 {
-"name": "OLEDShift",
-"url": "https://github.com/Marko19907/OLEDShift",
-"description": "Move windows slightly to help prevent OLED screen burn-in.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Marko19907"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Marko19907/OLEDShift"
-},
-{
 "name": "OneDrive and SharePoint MCP",
 "url": "https://github.com/ftaricano/mcp-onedrive-sharepoint",
 "description": "Give an AI assistant access to OneDrive and SharePoint files.",
 "products": [
 "SharePoint",
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -19700,29 +18591,13 @@
 "sourceCode": "https://github.com/djouallah/onelake_studio"
 },
 {
-"name": "OneNote Markdown",
-"url": "https://github.com/oldding/OneNote-markdown",
-"description": "Write Markdown in OneNote.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"oldding"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Installs as a OneNote add-in.",
-"sourceCode": "https://github.com/oldding/OneNote-markdown"
-},
-{
 "name": "OneNote MCP server (eshlon)",
 "url": "https://github.com/eshlon/onenotemcp",
 "description": "Let an AI assistant read and write OneNote pages.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -19739,7 +18614,8 @@
 "description": "Connect an AI assistant to your OneNote notebooks.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -19749,87 +18625,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/jacob-hartmann/onenote-mcp"
-},
-{
-"name": "OneNote to Markdown",
-"url": "https://github.com/segunak/one-note-to-markdown",
-"description": "Export OneNote notebooks to Markdown.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Segun Akinyemi"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/segunak/one-note-to-markdown"
-},
-{
-"name": "onenote-cli (Aaron Meyers)",
-"url": "https://github.com/aaron-meyers/onenote-cli",
-"description": "Export OneNote notebooks to Markdown from Windows.",
-"products": [
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"Aaron Meyers"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/aaron-meyers/onenote-cli"
-},
-{
-"name": "onenote-cli (snomiao)",
-"url": "https://github.com/snomiao/onenote-cli",
-"description": "Search and open OneNote pages from the command line.",
-"products": [
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Needs a sign-in",
-"madeBy": [
-"snomiao"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/snomiao/onenote-cli"
-},
-{
-"name": "onenote-dump",
-"url": "https://github.com/genericmoniker/onenote-dump",
-"description": "Convert a OneNote notebook to Markdown.",
-"products": [
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"genericmoniker"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/genericmoniker/onenote-dump"
-},
-{
-"name": "Open Calendar Companion",
-"url": "https://github.com/shanselman/opencalendarcompanion",
-"description": "Tiny taskbar apps for your calendar, colleagues and files.",
-"products": [
-"Microsoft 365",
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Scott Hanselman"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/shanselman/opencalendarcompanion"
 },
 {
 "name": "Open in WSL Terminal",
@@ -19870,7 +18665,8 @@
 "products": [
 "Copilot and AI",
 "Microsoft 365",
-"Intune"
+"Intune",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -19999,22 +18795,6 @@
 "sourceCode": "https://github.com/tranquilit/OpenRSAT"
 },
 {
-"name": "Optimizer",
-"url": "https://github.com/hellzerg/optimizer",
-"description": "Turn off Windows features you don't want.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"hellzerg"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/hellzerg/optimizer"
-},
-{
 "name": "ORCA",
 "url": "https://github.com/cammurray/orca",
 "description": "Compare Defender for Office 365 settings with recommended practice.",
@@ -20047,22 +18827,6 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "notes": "Comes with the Windows SDK, not as a separate download."
-},
-{
-"name": "OSCPoint",
-"url": "https://github.com/phuvf/oscpoint",
-"description": "Control PowerPoint shows from lighting and stage software.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"phuvf"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/phuvf/oscpoint"
 },
 {
 "name": "OSD and OSDCloud",
@@ -20121,7 +18885,8 @@
 "products": [
 "Exchange",
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -20133,28 +18898,13 @@
 "sourceCode": "https://github.com/littlebearapps/outlook-assistant"
 },
 {
-"name": "Outlook CalDav Synchronizer",
-"url": "https://github.com/aluxnimm/outlookcaldavsynchronizer",
-"description": "Sync classic Outlook with Google, Nextcloud and other calendar servers.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"aluxnimm"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/aluxnimm/outlookcaldavsynchronizer"
-},
-{
 "name": "Outlook Classic MCP",
 "url": "https://github.com/anasahmed07/Outlook-Classic-MCP",
 "description": "Let an AI assistant use classic Outlook on your computer.",
 "products": [
 "Exchange",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -20166,28 +18916,13 @@
 "sourceCode": "https://github.com/anasahmed07/Outlook-Classic-MCP"
 },
 {
-"name": "Outlook Google Calendar Sync",
-"url": "https://www.outlookgooglecalendarsync.com/",
-"description": "Sync Outlook and Google calendars.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"phw198"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/phw198/OutlookGoogleCalendarSync"
-},
-{
 "name": "Outlook Local MCP",
 "url": "https://github.com/desek/outlook-local-mcp",
 "description": "Let an AI assistant use Outlook mail and calendars.",
 "products": [
 "Exchange",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Needs a sign-in",
@@ -20204,7 +18939,8 @@
 "description": "Use an Outlook.com or Hotmail mailbox from an AI assistant.",
 "products": [
 "Exchange",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -20214,23 +18950,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/mpalermiti/outlook-mcp"
-},
-{
-"name": "Outlook on the Desktop",
-"url": "https://outlookonthedesktop.com/",
-"description": "Pin your Outlook calendar, inbox or tasks to the Windows desktop.",
-"products": [
-"Microsoft 365",
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"mscrivo"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/mscrivo/OotD"
 },
 {
 "name": "Outlook to Azure DevOps",
@@ -20249,23 +18968,6 @@
 "canChangeTenant": true,
 "notes": "Installs as an Outlook add-in.",
 "sourceCode": "https://github.com/amd989/OutlookADOIntegration"
-},
-{
-"name": "outlook-cli",
-"url": "https://github.com/mhattingpete/outlook-cli",
-"description": "Read and send Outlook mail from a terminal.",
-"products": [
-"Exchange",
-"Microsoft 365"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"mhattingpete"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/mhattingpete/outlook-cli"
 },
 {
 "name": "Package Support Framework",
@@ -20487,7 +19189,8 @@
 "description": "View Power BI reports in VS Code and show them to an AI assistant.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -20520,7 +19223,8 @@
 "description": "Command line for Power BI models and reports, designed for AI coding agents.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -20537,7 +19241,8 @@
 "description": "Give AI assistants a readable copy of a Power BI model.",
 "products": [
 "Copilot and AI",
-"Power BI"
+"Power BI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -20667,7 +19372,8 @@
 "description": "Let an AI assistant read and edit Power BI files without Power BI Desktop.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -20693,22 +19399,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Harukafly/Peek"
-},
-{
-"name": "Per-Monitor Taskbar",
-"url": "https://github.com/nikoleinonen/per-monitor-taskbar",
-"description": "Hide the taskbar on some monitors only.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"nikoleinonen"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/nikoleinonen/per-monitor-taskbar"
 },
 {
 "name": "Performance Toolkit for Business Central",
@@ -20788,24 +19478,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/PhoenixPE/PhoenixPE"
-},
-{
-"name": "Pi for Excel",
-"url": "https://github.com/tmustier/pi-for-excel",
-"description": "AI sidebar for Excel that works with several AI models.",
-"products": [
-"Microsoft 365",
-"Copilot and AI"
-],
-"type": "AI agent tool",
-"access": "Install or run it",
-"madeBy": [
-"tmustier"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Experimental. You bring your own AI account.",
-"sourceCode": "https://github.com/tmustier/pi-for-excel"
 },
 {
 "name": "PIM Dashboard",
@@ -21117,7 +19789,8 @@
 "products": [
 "Copilot and AI",
 "SharePoint",
-"Microsoft 365"
+"Microsoft 365",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21263,22 +19936,6 @@
 "sourceCode": "https://github.com/riedyw/PoshFunctions"
 },
 {
-"name": "Positioner",
-"url": "https://github.com/s0d3s/Positioner",
-"description": "Save and restore desktop icons across several monitors.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"s0d3s"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/s0d3s/Positioner"
-},
-{
 "name": "Power Apps Fusion Studio",
 "url": "https://marketplace.visualstudio.com/items?itemName=VladimiroLuis.powerapps-fusion-studio",
 "description": "Edit Power Apps source files in VS Code.",
@@ -21299,7 +19956,8 @@
 "description": "Let an AI assistant write Power Automate Desktop flows.",
 "products": [
 "Power Platform",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21380,7 +20038,8 @@
 "description": "Teach AI coding assistants to build Power BI models and reports.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21430,7 +20089,8 @@
 "description": "Query and change Power BI models from an AI assistant.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21447,7 +20107,8 @@
 "description": "Keep a catalogue of your team's Power BI metrics.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Web",
 "access": "Install or run it",
@@ -21465,7 +20126,8 @@
 "description": "Let AI assistants build and change Power BI semantic models.",
 "products": [
 "Copilot and AI",
-"Power BI"
+"Power BI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21766,7 +20428,8 @@
 "description": "Teach AI coding assistants to build on Power Platform.",
 "products": [
 "Power Platform",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21903,7 +20566,8 @@
 "description": "Let an AI assistant test a Power App like a real user.",
 "products": [
 "Power Platform",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -21995,7 +20659,8 @@
 "description": "Let an AI assistant build slides in PowerPoint.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -22012,7 +20677,8 @@
 "description": "Let AI assistants build and edit slides in the real PowerPoint app.",
 "products": [
 "Copilot and AI",
-"Microsoft 365"
+"Microsoft 365",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -22145,7 +20811,8 @@
 "products": [
 "Microsoft 365",
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -22235,22 +20902,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Hart365/PP-MD"
-},
-{
-"name": "PPTypst",
-"url": "https://github.com/Splines/pptypst",
-"description": "Add neat equations to PowerPoint with Typst.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"Splines"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Splines/pptypst"
 },
 {
 "name": "PR Hub",
@@ -22351,22 +21002,6 @@
 "canChangeTenant": false
 },
 {
-"name": "ProDeck",
-"url": "https://github.com/rodrigolourencofarinha/ProDeck",
-"description": "Align, tidy and edit PowerPoint slides faster.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"Rodrigo Farinha"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/rodrigolourencofarinha/ProDeck"
-},
-{
 "name": "Profile Explorer",
 "url": "https://github.com/microsoft/profile-explorer",
 "description": "Find what slows a Windows program down.",
@@ -22415,24 +21050,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/tomkerkhove/promitor"
-},
-{
-"name": "Prospect Mail",
-"url": "https://github.com/julian-alarcon/prospect-mail",
-"description": "Outlook on the web as an app for Linux, Mac and Windows.",
-"products": [
-"Exchange",
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Julian Alarcon"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"notes": "Unofficial.",
-"sourceCode": "https://github.com/julian-alarcon/prospect-mail"
 },
 {
 "name": "Prowler",
@@ -22673,23 +21290,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Sleepw4lker/PSCertificateEnrollment"
-},
-{
-"name": "PSClock",
-"url": "https://www.powershellgallery.com/packages/PSClock",
-"description": "Show a clock or countdown on your desktop.",
-"products": [
-"Windows",
-"PowerShell"
-],
-"type": "PowerShell",
-"access": "Install or run it",
-"madeBy": [
-"Jeff Hicks"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/jdhitsolutions/PSClock"
 },
 {
 "name": "PSCloudPC",
@@ -23315,7 +21915,8 @@
 "description": "Find out why Purview retention isn't working, using an AI assistant.",
 "products": [
 "Purview",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -23409,22 +22010,6 @@
 "sourceCode": "https://github.com/ittytheitstar/PurviewPS"
 },
 {
-"name": "PyDebloatX",
-"url": "https://github.com/Teraskull/PyDebloatX",
-"description": "Remove the apps that come with Windows 10.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Teraskull"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Teraskull/PyDebloatX"
-},
-{
 "name": "Pynsist",
 "url": "https://github.com/takluyver/pynsist",
 "description": "Build Windows installers for Python programs.",
@@ -23504,38 +22089,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer"
-},
-{
-"name": "QuickNotes for PowerToys Run",
-"url": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes",
-"description": "Take and search notes from PowerToys Run.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"ruslanlap"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes"
-},
-{
-"name": "QuickPane",
-"url": "https://github.com/lso2/QuickPane",
-"description": "Add grouped favourites to File Explorer.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"lso2"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/lso2/QuickPane"
 },
 {
 "name": "Quorum",
@@ -23740,22 +22293,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Azure-Player/Real-Time-Data-Simulator"
-},
-{
-"name": "Rebound",
-"url": "https://github.com/IviriusCommunity/Rebound",
-"description": "Replace old Windows apps with modern versions.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Ivirius Community"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/IviriusCommunity/Rebound"
 },
 {
 "name": "Rebuild-WinREPartition",
@@ -23979,7 +22516,8 @@
 "description": "Let an AI assistant edit paginated reports.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -24340,23 +22878,6 @@
 "sourceCode": "https://github.com/damienvanrobaeys/Run-in-Sandbox"
 },
 {
-"name": "Rusty Teams",
-"url": "https://github.com/danieldaeschle/rusty-teams",
-"description": "Fast, unofficial Teams chat app for Windows, Linux and macOS.",
-"products": [
-"Teams"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Daniel Daeschle"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Uses the access tokens from your Teams web sign-in. Not a Microsoft app.",
-"sourceCode": "https://github.com/danieldaeschle/rusty-teams"
-},
-{
 "name": "RustyFiles",
 "url": "https://github.com/gelenmedya/rustyfiles",
 "description": "Browse files in a fast, tabbed file manager.",
@@ -24445,22 +22966,6 @@
 "notes": "Its page says exports stay in your browser and only an anonymous count is sent."
 },
 {
-"name": "RyTuneX",
-"url": "https://github.com/rayenghanmi/RyTuneX",
-"description": "Remove unwanted apps and tune Windows.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Rayen Ghanmi"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/rayenghanmi/RyTuneX"
-},
-{
 "name": "S.DS.P",
 "url": "https://github.com/jformacek/S.DS.P",
 "description": "Work with Active Directory and other LDAP directories quickly.",
@@ -24509,22 +23014,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/eesmer/sambad-tui"
-},
-{
-"name": "sambar",
-"url": "https://github.com/TheAjaykrishnanR/sambar",
-"description": "A customisable status bar for Windows 11.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"TheAjaykrishnanR"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/TheAjaykrishnanR/sambar"
 },
 {
 "name": "Sambervise",
@@ -24630,7 +23119,8 @@
 "description": "Inspect Configuration Manager from an AI assistant, with safeguards on changes.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -24886,23 +23376,6 @@
 "notes": "Says your data stays in your browser."
 },
 {
-"name": "SecureAppLocker",
-"url": "https://github.com/osmanonurkoc/SecureAppLocker",
-"description": "Put a password on Windows apps.",
-"products": [
-"Windows",
-"Security"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"osmanonurkoc"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/osmanonurkoc/SecureAppLocker"
-},
-{
 "name": "Security Compliance Toolkit",
 "url": "https://www.microsoft.com/en-us/download/details.aspx?id=55319",
 "description": "Security baselines and policy analysis tools for Windows.",
@@ -24966,7 +23439,8 @@
 "Security",
 "Defender",
 "Azure",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -25012,22 +23486,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/claudiospizzi/SecurityFever"
-},
-{
-"name": "Seelen UI",
-"url": "https://github.com/eythaann/Seelen-UI",
-"description": "Give the Windows desktop a new look and layout.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"eythaann"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/eythaann/Seelen-UI"
 },
 {
 "name": "Semantic Link Labs",
@@ -25100,7 +23558,8 @@
 "description": "Let an AI assistant read and change Power BI models.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -25118,7 +23577,8 @@
 "description": "Build and test Power BI models in VS Code, alongside an AI assistant.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -25517,7 +23977,8 @@
 "description": "Move classic SharePoint pages to modern ones with AI help.",
 "products": [
 "SharePoint",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -25831,7 +24292,8 @@
 "description": "Teach AI assistants to work with Microsoft Fabric.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -25873,22 +24335,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/MBulli/SmartCommandlineArgs"
-},
-{
-"name": "SmartContextMenu",
-"url": "https://github.com/AlexanderPro/SmartContextMenu",
-"description": "Add extra window controls such as always on top and transparency.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"AlexanderPro"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/AlexanderPro/SmartContextMenu"
 },
 {
 "name": "SMB Best Practice Tool",
@@ -26009,22 +24455,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/andrii-k-vovk01/SolutionComponentComparerTool"
-},
-{
-"name": "SophiApp",
-"url": "https://github.com/farag2/SophiApp-for-Windows",
-"description": "Fine-tune Windows 11 settings.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Team Sophia"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/farag2/SophiApp-for-Windows"
 },
 {
 "name": "sp_WhoIsActive",
@@ -26624,7 +25054,8 @@
 "description": "Let an AI assistant explore and query SQL Server.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -26641,7 +25072,8 @@
 "description": "Let an AI assistant query SQL Server.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -26658,7 +25090,8 @@
 "description": "Give AI assistants controlled access to several SQL Servers.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -26675,7 +25108,8 @@
 "description": "Let an AI assistant work with SQL Server.",
 "products": [
 "SQL Server",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -27129,38 +25563,6 @@
 "sourceCode": "https://github.com/Pro-Sharp/ado-stacked-pull-requests-extension"
 },
 {
-"name": "Stage Manager for Windows",
-"url": "https://github.com/awaescher/StageManager",
-"description": "Group open windows at the side of the screen.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Andreas Wäscher"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/awaescher/StageManager"
-},
-{
-"name": "Startify",
-"url": "https://github.com/lixkote/Startify",
-"description": "A Windows 10 style Start menu for Windows 11.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"lixkote"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/lixkote/Startify"
-},
-{
 "name": "StarWind V2V Converter",
 "url": "https://www.starwindsoftware.com/starwind-v2v-converter",
 "description": "Convert virtual machines between Hyper-V, Azure and other formats.",
@@ -27424,38 +25826,6 @@
 "sourceCode": "https://github.com/Yamato-Security/suzaku"
 },
 {
-"name": "SVG Preview",
-"url": "https://github.com/SickSartori/svg-preview",
-"description": "See SVG pictures in File Explorer.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"SickSartori"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/SickSartori/svg-preview"
-},
-{
-"name": "SVG thumbnails for Windows",
-"url": "https://github.com/ThioJoe/win-svg-thumbs-rust",
-"description": "Show SVG thumbnails in File Explorer.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"ThioJoe"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ThioJoe/win-svg-thumbs-rust"
-},
-{
 "name": "SvRooij.ContentPrep.Cmdlet",
 "url": "https://www.powershellgallery.com/packages/SvRooij.ContentPrep.Cmdlet",
 "description": "Create and unpack .intunewin files.",
@@ -27504,22 +25874,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/FaserF/SwitchCraft"
-},
-{
-"name": "SwitchExplorer",
-"url": "https://github.com/LesFerch/SwitchExplorer",
-"description": "Switch between the Windows 10 and Windows 11 versions of File Explorer.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"LesFerch"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/LesFerch/SwitchExplorer"
 },
 {
 "name": "SwitchHunt",
@@ -27808,22 +26162,6 @@
 "sourceCode": "https://github.com/ibaxo/tsql-step-debugger"
 },
 {
-"name": "Tabame",
-"url": "https://github.com/Far-Se/tabame",
-"description": "Replace the Windows taskbar menu and add quick shortcuts.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Far-Se"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Far-Se/tabame"
-},
-{
 "name": "Table Data Editor for Business Central",
 "url": "https://github.com/Drakonian/data-editor-for-bc",
 "description": "View and change table data in Business Central.",
@@ -27846,7 +26184,8 @@
 "description": "Turn Tableau workbooks into Power BI projects with an AI assistant.",
 "products": [
 "Power BI",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -27881,7 +26220,8 @@
 "description": "Help AI coding agents build and deploy Dataverse solutions.",
 "products": [
 "Power Platform",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -27909,38 +26249,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Sleepw4lker/TameMyCerts"
-},
-{
-"name": "Taskbar Groups Fluent",
-"url": "https://github.com/Mun1to/TaskbarGroupsFluent",
-"description": "Group taskbar shortcuts into one icon.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Mun1to"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Mun1to/TaskbarGroupsFluent"
-},
-{
-"name": "taskbar-monitor",
-"url": "https://github.com/leandrosa81/taskbar-monitor",
-"description": "Show processor, memory and network graphs on the taskbar.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"leandrosa81"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/leandrosa81/taskbar-monitor"
 },
 {
 "name": "TaskUnZip for SSIS",
@@ -28008,70 +26316,6 @@
 "sourceCode": "https://github.com/microsoft/TeamMate"
 },
 {
-"name": "Teams Chat Exporter",
-"url": "https://github.com/gediz/teams-web-chat-exporter",
-"description": "Export your own Teams chats to PDF, HTML, CSV or JSON.",
-"products": [
-"Teams"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"gediz"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/gediz/teams-web-chat-exporter"
-},
-{
-"name": "Teams Chat Extractor",
-"url": "https://github.com/ingo/microsoft-teams-chat-extractor",
-"description": "Save chat transcripts from Teams on the web.",
-"products": [
-"Teams"
-],
-"type": "Browser extension",
-"access": "Install or run it",
-"madeBy": [
-"ingo"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ingo/microsoft-teams-chat-extractor"
-},
-{
-"name": "teams CLI",
-"url": "http://msteamscli.com/",
-"description": "Read and send Teams messages from the command line.",
-"products": [
-"Teams"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"osodevops"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/osodevops/ms-teams-cli"
-},
-{
-"name": "Teams Control for Stream Deck",
-"url": "https://github.com/danswett/streamdeck-teams-control",
-"description": "Control Teams meetings from a Stream Deck.",
-"products": [
-"Teams"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"danswett"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/danswett/streamdeck-teams-control"
-},
-{
 "name": "Teams for Linux",
 "url": "https://github.com/IsmaelMartinez/teams-for-linux",
 "description": "Unofficial Teams desktop app for Linux.",
@@ -28109,7 +26353,8 @@
 "description": "Search and send Teams chats from an AI assistant.",
 "products": [
 "Teams",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -28126,7 +26371,8 @@
 "description": "Let an AI assistant search and read Teams messages.",
 "products": [
 "Teams",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -28153,71 +26399,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/disintegr8te/teams-policy-export"
-},
-{
-"name": "teams-chats-export",
-"url": "https://github.com/codeforkjeff/teams-chats-export",
-"description": "Save your Microsoft Teams chats as web pages.",
-"products": [
-"Teams"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"codeforkjeff"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/codeforkjeff/teams-chats-export"
-},
-{
-"name": "teams-tui-go",
-"url": "https://github.com/nospor/teams-tui-go",
-"description": "Use Teams chat in a terminal.",
-"products": [
-"Teams"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"nospor"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/nospor/teams-tui-go"
-},
-{
-"name": "teams4e",
-"url": "https://github.com/guibor/teams4e",
-"description": "Read and reply to Teams chats in Emacs.",
-"products": [
-"Teams"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"guibor"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"sourceCode": "https://github.com/guibor/teams4e"
-},
-{
-"name": "Teamsly",
-"url": "https://teamsly.app/",
-"description": "Keyboard-first way to use Microsoft Teams.",
-"products": [
-"Teams"
-],
-"type": "Web",
-"access": "Needs a sign-in",
-"madeBy": [
-"Mayur Rawte"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": true,
-"notes": "Unofficial.",
-"sourceCode": "https://github.com/mayurrawte/teamsly"
 },
 {
 "name": "TeamViewer Cleanup Tool",
@@ -28714,22 +26895,6 @@
 "sourceCode": "https://github.com/EvotecIT/TheDashboard"
 },
 {
-"name": "thide",
-"url": "https://github.com/amnweb/thide",
-"description": "Show or hide the taskbar from the tray or command line.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"amnweb"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/amnweb/thide"
-},
-{
 "name": "Thio Background App Notifier",
 "url": "https://github.com/ThioJoe/Thio-Background-App-Notifier",
 "description": "Tell you when an app adds a service or scheduled task.",
@@ -28760,38 +26925,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/gilburns/Third-Party-Patcher"
-},
-{
-"name": "ThreadPilot",
-"url": "https://github.com/PrimeBuild-pc/ThreadPilot",
-"description": "Choose which processor cores and priority each app gets.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"PrimeBuild"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/PrimeBuild-pc/ThreadPilot"
-},
-{
-"name": "Thumbico",
-"url": "https://github.com/aurelitec/thumbico",
-"description": "See and save the icon of any file.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Aurelitec"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/aurelitec/thumbico"
 },
 {
 "name": "Tiny Tracker",
@@ -28832,7 +26965,8 @@
 "description": "Use Microsoft To Do from an AI assistant.",
 "products": [
 "Microsoft 365",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -28842,22 +26976,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/fabienbutz/microsoft-todo-mcp"
-},
-{
-"name": "Top Most Friend",
-"url": "https://github.com/flashwave/topmostfriend",
-"description": "Keep any window on top.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"flashwave"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/flashwave/topmostfriend"
 },
 {
 "name": "Topaz",
@@ -28943,38 +27061,6 @@
 "sourceCode": "https://github.com/smourier/TraceSpy"
 },
 {
-"name": "TranslucentTB",
-"url": "https://github.com/TranslucentTB/TranslucentTB",
-"description": "Make the Windows taskbar see-through.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"TranslucentTB"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/TranslucentTB/TranslucentTB"
-},
-{
-"name": "Tray Weather",
-"url": "https://github.com/FelixdelasPozas/TrayWeather",
-"description": "Show the local weather in the system tray.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Felix de las Pozas"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/FelixdelasPozas/TrayWeather"
-},
-{
 "name": "TrayLight",
 "url": "https://headsinthecloud.blog/",
 "description": "A tray app showing device details to users and support.",
@@ -28990,22 +27076,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/daniel-fraubaum/TrayLight"
-},
-{
-"name": "TrayToolbar",
-"url": "https://github.com/brondavies/TrayToolbar",
-"description": "Bring back taskbar folder menus in Windows 11.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"brondavies"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/brondavies/TrayToolbar"
 },
 {
 "name": "TreeMap Disk Visualizer",
@@ -29120,22 +27190,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/tsqllint/tsqllint-vscode-extension"
-},
-{
-"name": "Twinkle Tray",
-"url": "https://github.com/xanderfrangos/twinkle-tray",
-"description": "Change monitor brightness from the system tray.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Xander Frangos"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/xanderfrangos/twinkle-tray"
 },
 {
 "name": "UcLobbyTeams",
@@ -29420,24 +27474,6 @@
 "sourceCode": "https://github.com/m417z/UWPSpy"
 },
 {
-"name": "Vaquill for Word",
-"url": "https://github.com/Vaquill-AI/ms-word-addin",
-"description": "Review and draft contracts in Word with AI.",
-"products": [
-"Microsoft 365",
-"Copilot and AI"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"Vaquill AI"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"notes": "Needs your own AI provider key.",
-"sourceCode": "https://github.com/Vaquill-AI/ms-word-addin"
-},
-{
 "name": "Variable Toolbox",
 "url": "https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-variable-tasks",
 "description": "Set and change variables during a pipeline run.",
@@ -29567,39 +27603,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/himselfv/viper"
-},
-{
-"name": "VirtualDesktop",
-"url": "https://github.com/MScholtes/VirtualDesktop",
-"description": "Manage Windows virtual desktops from the command line.",
-"products": [
-"Windows"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"MScholtes"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/MScholtes/VirtualDesktop"
-},
-{
-"name": "VirtualDesktop PowerShell module",
-"url": "https://github.com/MScholtes/PSVirtualDesktop",
-"description": "Manage Windows virtual desktops from PowerShell.",
-"products": [
-"Windows",
-"PowerShell"
-],
-"type": "PowerShell",
-"access": "Install or run it",
-"madeBy": [
-"MScholtes"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/MScholtes/PSVirtualDesktop"
 },
 {
 "name": "Visual Studio Code",
@@ -29895,22 +27898,6 @@
 "canChangeTenant": false
 },
 {
-"name": "Whim",
-"url": "https://github.com/dalyIsaac/Whim",
-"description": "Arrange windows automatically, with scripting and plugins.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"dalyIsaac"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/dalyIsaac/Whim"
-},
-{
 "name": "WhoGetsIt",
 "url": "https://whogetsit.app/",
 "description": "Model who gets an Intune policy or app, using made-up names.",
@@ -30056,38 +28043,6 @@
 "sourceCode": "https://github.com/win-acme/win-acme"
 },
 {
-"name": "Win11 Toggle Rounded Corners",
-"url": "https://github.com/rich-ayr/win11-toggle-rounded-corners",
-"description": "Turn off rounded window corners.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"rich-ayr"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/rich-ayr/win11-toggle-rounded-corners"
-},
-{
-"name": "Win11 Virtual Desktop Extension",
-"url": "https://github.com/starise/win11-virtual-desktop-extension",
-"description": "Add shortcuts and mouse wheel switching to virtual desktops.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"starise"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/starise/win11-virtual-desktop-extension"
-},
-{
 "name": "Win11Migrator",
 "url": "https://github.com/AuthorityGate/Win11Migrator",
 "description": "Move apps, files and settings to a new Windows 11 PC.",
@@ -30205,22 +28160,6 @@
 "sourceCode": "https://github.com/winboat-org/winboat"
 },
 {
-"name": "WinContextTweaker",
-"url": "https://github.com/zWolfrost/WinContextTweaker",
-"description": "Edit the Windows right-click menu.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"zWolfrost"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/zWolfrost/WinContextTweaker"
-},
-{
 "name": "WinDbg",
 "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/",
 "description": "Find out why Windows or a program crashed.",
@@ -30241,7 +28180,8 @@
 "description": "Debug Windows crashes in WinDbg with an AI assistant.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -30251,38 +28191,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/glslang/windbg-mcp"
-},
-{
-"name": "Windhawk",
-"url": "https://github.com/ramensoftware/windhawk",
-"description": "Customise Windows with community add-ons.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Ramen Software"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/ramensoftware/windhawk"
-},
-{
-"name": "Windhawk Backup Manager",
-"url": "https://github.com/osmanonurkoc/Windhawk-Backup-Manager",
-"description": "Back up and restore Windhawk mods and settings.",
-"products": [
-"Windows"
-],
-"type": "PowerShell",
-"access": "Install or run it",
-"madeBy": [
-"osmanonurkoc"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/osmanonurkoc/Windhawk-Backup-Manager"
 },
 {
 "name": "WinDirStat",
@@ -30299,22 +28207,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/windirstat/windirstat"
-},
-{
-"name": "Windows 11 Context Menu Manager",
-"url": "https://github.com/branhill/windows-11-context-menu-manager",
-"description": "Turn off unwanted entries in the Windows 11 right-click menu.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"branhill"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/branhill/windows-11-context-menu-manager"
 },
 {
 "name": "Windows 11 Patch Tracker",
@@ -30476,22 +28368,6 @@
 "sourceCode": "https://github.com/abdullah-erturk/Windows-Backup-Restore-Tool"
 },
 {
-"name": "Windows Context Menu Tools",
-"url": "https://github.com/VincentBounce/Windows-Context-Menu-Tools",
-"description": "Add handy commands to the right-click menu.",
-"products": [
-"Windows"
-],
-"type": "Command line",
-"access": "Install or run it",
-"madeBy": [
-"VincentBounce"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/VincentBounce/Windows-Context-Menu-Tools"
-},
-{
 "name": "Windows Diagnostics Toolkit",
 "url": "https://github.com/0x0bug/windows-diagnostics-toolkit",
 "description": "Create security, speed and crash reports for a PC.",
@@ -30599,7 +28475,8 @@
 "description": "Let an AI assistant diagnose and tidy a Windows PC.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -30649,7 +28526,8 @@
 "products": [
 "Windows",
 "Security",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -30825,22 +28703,6 @@
 "sourceCode": "https://github.com/Timthreetwelve/WUView"
 },
 {
-"name": "Windows Virtual Desktop Helper",
-"url": "https://github.com/dankrusi/WindowsVirtualDesktopHelper",
-"description": "Show the current virtual desktop and switch with hotkeys.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"dankrusi"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/dankrusi/WindowsVirtualDesktopHelper"
-},
-{
 "name": "WindowsAccessControl",
 "url": "https://github.com/raandree/WindowsAccessControl",
 "description": "Manage Windows file, registry and other permissions.",
@@ -30908,22 +28770,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/jdhitsolutions/WindowsUpdateSetting"
-},
-{
-"name": "WinDynamicDesktop",
-"url": "https://github.com/t1m0thyj/WinDynamicDesktop",
-"description": "Change your wallpaper with the time of day.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"t1m0thyj"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/t1m0thyj/WinDynamicDesktop"
 },
 {
 "name": "winevdm",
@@ -31012,7 +28858,8 @@
 "description": "Manage Windows apps from Gemini CLI.",
 "products": [
 "Windows",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -31435,39 +29282,6 @@
 "sourceCode": "https://github.com/galenblakeman/WinMon"
 },
 {
-"name": "WinOpt",
-"url": "https://github.com/filippobrundia/WinOpt",
-"description": "Change Windows 11 privacy and app settings, with an undo.",
-"products": [
-"Windows",
-"PowerShell"
-],
-"type": "PowerShell",
-"access": "Install or run it",
-"madeBy": [
-"filippobrundia"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/filippobrundia/WinOpt"
-},
-{
-"name": "WinPaletter",
-"url": "https://github.com/Abdelrhman-AK/WinPaletter",
-"description": "Change Windows colours, cursors and sounds.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"Abdelrhman-AK"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/Abdelrhman-AK/WinPaletter"
-},
-{
 "name": "WinPE Builder",
 "url": "https://github.com/cmartineztech/WinPEBuilder",
 "description": "Build Windows recovery media with your own drivers.",
@@ -31712,22 +29526,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/WoeUSB/WoeUSB-ng"
-},
-{
-"name": "WordGit",
-"url": "https://github.com/QTH1225/WordGit",
-"description": "Keep a version history of Word documents.",
-"products": [
-"Microsoft 365"
-],
-"type": "Editor extension",
-"access": "Install or run it",
-"madeBy": [
-"QTH1225"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/QTH1225/WordGit"
 },
 {
 "name": "WorkbookLens",
@@ -32271,22 +30069,6 @@
 "sourceCode": "https://github.com/bgreenwell/xleak"
 },
 {
-"name": "XLerate",
-"url": "https://github.com/omegarhovega/XLerate",
-"description": "Speed up financial modelling in Excel and spot errors.",
-"products": [
-"Microsoft 365"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"omegarhovega"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/omegarhovega/XLerate"
-},
-{
 "name": "XLIDE",
 "url": "https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.xlide",
 "description": "Edit Office VBA code in VS Code.",
@@ -32374,7 +30156,8 @@
 "description": "Let AI coding assistants read and carefully change Dataverse.",
 "products": [
 "Power Platform",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "AI agent tool",
 "access": "Install or run it",
@@ -32514,38 +30297,6 @@
 "sourceCode": "https://github.com/f2calv/yamlizr"
 },
 {
-"name": "YASB",
-"url": "https://github.com/amnweb/yasb",
-"description": "Add a custom status bar to Windows.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"amnweb"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/amnweb/yasb"
-},
-{
-"name": "YotePad",
-"url": "https://github.com/YPODIN/YotePad",
-"description": "Use a classic-style Notepad on Windows 11.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"YPODIN"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/YPODIN/YotePad"
-},
-{
 "name": "Zactra Terraform Plan Viewer",
 "url": "https://tools.zactra.com/terraform-plan-viewer",
 "description": "View a plan in a structured layout.",
@@ -32560,22 +30311,6 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "notes": "State and plan files can hold secrets: check where they go before using real ones."
-},
-{
-"name": "Zebar",
-"url": "https://github.com/glzr-io/zebar",
-"description": "Build your own taskbars and desktop widgets.",
-"products": [
-"Windows"
-],
-"type": "Desktop app",
-"access": "Install or run it",
-"madeBy": [
-"glzr-io"
-],
-"madeByMicrosoft": false,
-"canChangeTenant": false,
-"sourceCode": "https://github.com/glzr-io/zebar"
 },
 {
 "name": "Zero Trust Assessment",

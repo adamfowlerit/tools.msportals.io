@@ -1,10 +1,9 @@
 # SharePoint tools
 
-40 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+39 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
-- cb365 | https://github.com/nz365guy/cb365 | Work with mail, tasks, Teams and SharePoint from a terminal. | Command line | Install or run it | Can change your tenant
 - CLI for Microsoft 365 | https://pnp.github.io/cli-microsoft365/ | Manage a Microsoft 365 tenant from Windows, macOS or Linux. | Command line | Install or run it | Can change your tenant
 - CLI for Microsoft 365 for VS Code | https://github.com/pnp/vscode-cli-microsoft365 | Write CLI for Microsoft 365 scripts faster in VS Code. | Editor extension | Install or run it
 - CLI for Microsoft 365 MCP Server | https://github.com/pnp/cli-microsoft365-mcp-server | Run CLI for Microsoft 365 commands by asking an AI assistant. | AI agent tool | Install or run it | Can change your tenant
