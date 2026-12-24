@@ -79,3 +79,6 @@ nav a[aria-current] { color:var(--green); text-decoration:none; }
 .action { display:inline-block; padding:10px 16px; border:1px solid var(--green); border-radius:6px; color:var(--green); text-decoration:none; }
 .action.main { background:var(--green); color:var(--on-green); }
 .action:hover { text-decoration:underline; }
+
+/* The long title would fill four lines on a phone */
+@media (max-width: 600px) { header h1 { font-size: 20px; line-height: 1.35; } }
