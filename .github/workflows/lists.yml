@@ -1,0 +1,60 @@
+name: Update tool lists
+
+# When the tools in index.html change, rebuild llms.txt, tools.json, tools.txt and lists/,
+# which AI apps read.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/scripts/build_lists.py'
+      - '.github/workflows/lists.yml'
+
+permissions:
+  contents: write   # commit the lists
+  pages: write      # request a Pages build afterwards
+
+concurrency:
+  group: lists
+
+jobs:
+  build-lists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main, so an earlier run's commit is included
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build the lists
+        run: python .github/scripts/build_lists.py
+
+      - name: Commit the lists
+        id: commit
+        run: |
+          git add llms.txt tools.json tools.txt lists
+          if git diff --cached --quiet; then
+            echo "The lists are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update tool lists"
+          # Another push may have landed while this ran
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN don't trigger a GitHub Pages build on their own:
+      # https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
