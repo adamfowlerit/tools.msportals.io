@@ -1,0 +1,679 @@
+# Windows tools
+
+673 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- 1Remote | https://1remote.github.io/ | Launch and organise RDP, SSH and other remote sessions. | Desktop app | Install or run it
+- 7+ Taskbar Tweaker | https://github.com/m417z/7-Taskbar-Tweaker | Fine-tune the taskbar on Windows 10 and older. | Desktop app | Install or run it
+- AaronLocker V2 | https://github.com/AaronMargosis/AaronLockerV2 | Allow only trusted programs to run, using AppLocker. | PowerShell | Install or run it
+- ACME-ADCS Server | https://github.com/glatzert/ACME-Server-ADCS | Issue certificates automatically from your own Windows certificate authority. | Desktop app | Install or run it
+- Action1 | https://www.action1.com/free-edition/ | Patch and manage Windows computers from the cloud. | Web | Install or run it | Free tier: Free for the first 200 endpoints
+- Active Directory Management Framework | https://github.com/ActiveDirectoryManagementFramework/DomainManagement | Define how your Active Directory domain should look, then test and apply it. | PowerShell | Install or run it
+- Active Directory MCP | https://github.com/alpadalar/ActiveDirectoryMCP | Let an AI assistant manage and audit Active Directory over LDAP. | AI agent tool | Install or run it | Can change your tenant
+- Active Directory MCP server (DevSkillsIT) | https://github.com/DevSkillsIT/Skills-MCP-Active-Directory | Let an AI assistant manage Active Directory for several clients. | AI agent tool | Install or run it
+- Active Directory Tier Model | https://github.com/microsoft/ActiveDirectoryTierModel | Deploy and audit a tiered admin structure in Active Directory. | PowerShell | Install or run it
+- ActiveDirectoryCSDsc | https://github.com/dsccommunity/ActiveDirectoryCSDsc | Set up Active Directory Certificate Services with DSC. | PowerShell | Install or run it
+- AD ACL Scanner | https://github.com/canix1/ADACLScanner | Report who has permissions on Active Directory objects. | PowerShell | Install or run it
+- AD Manager | https://github.com/karanikn/AD_Manager | Manage Active Directory, DNS, DHCP and shares from one window. | PowerShell | Install or run it | Can change your tenant
+- AD Manager (jniltinho) | https://github.com/jniltinho/ad-manager | Manage Windows or Samba Active Directory by web, desktop or command line. | Web | Install or run it
+- AD Privileged Audit | https://github.com/ziesemer/ad-privileged-audit | Quick read-only security reports on Active Directory. | PowerShell | Install or run it
+- AD Time Converter | https://lodit.net/en/tools/ad-time | Convert Active Directory time values to dates. | Web | Paste or type: not tested
+- AD Tools | https://github.com/chrisdfennell/ad-tools | Manage Active Directory from a web page. | Web | Install or run it
+- AD_MNG | https://github.com/DarienRahl/AD_MNG | Modern replacement for Active Directory Users and Computers, with bulk editing. | Desktop app | Install or run it
+- ADAudit | https://www.powershellgallery.com/packages/ADAudit | Record and test the state of Active Directory. | PowerShell | Install or run it
+- ADCSTools | https://github.com/richardhicks/adcstools | Manage Active Directory Certificate Services. | PowerShell | Install or run it
+- ADDS Tool | https://github.com/DavidGeeraerts/ADDS_Tool | Search and report on Active Directory from a simple menu. | Command line | Install or run it
+- ADeleg | https://github.com/mtth-bfft/adeleg | List every delegated permission in Active Directory and flag risky ones. | Desktop app | Install or run it
+- ADEssentials | https://github.com/EvotecIT/ADEssentials | Everyday Active Directory commands and reports, such as replication and stale computers. | PowerShell | Install or run it
+- ADFS Diagnostic Tracing | https://github.com/CSS-Identity/ADFS-Diag | Collect the logs Microsoft support needs for AD FS problems. | PowerShell | Install or run it
+- ADGraph | https://www.powershellgallery.com/packages/ADGraph | Draw a map of Active Directory group membership. | PowerShell | Install or run it
+- ADM Scope | https://admscope.com/ | Browse Group Policy templates and compare GPO backups. | Web | Paste or type: nothing sent in our test
+- ADMC | https://github.com/altlinux/admc | Manage Active Directory users, computers and policies from Linux. | Desktop app | Install or run it
+- Admin Template Converter | https://admintemplate.intunestuff.com/ | Convert Administrative Template policies to Settings Catalog. | Web | Needs a sign-in
+- AdminImagenOffline | https://github.com/SOFTMAXTER/AdminImagenOffline | Edit Windows images from a menu. | PowerShell | Install or run it
+- AdminSignal tools | https://www.adminsignal.com/tools | Patching, packaging and error code helpers. | Web | Paste or type: not tested | Free tier: Also sells Pro kits | Includes: BitLocker Compliance Dashboard, CMTrace Log Analyser, Dell BIOS and Driver Pilot Planner, Deployment Diagnostic Wizards, Endpoint Security Report, Intune & ConfigMgr Error Code & Log Lookup, Intune and ConfigMgr Log Navigator, Intune and SCCM Incident Triage, Intune app packaging and remediation library, Intune Deployment Intelligence, Intune Win32 Deployment Workbench, Intune Win32 Detection Script Generator, Intune Win32 Install Command & Return Code Builder, Microsoft 365 and Entra ID Sign-in Triage, Patch Tuesday rollout planner, PowerShell Report Builder, PowerShell Script Library, SCCM Client Health Centre, TPM and Secure Boot Checker, Windows 11 26H2 Fleet Readiness Planner, Windows Estate Health Dashboard, Windows lifecycle dashboard, Windows Patch Compliance Analyser, Windows Update Centre, Windows Update Troubleshooter
+- AdminToolbox | https://www.powershellgallery.com/packages/AdminToolbox | A set of everyday admin commands. | PowerShell | Install or run it | Can change your tenant
+- ADMX Viewer | https://gpedit.tplant.com.au/ | Browse Group Policy ADMX settings. | Web | No access or data needed
+- ADPulse | https://github.com/Naif-Asiri/ADPulse | Check the health and security of Active Directory. | PowerShell | Install or run it
+- ADRAPI | https://github.com/ffquintella/adrapi | Manage Active Directory through a web API. | Web | Install or run it
+- ADSec | https://www.powershellgallery.com/packages/ADSec | Manage permissions in Active Directory. | PowerShell | Install or run it
+- ADSys | https://github.com/ubuntu/adsys | Apply Group Policy to Ubuntu computers. | Command line | Install or run it
+- ADTimeline | https://github.com/ANSSI-FR/ADTimeline | Show when Active Directory objects changed, for investigations. | PowerShell | Install or run it
+- AlpineWSL | https://github.com/yuk7/AlpineWSL | Run Alpine Linux on WSL. | Command line | Install or run it
+- ALTRun | https://github.com/zhugecaomao/ALTRun | Find and launch apps from the keyboard. | Desktop app | Install or run it
+- Anabolic | https://github.com/RaptorTwentyOne/Anabolic | A Task Manager that keeps working when the PC is overloaded. | Desktop app | Install or run it
+- AnyConvertVM | https://github.com/maringantis/AnyConvertVM | Convert virtual machine disks for Hyper-V and others. | Desktop app | Install or run it
+- AOVPNTools | https://github.com/richardhicks/aovpntools | Set up and troubleshoot Always On VPN servers. | PowerShell | Install or run it
+- App Control Policy Wizard | https://github.com/MicrosoftDocs/WDAC-Toolkit | Build Windows application control policies without editing XML. | Desktop app | Install or run it
+- App Group | https://github.com/iandiv/AppGroup | Group apps under one taskbar icon. | Desktop app | Install or run it
+- App Packager Desktop | https://github.com/jasonulbright/app-packager-desktop | Package common apps for Configuration Manager, Intune and WSUS. | Desktop app | Install or run it | Can change your tenant
+- AppGeek | https://github.com/techygeekshome/AppGeek | Update every app on your PC in one go. | Desktop app | Install or run it
+- AppxBackup | https://github.com/DeltaGa/AppxBackup.Module | Back up and restore Windows Store apps. | PowerShell | Install or run it
+- Arch WSL | https://github.com/VSWSL/Arch-WSL | Install Arch Linux on WSL from the Microsoft Store. | Command line | Install or run it
+- ArchWSL | https://github.com/yuk7/ArchWSL | Run Arch Linux on WSL. | Command line | Install or run it
+- ArchWSL2 | https://github.com/sileshn/ArchWSL2 | Run Arch Linux on WSL 2. | Command line | Install or run it
+- ArkDeploy Toolkit | https://github.com/ArkDeployDev/ArkDeployToolkit | Capture and deploy Windows images from Windows PE. | PowerShell | Install or run it
+- As Built Report for Active Directory | https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD | Document an Active Directory forest as a Word, HTML or text report. | PowerShell | Install or run it
+- Astur | https://github.com/Page011/Astur | Arrange windows into tiles across nine workspaces. | Desktop app | Install or run it
+- Attack Surface Analyzer | https://github.com/microsoft/AttackSurfaceAnalyzer | See what an installer changed that could affect security. | Command line | Install or run it
+- AuditTAP | https://www.powershellgallery.com/packages/ATAPAuditor | Check Windows against security standards. | PowerShell | Install or run it
+- AutoCenter | https://github.com/jihedkdiss/AutoCenter | Centre and resize windows automatically. | Desktop app | Install or run it
+- AutoHotkey | https://github.com/AutoHotkey/AutoHotkey | Automate Windows with hotkeys and simple scripts. | Desktop app | Install or run it
+- AutomatedLab | https://github.com/AutomatedLab/AutomatedLab | Build whole test labs on Hyper-V or Azure from a short script. | PowerShell | Install or run it
+- Autopilot Assistant | https://github.com/mabdulkadr/Autopilot-Assistant | Collect and upload Windows Autopilot hardware details. | Desktop app | Install or run it | Can change your tenant
+- Autopilot Branding | https://github.com/mtniehaus/AutopilotBranding | Customise Windows during Autopilot setup, from wallpaper to removed apps. | PowerShell | Install or run it
+- Autopilot Manager | https://github.com/okieselbach/Autopilot-Manager | Self-hosted service for registering Autopilot devices with approval. | Web | Install or run it | Can change your tenant
+- Autopilot Monitor | https://www.autopilotmonitor.com/ | Watch Autopilot enrolments as they happen. | Web | Needs a sign-in | Free tier: Has a paid Pro plan
+- Autopilot Registration Tool | https://github.com/MrOlof/autopilot-tool | Register devices from the setup screen without sharing admin sign-ins. | Web | Install or run it | Can change your tenant
+- AutopilotQR | https://autopilotqr.app | Scan the setup screen QR code to pre-associate a device. | Web | Needs a sign-in | Can change your tenant
+- AutopilotSnap | https://autopilotsnap.msnugget.com/ | Turn an Autopilot QR code into a CSV. | Web | Paste or type: not tested
+- AutoRuns PowerShell module | https://www.powershellgallery.com/packages/AutoRuns | List everything that starts with Windows. | PowerShell | Install or run it
+- AVD Feed + Connect | https://github.com/shakeelosmani/avd_feed_connect | Connect to Azure Virtual Desktop and Windows 365 from Linux. | Desktop app | Install or run it
+- AzureSignTool | https://github.com/vcsjones/AzureSignTool | Sign Windows files with a certificate held in Azure Key Vault. | Command line | Install or run it
+- BastionFlow | https://github.com/ypoulis-hub/BastionFlow | Connect to Azure machines through Bastion with Entra sign-in. | Desktop app | Install or run it
+- Baulk | https://github.com/baulk/baulk | A small portable package manager for Windows. | Command line | Install or run it
+- BCD-SYS | https://github.com/jpz4085/BCD-SYS | Repair Windows startup files from Linux or macOS. | Command line | Install or run it
+- Better Windows Services | https://github.com/donislawdev/BetterWindowsServices | Replacement for the Services console with search, previews and a record of what changed. | Desktop app | Install or run it
+- BitlockerTimer | https://github.com/patatoish/BitlockerTimer | Show BitLocker encryption progress in a small bar. | Desktop app | Install or run it
+- Bloatynosy | https://github.com/builtbybel/Bloatynosy | Remove unwanted parts of Windows. | Desktop app | Install or run it
+- BlueTuxedo | https://github.com/jakehildreth/BlueTuxedo | Find and fix common DNS mistakes in Active Directory. | PowerShell | Install or run it | Can change your tenant
+- Breeze Shell | https://github.com/std-microblock/breeze-shell | A faster, animated right-click menu for Windows. | Desktop app | Install or run it
+- Brotli-IIS | https://github.com/saucecontrol/Brotli-IIS | Add Brotli compression to IIS. | Desktop app | Install or run it
+- BrowseRouter | https://github.com/nref/BrowseRouter | Open each web link in the browser you choose for it. | Desktop app | Install or run it
+- Bulk Crap Uninstaller | https://www.bcuninstaller.com/ | Remove many unwanted apps at once. | Desktop app | Install or run it
+- Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
+- Carbon | https://www.powershellgallery.com/packages/Carbon | Automate the setup of Windows servers and IIS. | PowerShell | Install or run it
+- Cayosoft Guardian Protector | https://www.cayosoft.com/products/guardian/guardian-protector/ | Watch Active Directory, Entra and Microsoft 365 for risky changes and threats. | Desktop app | Install or run it | Free tier: Monitoring and alerts are free. Undoing changes needs a paid product
+- CertAdmin | https://www.powershellgallery.com/packages/CertAdmin | Manage server certificates and who can use them. | PowerShell | Install or run it
+- ceterion Packaging Framework | https://github.com/ceterion/PackagingFramework | Standard way to script Windows app packages. | PowerShell | Install or run it
+- ChangeWindows | https://changewindows.org/ | Track Windows versions and builds. | Web | No access or data needed
+- Check UEFI Secure Boot Variables | https://github.com/cjee21/Check-UEFISecureBootVariables | See whether a PC has the updated Secure Boot certificates. | PowerShell | Install or run it
+- check_by_powershell | https://github.com/NETWAYS/check_by_powershell | Run Icinga checks on Windows computers remotely. | Command line | Install or run it
+- CheckCA2023 | https://github.com/claude-boucher/CheckCA2023 | Check whether a PC has the 2023 Secure Boot certificate update. | PowerShell | Install or run it
+- Chocolatey | https://chocolatey.org/ | Package manager for installing and updating Windows software. | Command line | Install or run it | Free tier: Open source edition is free; business editions are paid
+- Claude Code for Visual Studio | https://github.com/firish/claude_code_vs | Use Claude Code inside Visual Studio. | Editor extension | Install or run it
+- CleanupMonster | https://github.com/EvotecIT/CleanupMonster | Find, disable and remove stale computers in Active Directory. | PowerShell | Install or run it
+- Cloud Policy Preferences | https://www.cloudpolicypreferences.com/ | Group Policy Preferences-style drives, printers and registry settings. | Web | Needs a sign-in
+- CMClientCenter | https://github.com/snowmountainer/CMClientCenter | Troubleshoot Configuration Manager clients, rebuilt from the older Client Center. | Desktop app | Install or run it
+- Cmder | https://github.com/cmderdev/cmder | A portable console package for Windows with Git and Unix commands. | Desktop app | Install or run it
+- CMHealthCheck | https://github.com/Skatterbrainz/CMHealthCheck | Collect Configuration Manager health data into a report. | PowerShell | Install or run it
+- CMTrace Open | https://github.com/adamgell/cmtraceopen | Read Intune and Configuration Manager logs. | Desktop app | Install or run it
+- CMTrace.dev | https://cmtrace.dev/ | Read SCCM and Intune log files in the browser. | Web | Paste or type: nothing sent in our test
+- CodeNav | https://github.com/sboulema/CodeNav | See the outline of a code file in Visual Studio. | Editor extension | Install or run it
+- Codist | https://github.com/wmjordan/Codist | Improve highlighting and navigation in Visual Studio. | Editor extension | Install or run it
+- CompactRS | https://github.com/IRedDragonICY/compactrs | Shrink games and folders with Windows' built-in compression. | Desktop app | Install or run it
+- ComputerCleanup | https://github.com/systommy/ComputerCleanup | Free up disk space on Windows safely. | PowerShell | Install or run it
+- ConEmu | https://conemu.github.io/ | Run several Windows consoles as tabs and splits in one window. | Desktop app | Install or run it
+- ConfigMgr Lab Builder | https://github.com/jasonulbright/configmgr-lab-builder | Build a Configuration Manager test lab on Hyper-V. | PowerShell | Install or run it
+- ConfigMgrCBDsc | https://github.com/dsccommunity/ConfigMgrCBDsc | Set up and configure Configuration Manager with DSC. | PowerShell | Install or run it
+- Containers Toolkit | https://github.com/microsoft/containers-toolkit | Install and set up containerd and related tools on Windows. | PowerShell | Install or run it
+- Context Menu Manager (medallyon) | https://github.com/medallyon/ContextMenuManager | Manage the modern and classic Windows 11 right-click menus. | Desktop app | Install or run it
+- ContextMenu mklink | https://github.com/qwertycxz/ContextMenu-mklink | Create file and folder links from the right-click menu. | Desktop app | Install or run it
+- ContextShell | https://github.com/TheRayJohnson/ContextShell | Manage the File Explorer right-click menu. Based on Nilesoft Shell. | Desktop app | Install or run it
+- Convert-Etl2Pcapng | https://www.powershellgallery.com/packages/Convert-Etl2Pcapng | Turn Windows network traces into files Wireshark can open. | PowerShell | Install or run it
+- Copilot Key Remapper | https://github.com/A-4-Atom/CopilotKeyRemap | Make the laptop Copilot key act as right Ctrl. | Desktop app | Install or run it
+- Coreutils for Windows | https://github.com/microsoft/coreutils | Linux-style file and text commands that run natively on Windows. | Command line | Install or run it
+- CrystalDiskInfo | https://github.com/hiyohiyo/CrystalDiskInfo | Check the health and temperature of drives. | Desktop app | Install or run it
+- Cursor Installer Creator | https://github.com/Der-Floh/Cursor-Installer-Creator | Package mouse cursors so they install easily. | Desktop app | Install or run it
+- Customize Visual Studio Window Title | https://github.com/mayerwin/vs-customize-window-title | Tell Visual Studio windows apart by their titles. | Editor extension | Install or run it
+- DashFlow | https://bg-red.github.io/dashflow/ | See Azure Virtual Desktop dashboards for several tenants. | Web | Needs a sign-in
+- DBA Dash | https://dbadash.com/ | Monitor the health and performance of many SQL Servers. | Desktop app | Install or run it
+- dbatools | https://dbatools.io/ | Migrate, back up, test and manage SQL Server from PowerShell. | PowerShell | Install or run it
+- DebianDC | https://github.com/eesmer/DebianDC | Run an Active Directory domain controller on Debian with a graphical interface. | Desktop app | Install or run it
+- Defender for Endpoint Client Analyzer | https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-windows | Check why a device has trouble with Defender for Endpoint. | Command line | Install or run it
+- Definition for PowerToys Run | https://github.com/ruslanlap/PowerToysRun-Definition | Look up word meanings from PowerToys Run. | Desktop app | Install or run it
+- Dependencies | https://github.com/lucasg/Dependencies | Find the DLL files a program needs and which are missing. | Desktop app | Install or run it
+- Deploy Office | https://github.com/asheroto/Deploy-Office | Install the latest Microsoft Office from a tiny installer. | Desktop app | Install or run it
+- Deployment Editor | https://github.com/tugich/DeploymentEditor | Visually build PowerShell App Deployment Toolkit packages. | Desktop app | Install or run it | Can change your tenant
+- DeployWorkstation | https://github.com/Pnwcomputers/DeployWorkstation | Set up new Windows PCs with one script kit. | PowerShell | Install or run it
+- Desired State Configuration v3 | https://github.com/PowerShell/DSC | Describe how a machine should be set up and keep it that way. | Command line | Install or run it | Can change your tenant
+- Desktop Icon Backup Manager | https://github.com/mapi68/desktop-icon-backup-manager | Save and restore desktop icon positions. | Desktop app | Install or run it
+- DeviceManager | https://github.com/MartinGC94/DeviceManager | Manage Windows devices and drivers from PowerShell. | PowerShell | Install or run it
+- Devolutions Labs | https://github.com/Devolutions/devolutions-labs | Build an Active Directory test lab on Hyper-V. | PowerShell | Install or run it
+- DevToys | https://devtoys.app/ | Convert, format and test text and data offline. | Desktop app | Install or run it
+- DFIR Hub | https://dfirhub.com | Look up Windows forensic evidence and how to collect it. | Web | Access not checked
+- DFIRWS | https://github.com/reuteras/dfirws | Investigate suspicious files inside Windows Sandbox. | PowerShell | Install or run it
+- DiskSpd | https://github.com/microsoft/diskspd | Measure disk and storage performance. | Command line | Install or run it
+- DISMTools | https://github.com/CodingWonders/DISMTools | A graphical front end for DISM to service Windows images. | Desktop app | Install or run it
+- Ditto | https://github.com/sabrogden/Ditto | Keep and search a history of everything you copy. | Desktop app | Install or run it
+- DMDE | https://dmde.com/ | Recover lost files and repair partitions on damaged or formatted disks. | Desktop app | Install or run it | Free tier: The free version recovers up to 4,000 files from a folder at a time
+- Document ConfigMgr | https://github.com/paulwetter/DocumentConfigMgrCB | Document your whole Configuration Manager site. | PowerShell | Install or run it
+- DPEdit | https://github.com/programmer2514/DPEdit | Set the exact position of each display. | Command line | Install or run it
+- Driver Store Manager | https://github.com/villepispa/driver-store-manager | Find and remove old drivers. | PowerShell | Install or run it
+- DriverManagement | https://www.powershellgallery.com/packages/DriverManagement | Update drivers on Dell and Lenovo PCs. | PowerShell | Install or run it
+- DropPoint | https://github.com/GameGodS3/DropPoint | Drag and drop files without lining up two windows. | Desktop app | Install or run it
+- dsregcmd Reader | https://endpointweekly.com/tools/dsregcmd-reader.html | Explain dsregcmd output in plain English. | Web | Paste or type: not tested
+- Dupe Clear | https://github.com/antikmozib/Dupe-Clear | Find and remove duplicate files. | Desktop app | Install or run it
+- EguibarIT | https://github.com/vreguibar/EguibarIT | Build a tiered admin model in Active Directory. | PowerShell | Install or run it
+- Endpoint Toolbelt | https://github.com/soulbit-nl/endpoint-toolbelt | Lets staff fix common app install and Windows problems on Intune devices themselves. | Desktop app | Install or run it
+- Energy Star X | https://github.com/JasonWei512/EnergyStarX | Get longer battery life on Windows 11. | Desktop app | Install or run it
+- Eric Zimmerman's Tools | https://ericzimmerman.github.io/ | Read Windows event logs, registry files and other traces when investigating a PC. | Desktop app | Install or run it | Includes: AmcacheParser, AppCompatCacheParser, bstrings, EvtxECmd, EZViewer, Hasher, iisGeoLocate, JLECmd, JumpList Explorer, LECmd, MFTECmd, MFTExplorer, PECmd, RBCmd, RecentFileCacheParser, RECmd, Registry Explorer, RLA, SBECmd, SDB Explorer, ShellBags Explorer, SQLECmd, SrumECmd, SumECmd, TimeApp, Timeline Explorer, VSCMount, WxTCmd, XWFIM
+- EthicalInsight | https://github.com/AlchemiistCreative/EthicalInsight | Collect audit events from several domain controllers in one place. | Web | Install or run it
+- ETWAnalyzer | https://github.com/Siemens-Healthineers/ETWAnalyzer | Analyse many Windows performance traces at once. | Command line | Install or run it
+- etwprof | https://github.com/Donpedro13/etwprof | Profile native Windows apps. | Command line | Install or run it
+- EtwSuite | https://github.com/Idov31/EtwSuite | Browse and record Windows event tracing data. | Desktop app | Install or run it
+- Evergreen | https://github.com/EUCPilots/evergreen-module | Look up the latest version and download link for common Windows apps. | PowerShell | Install or run it
+- EverythingPowerToys | https://github.com/lin-ycv/EverythingPowerToys | Search files instantly from PowerToys Run. | Desktop app | Install or run it
+- EverythingToolbar | https://github.com/srwi/EverythingToolbar | Search every file from the Windows taskbar. | Desktop app | Install or run it
+- Excel Dark Theme Fix | https://github.com/matafokka/ExcelDarkThemeFix | Fix how Excel looks with custom dark Windows themes. | Desktop app | Install or run it
+- ExchangeDsc | https://github.com/dsccommunity/ExchangeDsc | Install and configure Exchange Server with DSC. | PowerShell | Install or run it
+- ExitEcho | https://github.com/Feel11ng/ExitEcho | See what keeps running after you close an app. | Desktop app | Install or run it
+- ExplorerBlurMica | https://github.com/Maplespe/ExplorerBlurMica | Add blur, Acrylic or Mica effects to File Explorer. | Desktop app | Install or run it
+- FancyWM | https://github.com/FancyWM/fancywm | Arrange windows in tiles automatically. | Desktop app | Install or run it
+- fauxnix | https://github.com/20000419/fauxnix | Run Linux-style commands on Windows without a virtual machine. | Command line | Install or run it
+- Fedora Remix for WSL | https://github.com/WhitewaterFoundry/Fedora-Remix-for-WSL | Run a version of Fedora tuned for WSL. | Command line | Install or run it
+- Fedora WSL | https://github.com/VSWSL/Fedora-WSL | Install Fedora on WSL from the Microsoft Store. | Command line | Install or run it
+- FFU Builder | https://rbalsleymsft.github.io/FFU/ | Build a fully updated Windows image, with apps and drivers, for fast installs. | PowerShell | Install or run it
+- Fibratus | https://github.com/rabbitstack/fibratus | Detect threats on Windows as they happen. | Command line | Install or run it
+- Fido | https://github.com/pbatard/Fido | Download official Windows ISO files. | PowerShell | Install or run it
+- File Converter | https://github.com/Tichau/FileConverter | Convert and compress files from the right-click menu. | Desktop app | Install or run it
+- File Explorer (omeryanar) | https://github.com/omeryanar/FileExplorer | A tabbed alternative to Windows File Explorer. | Desktop app | Install or run it
+- File2Startup | https://github.com/ElektroStudios/File2Startup | Make a program start with Windows. | Desktop app | Install or run it
+- Files | https://files.community | Use a modern replacement for File Explorer. | Desktop app | Install or run it
+- Files and Folders on Taskbar | https://github.com/Valer100/Files-and-Folders-on-Taskbar | Pin files and folders to the taskbar. | Desktop app | Install or run it
+- Fluent Store | https://github.com/yoshiask/FluentStore | Search the Microsoft Store, WinGet and more together. | Desktop app | Install or run it
+- FluentCleaner | https://github.com/builtbybel/FluentCleaner | Clean up unneeded files on Windows. | Desktop app | Install or run it
+- FluentFlyout | https://github.com/unchihugo/FluentFlyout | Get better-looking media and volume pop-ups on Windows 11. | Desktop app | Install or run it
+- FluentTaskScheduler | https://github.com/TRGamer-tech/FluentTaskScheduler | A modern view of Windows Task Scheduler. | Desktop app | Install or run it
+- FolderMarker | https://github.com/ZetlHNem/FolderMarker | Mark Windows folders with colours. | Desktop app | Install or run it
+- FolderPainter | https://github.com/sizwinz/FolderPainter | Give folders colours and symbols. | Desktop app | Install or run it
+- Foundry OSD | https://github.com/foundry-osd/foundry | Build USB, ISO or network boot media that installs Windows 11, with a guided screen for technicians. | Desktop app | Install or run it
+- FreePartition | https://github.com/rfiori/FreePartition | Manage disk partitions and recover deleted files. | Desktop app | Install or run it
+- FSLogix Doctor | https://github.com/xGreeny/fslogix-doctor | Explain FSLogix errors and how to fix them. | PowerShell | Install or run it
+- G2G | https://github.com/rikardronnkvist/G2G | Keep a history of Group Policy changes in Git. | PowerShell | Install or run it
+- GEmojiSharp | https://github.com/hlaueriksson/GEmojiSharp | Find and copy emoji from PowerToys or a terminal. | Desktop app | Install or run it
+- GetCert2 | https://github.com/GeorgeSchiro/GetCert2 | Get and renew website certificates automatically on Windows. | Desktop app | Install or run it
+- GetStoreApp | https://github.com/Gaoyifei1011/GetStoreApp | Download Microsoft Store apps for offline install. | Desktop app | Install or run it
+- Git Credential Manager | https://github.com/git-ecosystem/git-credential-manager | Sign in to Azure Repos and GitHub from Git safely. | Command line | Install or run it
+- Git Diff Margin | https://github.com/laurentkempe/GitDiffMargin | See Git changes beside your code in Visual Studio. | Editor extension | Install or run it
+- Git for Command Palette | https://github.com/niels9001/CommandPalette-Git | Open your Git projects from PowerToys Command Palette. | Desktop app | Install or run it
+- godap | https://github.com/Macmod/godap | Browse and edit Active Directory in a terminal. | Command line | Install or run it | Can change your tenant
+- GoInterruptPolicy | https://github.com/spddl/GoInterruptPolicy | View and change how Windows devices share processor interrupts. | Desktop app | Install or run it
+- GPORais | https://gporais.com/ | Search Group Policy settings and registry keys. | Web | No access or data needed
+- GPOZaurr | https://github.com/EvotecIT/GPOZaurr | Report on Group Policy problems and fix many of them. | PowerShell | Install or run it
+- GPU Task Manager | https://github.com/shanselman/gputaskman | See what is using your graphics card's memory. | Command line | Install or run it
+- gpupdate for Linux | https://github.com/altlinux/gpupdate | Apply Active Directory Group Policy to Linux computers. | Command line | Install or run it
+- Greenshot | https://github.com/greenshot/greenshot | Take, mark up and share screenshots. | Desktop app | Install or run it
+- Group Policy Search | https://gpsearch.azurewebsites.net/ | Search Group Policy settings. | Web | No access or data needed
+- GTweak | https://github.com/Greedeks/GTweak | Change Windows privacy, look and service settings. | Desktop app | Install or run it
+- Harden AD | https://github.com/LoicVeirman/HardenAD | Set up a hardened Active Directory with tiering, policies and delegation. | PowerShell | Install or run it
+- Harden Windows Security | https://github.com/HotCakeX/Harden-Windows-Security | Apply and check Windows hardening using Microsoft's own supported settings, and manage App Control policies. | Desktop app | Install or run it
+- Hardening Lens | https://github.com/xGreeny/hardening-lens | Check Windows security settings without changing anything. | PowerShell | Install or run it
+- HardeningKitty | https://github.com/scipag/HardeningKitty | Compare a Windows setup with a hardening checklist, and apply the settings if you choose. | PowerShell | Install or run it
+- HardenSysvol | https://www.powershellgallery.com/packages/HardenSysvol | Scan the SYSVOL folder for passwords and risky files. | PowerShell | Install or run it
+- Hayabusa | https://github.com/Yamato-Security/hayabusa | Search Windows event logs for signs of an attack and build a timeline. | Command line | Install or run it
+- HDRTray | https://github.com/res2k/HDRTray | Turn HDR on and off from the system tray. | Desktop app | Install or run it
+- HeatWave for Visual Studio | https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17 | Build WiX Toolset installers in Visual Studio. | Editor extension | Install or run it
+- Heimdall Connection Manager | https://github.com/VBlackJack/Heimdall | Manage Remote Desktop, SSH and other connections. | Desktop app | Install or run it
+- Hello Sign-in Methods | https://endpointweekly.com/tools/hello-signin-methods.html | Chart PIN, password and biometric use from script output. | Web | Paste or type: not tested
+- Hide Icons | https://github.com/emp0ry/Hide-Icons | Show or hide desktop icons with a hotkey. | Desktop app | Install or run it
+- htop-win | https://github.com/faratech/htop-win | Watch running Windows programs in a terminal. | Command line | Install or run it
+- HV USB Manager | https://github.com/mcnick501/HVUsbManager | Connect USB devices to Hyper-V machines. | Desktop app | Install or run it
+- HVTools | https://hvtools.app/ | Manage Hyper-V virtual machines from one window. | Desktop app | Install or run it
+- HybridScope | https://thonno.github.io/hybridscope/ | One report across Active Directory, on-premises Exchange and Microsoft 365. | PowerShell | Install or run it
+- Hyper-V GPU Paravirtualization Manager | https://github.com/DanielChrobak/Hyper-V-GPU-Paravirtualization-Manager | Share your graphics card with Hyper-V virtual machines. | PowerShell | Install or run it
+- Hyper-V MCP | https://github.com/originsec/hyperv-mcp | Let an AI assistant manage Hyper-V machines. | AI agent tool | Install or run it
+- Hyper-V setup wizard | https://github.com/farag2/Hyper-V | Create a Hyper-V virtual machine with Windows already installed. | PowerShell | Install or run it
+- Hyper-V VM Creator | https://github.com/bryanem32/hyperv_vm_creator | Create ready-to-use Hyper-V virtual machines from a window. | PowerShell | Install or run it
+- HyperHand | https://github.com/n2ns/hyper-hand | Give an AI agent a Hyper-V machine it can use and roll back. | AI agent tool | Install or run it
+- HyperHarbor | https://github.com/faulkner-engineering/hyperharbor | Manage Hyper-V machines from a browser on any device. | Web | Install or run it
+- HyperVTools | https://hypervtools.net | List and document a Hyper-V environment. | Desktop app | Install or run it
+- HyperVTray | https://github.com/chrisant996/HyperVTray | Start and stop Hyper-V machines from the system tray. | Desktop app | Install or run it
+- IDWolf | https://github.com/g4bri-3l3/IDWolf | Read-only health check of Active Directory and Entra. | PowerShell | Install or run it
+- IIS Administration API | https://github.com/microsoft/IIS.Administration | Manage IIS web servers through a web API. | Web | Install or run it
+- IIS Compression | https://github.com/microsoft/IIS.Compression | Add Brotli and faster gzip compression to IIS. | Desktop app | Install or run it
+- IIS Web App Deployment Using WinRM | https://marketplace.visualstudio.com/items?itemName=ms-vscs-rm.iiswebapp | Deploy websites to IIS and databases to SQL Server from a pipeline. | Azure DevOps extension | Install or run it
+- iisexpress-proxy | https://github.com/icflorescu/iisexpress-proxy | Test IIS Express sites from phones and other devices. | Command line | Install or run it
+- IISParser | https://www.powershellgallery.com/packages/IISParser | Read IIS log files. | PowerShell | Install or run it
+- ILSpy | https://github.com/icsharpcode/ILSpy | Read the code inside .NET programs. | Desktop app | Install or run it
+- Inno Setup | https://jrsoftware.org/isinfo.php | Build installers for Windows programs. | Desktop app | Install or run it
+- InstallerClean | https://github.com/no-faff/InstallerClean | Free up space by removing leftover Windows installer files. | Desktop app | Install or run it
+- InstallScout | https://mthorngaard.github.io/InstallScout-releases/ | Work out how to install a Windows installer silently. | Desktop app | Install or run it | Can change your tenant
+- Intelligent Terminal | https://github.com/microsoft/intelligent-terminal | Windows Terminal with AI agents built in. | Desktop app | Install or run it
+- Intune Company Portal Tray | https://github.com/JayRHa/intune-company-portal-tray | Put common Company Portal actions in the Windows taskbar. | Desktop app | Install or run it
+- Intune Debug Toolkit | https://msendpointmgr.com/intune-debug-toolkit/ | Troubleshoot devices managed by Intune. | Desktop app | Install or run it
+- Intune Drive Mapping Generator | https://intunedrivemapping.azurewebsites.net/ | Turn drive mapping Group Policy into a PowerShell script for Intune. | Web | Paste or type: not tested
+- Intune Network Drive Mapping Tool | https://github.com/Weatherlights/Intune-Network-Drive-Mapping-Tool | Map network drives on Intune devices. | Desktop app | Install or run it
+- Intune One Data Collector | https://github.com/markstan/IntuneOneDataCollector | Collect the logs needed for an Intune support case. | PowerShell | Install or run it
+- Intune Package Grabber | https://github.com/scozzadroid-cpu/IntunePackageGrabber | Keep a copy of the Win32 packages Intune delivers to a PC. | Desktop app | Install or run it
+- Intune Patching and Compliance Dashboard | https://greebo-labs.github.io/intune-patching-os-compliance-dashboard/ | Patch compliance and Windows lifecycle reporting. | Web | Paste or type: not tested
+- Intune Registry Builder | https://headsinthecloud.blog/intuneregistrybuilder/ | Build PowerShell scripts for Windows registry changes. | Web | Paste or type: not tested
+- Intune Server Readiness | https://github.com/SimoneTermine/IntuneServerReadiness | Check if a tenant is ready to manage Windows Server with Intune. | PowerShell | Install or run it
+- Intune USB Creator | https://github.com/SuperDOS/Intune-USB-Creator | Make a USB drive that installs Windows and enrols the device in Intune. | PowerShell | Install or run it | Can change your tenant
+- Intune-App-Sandbox | https://github.com/UniverseCitiz3n/Intune-App-Sandbox | Test app installers in Windows Sandbox. | PowerShell | Install or run it
+- IntuneDebug | https://github.com/jonasatgit/IntuneDebug | Report on the management policies applied to a device. | PowerShell | Install or run it
+- IntuneGet | https://www.intuneget.com/ | Deploy Winget apps to Intune. | Web | Sign-in optional | Can change your tenant
+- IntunePrepTool | https://github.com/rink-turksma/IntunePrepTool | Package apps for Intune. | Desktop app | Install or run it | Can change your tenant
+- IntuneWin Utility | https://github.com/mabdulkadr/IntuneWin-Utility/tree/main | Create Intune Win32 app packages. | Desktop app | Install or run it | Can change your tenant
+- intunewin-sandbox-test | https://github.com/brycessanders-a11y/intunewin-sandbox-test | Test an app package in Windows Sandbox before it goes to Intune. | PowerShell | Install or run it
+- IntuneWinAppUtil GUI | https://kb.gioxx.org/Projects/M365/intunewinapputilgui | A graphical front end for Microsoft's app packaging tool. | PowerShell | Install or run it | Can change your tenant
+- IntuneWinContextPrep | https://imab.dk/intunewincontextprep | Right-click an installer to package it for Intune. | Desktop app | Install or run it
+- Invisiwind | https://github.com/radiantly/Invisiwind | Hide chosen windows while you share your screen. | Desktop app | Install or run it
+- IPBan | https://github.com/DigitalRuby/IPBan | Block repeated failed sign-ins to RDP, Exchange and SQL Server. | Desktop app | Install or run it | Free tier: The basic version is free. Pro is a paid upgrade
+- iperf3 for Windows | https://github.com/ar51an/iperf3-win-builds | Measure network speed between two computers. | Command line | Install or run it
+- IPK IT Pro Kit | https://ipk.ittips.ch/ | Decoders for Autopilot hashes, Intune logs and setup status. | Web | Paste or type: not tested | Includes: Autopilot DeviceLink Decoder, Autopilot Hardware Hash Decoder, Autopilot Profile Parser, Co-Management Workloads Decoder, DHCP Options Decoder, EDID Decoder, Entra ID ObjectID to SID, ESP Progress Parser, Find Text in Files, GDID to LID, IME Apps Parser, MDM Result, Playbooks, References, Registry Preview, Update History Explorer, Update Simulator, Windows Sandbox Config Generator
+- IronDeploy | https://github.com/Syrinoxsis/IronDeploy | Install Windows across a network. | Web | Install or run it
+- IsWiX | https://github.com/iswix-llc/IsWiX | Design Windows installers for the WiX toolset. | Desktop app | Install or run it
+- ITT (Install Tweaks Tool) | https://github.com/emadadeldev/ittea | Install apps and change Windows settings from one window. | PowerShell | Install or run it
+- JigsawWM | https://github.com/klesh/JigsawWM | Arrange windows automatically and script shortcuts. | Desktop app | Install or run it
+- Joeware free tools | https://www.joeware.net/freetools/index.htm | Small command line tools for querying and managing Active Directory and Windows, including AdFind. | Command line | Install or run it | Includes: AccExp, AdFind, AdMod, AdQueueLoop, ATSN, Auth, ChangePW, ClientTest, CPAU, DNSSrvRec, ELDLL, ELDLLEx, ExchMbx, Expire, FindExpAcc, FindNBT, FindPDC, GCChk, GetUserInfo, LG, MachinePwd, MemberOf, NetSess, OldCMP, PSOMgr, QLogOff, Quiet, rdp-sec-check, SecData, SecTok, SeInteractiveLogonRight, ShrFlgs, SidToName, SNU, SVCUtil, Unjoin, Unlock, UserDump, UserName, W2KLockDesktop, WriteProt
+- JPEG AutoRotator | https://github.com/chrdavis/JPEGAutoRotator | Turn photos the right way up from the right-click menu. | Desktop app | Install or run it
+- jxl-winthumb | https://github.com/saschanaz/jxl-winthumb | Show JPEG XL thumbnails in File Explorer. | Desktop app | Install or run it
+- Kaplan | https://github.com/dragonfruitnetwork/kaplan | Remove MSIX and AppX apps with a portable tool. | Desktop app | Install or run it
+- KeePassPasskey | https://github.com/yusei36/KeePassPasskey | Store Windows 11 passkeys in KeePass. | Desktop app | Install or run it
+- Kerberos Crypto tools | https://github.com/microsoft/Kerberos-Crypto | Find accounts and devices still using weak Kerberos encryption. | PowerShell | Install or run it
+- Killer Tools | https://killertools.net/ | Lookups for Windows errors, events, licence names and Exchange bounces, plus email record checks. | Web | Paste or type: not tested | Includes: Domain Lookup, Email Header Parser, Email Record Generator, Exchange NDR Lookup, Group Policy Reference, Killer Modules, Killer Scripts, M365 License SKU Decoder, PowerShell Builder, Windows Error Code Lookup, Windows Event Lookup
+- KillerScan | https://killerscan.net/ | Portable network scanner that finds and identifies devices on a site. | Desktop app | Install or run it
+- Kiosk Overseer | https://kioskoverseer.com/ | Build Windows kiosk configurations. | Web | Paste or type: nothing sent in our test
+- Komac | https://github.com/russellbanks/Komac | Create and update WinGet manifests by analysing the installer for you. | Command line | Install or run it
+- kWSL | https://github.com/DesktopECHO/kWSL | Set up a KDE desktop in WSL over Remote Desktop. | Command line | Install or run it
+- Lability | https://www.powershellgallery.com/packages/Lability | Build Hyper-V test labs from a configuration file. | PowerShell | Install or run it
+- LAPS4LINUX | https://github.com/schorschii/LAPS4LINUX | Use LAPS from Linux and macOS, and rotate Linux admin passwords. | Desktop app | Install or run it
+- LauncherX | https://github.com/Apollo199999999/LauncherX | Keep files, folders and websites in one launcher. | Desktop app | Install or run it
+- Layer8 | https://github.com/JBoogieman/layer8 | Adds right-click checks and fixes to the Configuration Manager console. | Desktop app | Install or run it
+- LazaScope | https://github.com/kimineechan/LazaScope | See and explain what a PC is running and connecting to. | Desktop app | Install or run it
+- LDAPilot | https://github.com/DPicillo/LDAPilot | Browse and edit Active Directory and other LDAP directories. | Desktop app | Install or run it | Can change your tenant
+- Lepide Freeware | https://www.lepide.com/freeware/ | Small tools for Active Directory accounts, lockouts and open shares. | Desktop app | Install or run it | Includes: Account Lockout Examiner, Active Directory User Status, Find Inactive Users in AD, Find Open Shares, Lepide Change Reporter, List AD Admin Users
+- lessmsi | https://github.com/activescott/lessmsi | Open an MSI installer and extract its files. | Desktop app | Install or run it
+- Lithnet Access Manager | https://github.com/lithnet/access-manager | Web page for giving staff controlled access to LAPS passwords, BitLocker keys and temporary admin rights. | Desktop app | Install or run it | Free tier: Community edition is free for up to 100 devices
+- Lithnet Idle Logoff | https://github.com/lithnet/idle-logoff | Log off, restart or shut down idle Windows sessions using Group Policy. | Desktop app | Install or run it
+- Lithnet Password Protection | https://github.com/lithnet/ad-password-protection | Block breached and weak passwords in Active Directory. | Desktop app | Install or run it
+- Lively Wallpaper | https://livelywallpaper.net | Use videos and web pages as your wallpaper. | Desktop app | Install or run it
+- Locksmith | https://github.com/jakehildreth/Locksmith | Find and fix common misconfigurations in Active Directory Certificate Services. | PowerShell | Install or run it
+- Locus | https://github.com/sao-coding/locus | Work with databases in a fast Windows app. | Desktop app | Install or run it
+- Log Explorer | https://jasperbernaers.com/log-explorer/ | Read exported sign-in and event logs. | Web | Paste or type: not tested
+- LogExpert | https://github.com/LogExperts/LogExpert | Follow and search log files as they grow. | Desktop app | Install or run it
+- LogonTracer | https://github.com/JPCERTCC/LogonTracer | Investigate suspicious Windows logons by drawing them as a graph. | Web | Install or run it
+- LogVice | https://github.com/Baldissera88/LogVice | Read Configuration Manager, Intune and Windows logs in a CMTrace-style viewer. | Desktop app | Install or run it
+- Magpie | https://github.com/Blinue/Magpie | Enlarge a window to full screen while keeping it sharp. | Desktop app | Install or run it
+- ManageEngine Free Windows Admin Tools | https://www.manageengine.com/au/products/free-windows-tools/ | Remote control, inventory and everyday admin jobs for Windows computers. | Desktop app | Install or run it | Includes: BitLocker Management, Currently Logged-on User, Free Windows Update, GPO Update Tool, Hard Disk Space Detector, Join / Unjoin Computer, Laptop Battery Monitor, Local User & Group List, Network Share Browser, Remote Command Prompt, Remote Desktop Connection, Remote Device Manager, Remote Task Manager, Shutdown / Restart, Software Inventory, System Inventory, Wake on LAN
+- MDT Zero Touch Deployment | https://github.com/ArthurJDurand/MDT-Zero-Touch-Deployment | Install Windows on PCs without touching them. | PowerShell | Install or run it
+- MediaFlyout | https://github.com/krlvm/MediaFlyout | Control music and video from the system tray. | Desktop app | Install or run it
+- MEM Patching Optimizer | https://patchmypc.com/product/#free-tools | Tune Configuration Manager and WSUS for software updates. | Desktop app | Install or run it
+- MemExtendedFs | https://github.com/Ceiridge/WinFsp-MemFs-Extended | Create a RAM disk that grows and shrinks as needed. | Command line | Install or run it
+- MeshalBox | https://github.com/iMeshall/MeshalBox | Install your usual apps quickly on a new PC. | Desktop app | Install or run it
+- Mica Visual Studio | https://github.com/Tech5G5G/Mica-Visual-Studio | Give Visual Studio the Windows 11 look. | Editor extension | Install or run it
+- Microsoft Safety Scanner | https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download | Scan a Windows PC for malware on demand. | Desktop app | Install or run it
+- Microsoft Store link generator | https://store.rg-adguard.net/ | Get download links for Microsoft Store apps. | Web | Paste or type: sends to its server
+- Microsoft.WinGet.Client | https://www.powershellgallery.com/packages/Microsoft.WinGet.Client | Install and update apps with WinGet from PowerShell. | PowerShell | Install or run it
+- Microsoft.WinGet.Configuration | https://www.powershellgallery.com/packages/Microsoft.WinGet.Configuration | Set up a PC from a WinGet configuration file in PowerShell. | PowerShell | Install or run it
+- Microsoft.WinGet.RestSource | https://www.powershellgallery.com/packages/Microsoft.WinGet.RestSource | Set up and manage a private WinGet source. | PowerShell | Install or run it
+- Minimal Firewall | https://github.com/deminimis/minimalfirewall | Get asked before a new program connects, using Windows Firewall. | Desktop app | Install or run it
+- monarch-kit | https://github.com/pm-global/monarch-kit | Audit an Active Directory domain and create an HTML report. | PowerShell | Install or run it
+- MonitorConfig | https://github.com/MartinGC94/MonitorConfig | Change monitor brightness and other settings from PowerShell. | PowerShell | Install or run it
+- Mouse Without Borders for Mac | https://github.com/Somiona/mwb-client-macos | Share a mouse and keyboard between a Mac and PowerToys. | Desktop app | Install or run it
+- move-wsl | https://github.com/pxlrbt/move-wsl | Move a WSL installation to another drive. | PowerShell | Install or run it
+- mRemoteNG | https://mremoteng.org/ | Keep all your RDP, SSH and other remote connections in tabs. | Desktop app | Install or run it
+- MSCatalogLTS | https://github.com/Marco-online/MSCatalogLTS | Search and download from the Microsoft Update Catalog in PowerShell. | PowerShell | Install or run it
+- MSEdgeRedirect | https://github.com/rcmaehl/MSEdgeRedirect | Open Windows search and widget links in your own browser. | Desktop app | Install or run it
+- MSI Mode Utility | https://github.com/vadyaravadim/msi-mode-utility | Check and turn on message-based interrupts for Windows devices. | PowerShell | Install or run it
+- MSIX Hero | https://msixhero.net/ | Inspect, edit, sign and manage MSIX packages. | Desktop app | Install or run it
+- MSIX Packaging Tool | https://learn.microsoft.com/en-us/windows/msix/packaging-tool/tool-overview | Turn existing installers into MSIX packages. | Desktop app | Install or run it
+- msix PowerShell module | https://www.powershellgallery.com/packages/msix | Automate the packaging of MSIX apps. | PowerShell | Install or run it
+- msix-no-cert | https://github.com/iqnite/msix-no-cert | Create MSIX installers with your own test certificate. | PowerShell | Install or run it
+- MSIXcli | https://github.com/DrusTheAxe/MSIXcli | Inspect and work with MSIX packages. | Command line | Install or run it
+- MSLab | https://github.com/microsoft/MSLab | Build Windows Server and Azure Local test labs on Hyper-V. | PowerShell | Install or run it
+- MsRdpEx | https://github.com/Devolutions/MsRdpEx | Add extra options to Microsoft's Remote Desktop apps. | Command line | Install or run it
+- MSStoreHelper | https://github.com/SysAdminDoc/MSStoreHelper | Install Microsoft Store packages without the Store app. | Desktop app | Install or run it
+- MultiOS-USB | https://github.com/Mexit/MultiOS-USB | Start Windows and Linux images from one USB drive. | Command line | Install or run it
+- NanaBox | https://github.com/M2Team/NanaBox | A lightweight alternative interface for running Hyper-V virtual machines. | Desktop app | Install or run it
+- NanaZip | https://github.com/M2Team/NanaZip | Open and create archives in a modern 7-Zip. | Desktop app | Install or run it
+- Natural Voice SAPI Adapter | https://github.com/gexgd0419/NaturalVoiceSAPIAdapter | Use Microsoft's natural voices in older text-to-speech apps. | Desktop app | Install or run it
+- neo42 PSADT Extensions | https://github.com/neo42-GmbH/PSAppDeployToolKitExtensions | Extra functions for PSAppDeployToolkit packages. | PowerShell | Install or run it
+- NetSpeedTray | https://github.com/erez-c137/NetSpeedTray | Show network speed on the Windows taskbar. | Desktop app | Install or run it
+- NETworkManager | https://borntoberoot.net/NETworkManager/ | Network scanner, remote connections and troubleshooting in one app. | Desktop app | Install or run it
+- Netwrix Freeware | https://netwrix.com/en/resources/freeware/ | Small tools for Active Directory accounts, permissions and Windows servers. | Desktop app | Install or run it | Includes: Account Lockout Examiner, Auditor Free Community Edition, Bulk Password Reset, Disk Space Monitor, Effective Permissions Reporting Tool, Event Log Manager, Inactive User Tracker, Password Expiration Notifier, Service Monitor
+- Next Active Directory Integration | https://github.com/NeosIT/active-directory-integration2 | Sign in to WordPress with Active Directory accounts. | Web | Install or run it
+- Nilesoft Shell | https://github.com/moudey/Shell | Customise the File Explorer right-click menu. | Desktop app | Install or run it
+- NirSoft utilities | https://www.nirsoft.net/utils/index.html | Hundreds of small portable utilities for looking inside Windows, networks, browsers and Outlook. | Desktop app | Install or run it | Includes: Access PassView, ActiveX Compatibility Manager, ActiveXHelper, AdapterWatch, AddrView, AdvancedRun, AllThreadsView, AlternateStreamView, AltStreamDump, AppAudioConfig, AppCompatibilityView, AppCrashView, AppNetworkCounter, AppReadWriteCounter, AppResourcesUsageView, AsterWin IE, AtNow, BatteryHistoryView, BatteryInfoView, BlueScreenView, BluetoothCL, BluetoothLEView, BluetoothLogView, BluetoothView, BootPerformanceView, BrowserAddonsView, BrowserAutoFillView, BrowserDownloadsView, BrowsingHistoryView, BulkFileChanger, BulletsPassView, ChromeCacheView, ChromeCookiesView, ChromeHistoryView, ChromePass, Clipboardic, Content Advisor Password Remover, ControlMyMonitor, CountryTraceRoute, CredentialsFileView, CredHistView, CSVFileView, CurrPorts (cports), CurrProcess, CustomExplorerToolbar, CustomizeIE, DataProtectionDecryptor, DeviceIOView, DevManView, DHCPLogView, Dialupass, DiskCountersView, DiskSmartView, DLL Export Viewer, DNSDataView, DNSLookupView, DNSQuerySniffer, DomainHostingView, DotNetResourcesExtract, DownTester, DriveLetterView, DriverView, DumpEDID, EdgeCookiesView, EncryptedRegView, Enterprise Manager PassView, ESEDatabaseView, EventLogChannelsView, EventLogSourcesView, ExecutedProgramsList, ExeInfo, ExifDataView, ExtPassword!, FastResolver, FavoritesView, FBCacheView, FileAccessErrorView, FileActivityWatch, FileTypesMan, FirefoxDownloadsView, FirmwareTablesView, FlashCookiesView, FolderChangesView, FoldersReport, FolderTimeUpdate, FreeSpaceLogView, FullEventLogView, FullUpdatesHistoryView, GDIView, GetNir, GUIPropView, HandleCountersView, HashMyFiles, HeapMemView, HostedNetworkStarter, HotKeysList, HTMLAsText, HtmlDocEdit, HTTPNetworkSniffer, IconsExtract, IE PassView, IECacheView, IECompo, IECookiesView, IEDesignMode, IEHistoryView, ImageCacheViewer, InjectedDLL, InsideClipboard, InstalledAppView, InstalledCodec, InstalledDriversList, InstalledPackagesView, IPInfoOffline, IPNeighborsView, IPNetInfo, IPPathTableView, JavaScript Animator Express, JumpListsView, KeyboardStateView, LANIPScanner, LastActivityView, LiveContactsView, LiveTcpUdpWatch, LoadedDllsView, LostMyPassword, LSASecretsDump, LSASecretsView, MACAddressView, MadPassExt, Mail PassView, ManageWirelessNetworks, mDNSView, MessenPass, MetarWeather, MIMEView, MMCSnapInsView, MobileFileSearch, MonitorInfoView, MUICacheView, MultiMonitorTool, MyEventViewer, MyLastSearch, MZCacheView, MZCookiesView, MZHistoryView, NetBScanner, NetConnectChoose, NetResView, NetRouteView, Network Password Recovery, NetworkConnectLog, NetworkCountersWatch, NetworkInterfacesView, NetworkLatencyView, NetworkOpenedFiles, NetworkTrafficView, NetworkUsageView, NirCmd, NirExt, NK2Edit, NTFSLinksView, OfficeIns, OfflineRegistryFinder, OfflineRegistryView, OpenedFilesView, OpenSaveFilesView, OpenWithView, OperaCacheView, OperaPassView, OutlookAccountsView, OutlookAddressBookView, OutlookAttachView, OutlookStatView, Password Security Scanner, PasswordFox, pcANYWHERE Hosts Scanner, PCAnywhere PassView, PingInfoView, PreviousFilesRecovery, ProcessActivityView, ProcessTCPSummary, ProcessThreadsView, Product Key Scanner, ProduKey, PropertySystemView, PstPassword, QuickSetDNS, RecentFilesView, RegDllView, RegFileExport, RegFromApp, RegistryChangesView, RegScanner, Remote Desktop PassView, ResourcesExtract, RouterPassView, RTMPDumpHelper, RunAsDate, RunFromProcess, RuntimeClassesView, SafariCacheView, SafariHistoryView, SearchFilterView, SearchMyFiles, SecurityQuestionsView, SecuritySoftView, SeqDownload, ServiWin, ShadowCopyView, ShellBagsView, ShellExView, ShellMenuNew, ShellMenuView, ShortcutsMan, ShutdownPerformanceView, SimpleCodeGenerator, SimpleProgramDebugger, SimpleWMIView, SiteShoter, SkypeContactsView, SkypeLogView, SmartSniff, SniffPass, SocketSniff, SoundVolumeCommandLine, SoundVolumeView, SpecialFoldersView, StartBlueScreen, SysExporter, TableTextCompare, TagsReport, TaskSchedulerView, TCPConnectProblemView, TcpLogView, TimeZonesView, TurnedOnTimesView, TurnFlash, UninstallView, URLProtocolView, URLStringGrabber, USBDeview, USBDriveLog, USBLogView, UserAssistView, UserProfilesView, VaultPasswordView, VideoCacheView, VNCPassView, Volumouse, WakeMeOnLan, WebBrowserBookmarksView, WebBrowserPassView, WebCacheImageInfo, WebCamImageSave, WebCookiesSniffer, WebSiteSniffer, WebVideoCap, WhatInStartup, WhatIsHang, WhoisCL, WhoIsConnectedSniffer, WhoisThisDomain, WhosIP, WifiChannelMonitor, WifiDiagnosticsView, WifiHistoryView, WifiInfoView, Win9x PassView, WinCrashReport, WinDefLogView, WinDefThreatsView, WinExplorer, WinFontsView, WinLister, WinLogOnView, WinMailPassRec, WinPrefetchView, WinsockServicesView, WinUpdatesList, WinUpdatesView, Wireless Network Watcher, WirelessConnectionInfo, WirelessKeyView, WirelessNetConsole, WirelessNetView, ZipInstaller
+- NixOS-WSL | https://github.com/nix-community/NixOS-WSL | Run NixOS in WSL. | Command line | Install or run it
+- NoID Privacy | https://github.com/NexusOne23/noid-privacy | Apply security and privacy hardening to Windows 11. | PowerShell | Install or run it
+- Notepad++ | https://github.com/notepad-plus-plus/notepad-plus-plus | Text and code editor for Windows. | Desktop app | Install or run it
+- NSIS | https://nsis.sourceforge.io/ | Build small Windows installers with scripts. | Desktop app | Install or run it
+- NTFS Permissions Reporter | https://www.cjwdev.com/Software/NtfsReports/Info.html | Report who has access to which folders. | Desktop app | Install or run it | Free tier: The Free Edition has fewer features than the paid Standard Edition
+- NVM for Windows | https://github.com/nvm-windows/nvm | Install and switch between Node.js versions on Windows. | Command line | Install or run it
+- Object Dumper | https://github.com/ycherkes/ObjectDumper | Save objects as code or JSON while debugging. | Editor extension | Install or run it
+- Obsidian Windows Hardening | https://github.com/ObsidianCorps/windows-hardening | Check and tighten Windows security settings from a menu. | PowerShell | Install or run it
+- Office Deployment Tool | https://learn.microsoft.com/en-us/microsoft-365-apps/deploy/overview-office-deployment-tool | Download and deploy Microsoft 365 Apps to many PCs. | Command line | Install or run it
+- Office Janitor | https://github.com/supermarsx/office-janitor | Remove, repair or install Microsoft Office completely. | Command line | Install or run it
+- Oh My Posh | https://ohmyposh.dev/ | Customise your PowerShell and terminal prompt. | Command line | Install or run it
+- OLEDShift | https://github.com/Marko19907/OLEDShift | Move windows slightly to help prevent OLED screen burn-in. | Desktop app | Install or run it
+- Open Calendar Companion | https://github.com/shanselman/opencalendarcompanion | Tiny taskbar apps for your calendar, colleagues and files. | Desktop app | Install or run it
+- Open in WSL Terminal | https://marketplace.visualstudio.com/items?itemName=tijnndev27.open-in-wsl-terminal | Open a folder in a WSL terminal from VS Code's file list. | Editor extension | Install or run it
+- OpenDBDiff | https://github.com/OpenDBDiff/OpenDBDiff | Compare two SQL Server databases and script the differences. | Desktop app | Install or run it
+- OpenNetLimit | https://github.com/SysAdminDoc/OpenNetLimit | Limit how much internet each app uses. | Desktop app | Install or run it
+- OpenRSAT | https://github.com/tranquilit/OpenRSAT | Manage Active Directory users, DNS and sites from Windows, macOS or Linux. | Desktop app | Install or run it
+- Optimizer | https://github.com/hellzerg/optimizer | Turn off Windows features you don't want. | Desktop app | Install or run it
+- Orca MSI editor | https://learn.microsoft.com/en-us/windows/win32/msi/orca-exe | View and edit the tables inside MSI installer files. | Desktop app | Install or run it
+- OSD and OSDCloud | https://github.com/OSDeploy/OSD | Deploy Windows over the internet from a WinPE boot disk. | PowerShell | Install or run it
+- OSD Background | https://github.com/AutoItConsulting/osd-background | Show custom branding and progress while Windows deploys. | Desktop app | Install or run it
+- OSD.Workspace | https://github.com/OSDeploy/OSD.Workspace | Build Windows recovery and deployment boot media. | PowerShell | Install or run it
+- Outlook on the Desktop | https://outlookonthedesktop.com/ | Pin your Outlook calendar, inbox or tasks to the Windows desktop. | Desktop app | Install or run it
+- Package Support Framework | https://github.com/microsoft/MSIX-PackageSupportFramework | Fix compatibility problems in apps packaged as MSIX. | Desktop app | Install or run it
+- Packman | https://rsx7dev.github.io/Packman/ | Package apps with PSAppDeployToolkit and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
+- PassFiltEx | https://github.com/ryanries/PassFiltEx | Block bad passwords in Active Directory using your own word list. | Desktop app | Install or run it
+- PasswordSolution | https://www.powershellgallery.com/packages/PasswordSolution | Email people before their passwords expire. | PowerShell | Install or run it | Can change your tenant
+- PATHS | https://github.com/ElektroStudios/PATHS-a-command-line-app-to-manage-PATH-environment | Add, remove and clean up Windows PATH entries. | Command line | Install or run it
+- Peek (process and lock viewer) | https://github.com/Harukafly/Peek | Find which program is locking a file. | Desktop app | Install or run it
+- Per-Monitor Taskbar | https://github.com/nikoleinonen/per-monitor-taskbar | Hide the taskbar on some monitors only. | Desktop app | Install or run it
+- PhoenixPE | https://github.com/PhoenixPE/PhoenixPE | Build a Windows rescue disc or USB. | Desktop app | Install or run it
+- Ping Castle | https://github.com/netwrix/pingcastle | Assess the security of Active Directory. | PowerShell | Install or run it | Free tier: Free for your own use; some uses need a paid licence
+- Pinget | https://github.com/Devolutions/pinget | WinGet-compatible package tool that also runs outside Windows. | Command line | Install or run it
+- PkgMngr | https://github.com/SailHighSea/PkgMngr | Manage WinGet, Scoop and Chocolatey apps in one place. | Desktop app | Install or run it
+- PnP.Wsl2 | https://www.powershellgallery.com/packages/PnP.Wsl2 | Manage WSL 2 installations from PowerShell. | PowerShell | Install or run it
+- Policy++ | https://github.com/tttza/PolicyPlusPlus | Search and edit local Group Policy, on any edition of Windows. | Desktop app | Install or run it
+- Posh-ACME | https://poshac.me/docs/latest/ | Get free TLS certificates from Let's Encrypt. | PowerShell | Install or run it
+- Posh-ACME.Deploy | https://github.com/rmbolger/Posh-ACME.Deploy | Install certificates into IIS, Exchange, RDP and more. | PowerShell | Install or run it
+- Positioner | https://github.com/s0d3s/Positioner | Save and restore desktop icons across several monitors. | Desktop app | Install or run it
+- Power Automate for desktop | https://learn.microsoft.com/en-us/power-automate/desktop-flows/install | Automate repeated tasks in Windows apps and websites. | Desktop app | Install or run it | Free tier: Running flows yourself is free. Scheduling and sharing need a paid plan
+- PowerShell 7 | https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell | The current version of PowerShell, for Windows, Mac and Linux. | Command line | Install or run it
+- PowerShellPerfect | https://github.com/26zl/PowerShellPerfect | Set up a better PowerShell prompt and commands. | PowerShell | Install or run it
+- PowerSkills | https://github.com/aloth/PowerSkills | Let AI agents use Outlook, Edge and Windows apps. | AI agent tool | Install or run it | Can change your tenant
+- PowerToys | https://github.com/microsoft/PowerToys | Extra productivity utilities for Windows. | Desktop app | Install or run it | Includes: Advanced Paste, Always On Top, Awake, Color Picker, Command Not Found, Command Palette, Crop And Lock, Environment Variables, FancyZones, File Explorer add-ons, File Locksmith, Grab And Move, Hosts File Editor, Image Resizer, Keyboard Manager, Light Switch, Mouse utilities, Mouse Without Borders, New+, Peek, Power Display, PowerRename, PowerToys Run, Quick Accent, Registry Preview, Screen Ruler, Shortcut Guide, Text Extractor, Window Hopper, Workspaces, ZoomIt
+- PowerToys Run plugins by hlaueriksson | https://github.com/hlaueriksson/Community.PowerToys.Run.Plugins | Add extra searches to PowerToys Run. | Desktop app | Install or run it
+- Pretty Policy Analyzer | https://github.com/mirbach/Pretty-Policy-Analyzer | Browse and compare Group Policy backups and check them against baselines. | Desktop app | Install or run it
+- Printune | https://github.com/devinmcelheran/Printune | Package printers and printer drivers for Intune. | Command line | Install or run it
+- Profile Explorer | https://github.com/microsoft/profile-explorer | Find what slows a Windows program down. | Desktop app | Install or run it
+- ps12exe | https://github.com/steve02081504/ps12exe | Turn a PowerShell script into a Windows program. | PowerShell | Install or run it
+- PS2EXE | https://github.com/MScholtes/PS2EXE | Package a PowerShell script as a Windows program. | PowerShell | Install or run it
+- PS2EXE.Core | https://github.com/FabienTschanz/PS2EXE.Core | Turn PowerShell 5 and 7 scripts into EXE files. | PowerShell | Install or run it
+- PSADTree | https://github.com/santisq/PSADTree | Show nested Active Directory group membership as a tree. | PowerShell | Install or run it
+- PSAppDeployToolkit | https://psappdeploytoolkit.com/ | Framework for wrapping Windows app installs with user prompts, logging and deferrals. | PowerShell | Install or run it
+- PSAppDeployToolkit.WinGet | https://www.powershellgallery.com/packages/PSAppDeployToolkit.WinGet | Use WinGet inside PSAppDeployToolkit packages. | PowerShell | Install or run it
+- PSCertificateEnrollment | https://github.com/Sleepw4lker/PSCertificateEnrollment | Create certificate requests and self-signed certificates on Windows. | PowerShell | Install or run it
+- PSClock | https://www.powershellgallery.com/packages/PSClock | Show a clock or countdown on your desktop. | PowerShell | Install or run it
+- PSEventViewer | https://github.com/EvotecIT/EventViewerX | Search, export and report on Windows event logs, locally or across servers. | PowerShell | Install or run it
+- PSGPPreferences | https://github.com/exchange12rocks/PSGPPreferences | Manage Group Policy Preferences from PowerShell. | PowerShell | Install or run it
+- PSMSI | https://github.com/ironmansoftware/psmsi | Create MSI installers with PowerShell. | PowerShell | Install or run it
+- psmux | https://psmux.pages.dev/ | Split and keep terminal sessions on Windows, like tmux on Linux. | Command line | Install or run it
+- PSOpenAD | https://github.com/jborean93/PSOpenAD | Query and manage Active Directory from Windows, Linux or macOS. | PowerShell | Install or run it
+- PSPKI | https://www.powershellgallery.com/packages/PSPKI | Manage Windows certificate authorities. | PowerShell | Install or run it
+- PSRegistry | https://www.powershellgallery.com/packages/PSRegistry | Manage the Windows registry quickly from PowerShell. | PowerShell | Install or run it
+- pstop | https://github.com/psmux/pstop | Monitor Windows programs in a terminal. | Command line | Install or run it
+- PSTree | https://www.powershellgallery.com/packages/PSTree | Show folder sizes and registry keys as a tree. | PowerShell | Install or run it
+- PSWindowsUpdate | https://github.com/mgajda83/PSWindowsUpdate | Find, install and remove Windows updates from PowerShell. | PowerShell | Install or run it
+- Pulse Diagnostics | https://pulsediagnostics.regncreative.com/ | Explains the Windows event log and blue screens in plain language, offline. | Desktop app | Install or run it
+- Purple Knight | https://www.semperis.com/purple-knight/ | Check Active Directory and Entra ID for security weaknesses. | Desktop app | Install or run it
+- PyDebloatX | https://github.com/Teraskull/PyDebloatX | Remove the apps that come with Windows 10. | Desktop app | Install or run it
+- Pynsist | https://github.com/takluyver/pynsist | Build Windows installers for Python programs. | Command line | Install or run it
+- QuickLook | https://github.com/QL-Win/QuickLook | Preview a file by pressing the space bar. | Desktop app | Install or run it
+- QuickLook Office Viewer | https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer | Preview Word, Excel and PowerPoint files in QuickLook without Office. | Desktop app | Install or run it
+- QuickNotes for PowerToys Run | https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes | Take and search notes from PowerToys Run. | Desktop app | Install or run it
+- QuickPane | https://github.com/lso2/QuickPane | Add grouped favourites to File Explorer. | Desktop app | Install or run it
+- RC4-ADAssessment | https://github.com/BetaHydri/RC4-ADAssessment | Find accounts and systems in Active Directory that still rely on RC4 or DES. | PowerShell | Install or run it
+- RCT for Updates | https://github.com/sekorotkov/RCT | Right-click tools for software updates in Configuration Manager. | PowerShell | Install or run it | Can change your tenant
+- RDP Portal | https://github.com/louislam/rdp-portal | Simple manager for your Remote Desktop connections. | Desktop app | Install or run it
+- RDP Tweaks | https://github.com/fstanis/RDP-Tweaks | Make Remote Desktop smoother and sharper. | PowerShell | Install or run it
+- RDP-Forensic | https://github.com/BetaHydri/RDP-Forensic | See who connected to a PC over Remote Desktop. | PowerShell | Install or run it
+- rdpgw | https://github.com/bolkedebruin/rdpgw | Run a Remote Desktop gateway on Linux. | Command line | Install or run it
+- rdpwall | https://github.com/aliforever/rdpwall | Block addresses that keep failing to sign in over Remote Desktop. | Command line | Install or run it
+- Rebound | https://github.com/IviriusCommunity/Rebound | Replace old Windows apps with modern versions. | Desktop app | Install or run it
+- Rebuild-WinREPartition | https://github.com/5a9awneh/Rebuild-WinREPartition | Rebuild a missing Windows recovery partition through Intune. | PowerShell | Install or run it
+- REG2PS | https://reg2ps.azurewebsites.net/ | Convert registry files to PowerShell. | Web | Paste or type: sends to its server
+- Remmina | https://remmina.org | Connect to Windows PCs from Linux. | Desktop app | Install or run it
+- Remote Server Administration Tools | https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools | Manage Active Directory, DNS and other server roles from your PC. | Desktop app | Install or run it
+- Rename-It! | https://sourceforge.net/projects/renameit/ | Rename lots of files at once, with previews and regular expressions. | Desktop app | Install or run it
+- Repacls | https://github.com/NoMoreFood/Repacls | Audit, repair and migrate NTFS permissions in bulk. | Command line | Install or run it
+- RepoFabric | https://github.com/Ringosystems/RepoFabric-Public | A self-hosted WinGet package source. | Web | Install or run it | Can change your tenant
+- ReverseDSC | https://www.powershellgallery.com/packages/ReverseDSC | Turn a server's current setup into a DSC configuration. | PowerShell | Install or run it
+- rewinged | https://github.com/jantari/rewinged | Host your own private WinGet package source. | Command line | Install or run it
+- RID Uninstaller | https://github.com/Buggo404/RID-Uninstaller | Remove programs and the files they leave behind. | Desktop app | Install or run it
+- Right Click Tools Community Edition | https://www.recastsoftware.com/free-tool-download/ | Add right-click actions to the Configuration Manager console. | Desktop app | Install or run it | Free tier: Paid editions add more tools
+- Right Click Windows Magic | https://github.com/GChuf/RCWM | Add admin and copy tools to the Windows right-click menu. | Desktop app | Install or run it
+- RightClickTools | https://github.com/LesFerch/RightClickTools | Add admin tools and shortcuts to the File Explorer right-click menu. | Desktop app | Install or run it
+- RMM Blocker | https://rmmguard.com | Create Microsoft policies that block unwanted remote access tools. | Web | Access not checked
+- Rufus | https://rufus.ie/en/ | Make bootable USB drives, including Windows install media. | Desktop app | Install or run it
+- Run in Sandbox | https://github.com/damienvanrobaeys/Run-in-Sandbox | Right-click scripts and installers to test them in Windows Sandbox. | Desktop app | Install or run it
+- RustyFiles | https://github.com/gelenmedya/rustyfiles | Browse files in a fast, tabbed file manager. | Desktop app | Install or run it
+- RVA Tech Visions IT Tools Center | https://tools.rvatechvisions.com/ | Load an export from your tenant or servers and get a health or security report. | Web | Paste or type: not tested | Includes: Account lockout troubleshooter, Active Directory health check, Active Directory hygiene check, AD and Exchange retirement planner, App registrations and consent, Azure cost and right-sizing check, Certificate expiry check, Conditional Access assessment, Copilot readiness and oversharing, DHCP scope utilization check, DNS server health check, Email domain security check, Email gateway to Defender migration, Enterprise app clean-up, Entra and Exchange group clean-up, Entra Connect Sync health check, Exchange dependency analyzer, Exchange Online mail flow review, Exchange transport health check, External sharing exposure, File share permission and data audit, Group Policy health check, Group Policy to Intune planner, Hyper-V capacity check, Intune device health check, Kerberos RC4 readiness check, LAPS and BitLocker key coverage, Mail forwarding and Inbox rule check, Mailbox storage and archive check, MFA coverage gap report, Microsoft 365 backup readiness, Microsoft 365 feature adoption check, Microsoft Secure Score review, Microsoft Sentinel cost estimator, NTLM and LDAP signing readiness, Policy coverage check, Print server audit, Privileged role check, Public DNS and domain health check, Purview data protection readiness, Secure Boot certificate check, Service account audit, SharePoint and OneDrive storage check, SQL Server health check, Stale user and guest accounts, Teams and Groups sprawl check, Virtual infrastructure map, Windows Server end-of-life check, Windows version and update check
+- RyTuneX | https://github.com/rayenghanmi/RyTuneX | Remove unwanted apps and tune Windows. | Desktop app | Install or run it
+- S.DS.P | https://github.com/jformacek/S.DS.P | Work with Active Directory and other LDAP directories quickly. | PowerShell | Install or run it
+- Saeros | https://github.com/Saeros-Security/Saeros | Detect intrusions on Windows computers and Active Directory. | Desktop app | Install or run it
+- SambAD-TUI | https://github.com/eesmer/sambad-tui | Manage a Samba Active Directory from a terminal menu. | Command line | Install or run it
+- sambar | https://github.com/TheAjaykrishnanR/sambar | A customisable status bar for Windows 11. | Desktop app | Install or run it
+- Sambervise | https://github.com/edward-murrell/sambervise | Manage Samba Active Directory domain controllers from Linux. | Desktop app | Install or run it
+- SandboxStart | https://github.com/KnifMelti/SandboxStart | Test apps and scripts in Windows Sandbox easily. | PowerShell | Install or run it
+- Sandman | https://github.com/shadowdevnotreal/Sandman | Build and launch Windows Sandbox setups. | Command line | Install or run it
+- SCCM plugin for GLPI | https://github.com/pluginsGLPI/sccm | Bring Configuration Manager devices into the GLPI help desk. | Web | Install or run it
+- sccm-mcp | https://github.com/NeroDOC/sccm-mcp | Inspect Configuration Manager from an AI assistant, with safeguards on changes. | AI agent tool | Install or run it | Can change your tenant
+- Scoop | https://scoop.sh/ | Install Windows programs from the command line without admin prompts. | Command line | Install or run it
+- Scoop Directory | https://rasa.github.io/scoop-directory/ | Search community app lists for Scoop. | Web | Access not checked
+- ScreenToGif | https://github.com/NickeManarin/ScreenToGif | Record part of the screen and save it as a GIF or video. | Desktop app | Install or run it
+- SdnDiagnostics | https://github.com/microsoft/SdnDiagnostics | Troubleshoot Windows software-defined networking. | PowerShell | Install or run it
+- Secure Boot Triage | https://endpointweekly.com/tools/secure-boot-triage.html | Explain Secure Boot status exports. | Web | Paste or type: not tested
+- SecureAppLocker | https://github.com/osmanonurkoc/SecureAppLocker | Put a password on Windows apps. | Desktop app | Install or run it
+- Security Compliance Toolkit | https://www.microsoft.com/en-us/download/details.aspx?id=55319 | Security baselines and policy analysis tools for Windows. | Desktop app | Install or run it | Includes: GPO to Policy Rules, LGPO, Policy Analyzer, Set Object Security
+- Security Events Explorer | https://github.com/Balzu/Security-Events-Explorer | Make sense of Windows security events. | Desktop app | Install or run it
+- SecurityFever | https://www.powershellgallery.com/packages/SecurityFever | Commands for Windows security, credentials and audit settings. | PowerShell | Install or run it
+- Seelen UI | https://github.com/eythaann/Seelen-UI | Give the Windows desktop a new look and layout. | Desktop app | Install or run it
+- Serial Monitor for WSL and Windows | https://marketplace.visualstudio.com/items?itemName=Roger-Han.wsl-serial-monitor | Read serial ports from WSL or Windows. | Editor extension | Install or run it
+- ServiceOnset | https://github.com/heddaz/ServiceOnset | Run command-line programs as one Windows service. | Desktop app | Install or run it
+- SetupDiag | https://learn.microsoft.com/en-us/windows/deployment/upgrade/setupdiag | Find out why a Windows upgrade failed. | Command line | Install or run it
+- ShareX | https://github.com/ShareX/ShareX | Capture, record, edit and share your screen. | Desktop app | Install or run it
+- Shortcut Creator | https://sysadminhub.info/easily-deploy-desktop-shortcuts-with-intune-a-simple-tool-for-admins/ | Create desktop shortcuts and deploy them with Intune. | Desktop app | Install or run it
+- Show Missing | https://github.com/flcdrg/VsShowMissing | Find missing files in Visual Studio projects. | Editor extension | Install or run it
+- Simple LAPS GUI | https://github.com/htcfreek/SimpleLapsGui | Look up LAPS passwords and change when they expire. | Desktop app | Install or run it
+- Single-project MSIX Packaging Tools | https://marketplace.visualstudio.com/items?itemName=ProjectReunion.MicrosoftSingleProjectMSIXPackagingToolsDev17 | Package a Windows app as MSIX without a separate project. | Editor extension | Install or run it
+- Smart Command Line Arguments | https://github.com/MBulli/SmartCommandlineArgs | Manage command line arguments in Visual Studio. | Editor extension | Install or run it
+- SmartContextMenu | https://github.com/AlexanderPro/SmartContextMenu | Add extra window controls such as always on top and transparency. | Desktop app | Install or run it
+- smblds container | https://github.com/smblds/smblds-container | Run a small test directory that behaves like AD LDS. | Command line | Install or run it
+- SolarWinds free tools | https://www.solarwinds.com/free-tools | Small tools for networks, Active Directory, Windows event logs and SQL Server. | Desktop app | Install or run it | Includes: Access Rights Auditor, Admin Bundle for Active Directory, Advanced Subnet Calculator, DBA xPress, Event Log Forwarder for Windows, Flow Tool Bundle, FTP Voyager, GNS3 Network Emulator, Kiwi Syslog Server Free Edition, NetFlow Configurator, Permissions Analyzer for Active Directory, Plan Explorer, SFTP/SCP Server, Solar-PuTTY, TFTP Server, Traceroute NG
+- SophiApp | https://github.com/farag2/SophiApp-for-Windows | Fine-tune Windows 11 settings. | Desktop app | Install or run it
+- SpaceMonger 1.4 | https://github.com/seanofw/spacemonger1/releases | See what is using your disk space as one picture of nested blocks. | Desktop app | Install or run it
+- SpaceRadar | https://github.com/zz85/space-radar | See disk and memory use as interactive charts. | Desktop app | Install or run it
+- SpaceSharp | https://github.com/SpaceSharpApp/SpaceSharp | See what is using disk space, in the style of SpaceMonger. | Desktop app | Install or run it
+- SpaceSniffer | https://www.uderzo.it/main_products/space_sniffer/ | Portable tool that shows what is filling a disk as a map of nested blocks. | Desktop app | Install or run it
+- Specops Password Auditor | https://specopssoft.com/product/specops-password-auditor/ | Read-only scan of Active Directory for weak, reused and leaked passwords. | Desktop app | Install or run it
+- SpeculationControl | https://www.powershellgallery.com/packages/SpeculationControl | Check whether Windows is protected against processor flaws such as Spectre. | PowerShell | Install or run it
+- SQL Index Manager | https://github.com/sergiisyrovatchenko/SQLIndexManager | Find and fix fragmented indexes in SQL Server and Azure SQL. | Desktop app | Install or run it
+- SQL Nexus | https://github.com/microsoft/SqlNexus | Analyse SQL Server performance data to find the cause of slowness. | Desktop app | Install or run it
+- SqlServerDsc | https://github.com/dsccommunity/SqlServerDsc | Install and configure SQL Server with DSC. | PowerShell | Install or run it
+- SRPManager | https://github.com/vkuz-dev/SRPManager | Manage AppLocker rules and see what they block. | Desktop app | Install or run it
+- Stage Manager for Windows | https://github.com/awaescher/StageManager | Group open windows at the side of the screen. | Desktop app | Install or run it
+- Startify | https://github.com/lixkote/Startify | A Windows 10 style Start menu for Windows 11. | Desktop app | Install or run it
+- StarWind V2V Converter | https://www.starwindsoftware.com/starwind-v2v-converter | Convert virtual machines between Hyper-V, Azure and other formats. | Desktop app | Install or run it
+- StateFile IntuneWin Packager | https://intunewin.statefile.com.au/ | Package installers and scripts as Intune Win32 apps. | Web | Paste or type: not tested
+- Stuttometer | https://github.com/xdr0p/stuttometer | Find the cause of stutter and sound glitches on Windows. | Desktop app | Install or run it
+- SUBSTitute | https://github.com/sungaila/SUBSTitute | Give a folder its own drive letter. | Desktop app | Install or run it
+- SVG Preview | https://github.com/SickSartori/svg-preview | See SVG pictures in File Explorer. | Desktop app | Install or run it
+- SVG thumbnails for Windows | https://github.com/ThioJoe/win-svg-thumbs-rust | Show SVG thumbnails in File Explorer. | Desktop app | Install or run it
+- SwitchCraft | https://github.com/FaserF/SwitchCraft | Find silent install switches and package apps for Intune. | Desktop app | Install or run it | Can change your tenant
+- SwitchExplorer | https://github.com/LesFerch/SwitchExplorer | Switch between the Windows 10 and Windows 11 versions of File Explorer. | Desktop app | Install or run it
+- SwitchHunt | https://getrff.com/switchhunt/ | Drop in an installer and get its silent install commands. | Web | Paste or type: not tested
+- SyncML Viewer | https://oliverkieselbach.com/2025/01/27/syncml-viewer-update-with-autopilot-hash-decoding/ | Watch device management traffic on Windows. | Desktop app | Install or run it
+- SyncTrayzor | https://github.com/GermanCoding/SyncTrayzor | Run Syncthing file sync from the Windows tray. | Desktop app | Install or run it
+- Sysadmin | https://github.com/sysadminanywhere/sysadmin | Manage Active Directory across several domains. | Desktop app | Install or run it
+- sysdelta | https://github.com/bitranox/sysdelta | See which files and registry keys an installer changes. | Command line | Install or run it
+- Sysinternals Suite | https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite | Troubleshooting utilities for Windows. | Desktop app | Install or run it | Includes: AccessChk, AccessEnum, AdExplorer, AdInsight, AdRestore, Autologon, Autoruns, BgInfo, BlueScreen, CacheSet, ClockRes, Contig, Coreinfo, Ctrl2Cap, DebugView, Desktops, Disk Usage (DU), Disk2vhd, DiskExt, DiskMon, DiskView, EFSDump, FindLinks, Handle, Hex2dec, Junction, LDMDump, ListDLLs, LiveKd, LoadOrder, LogonSessions, MoveFile, NotMyFault, NTFSInfo, PendMoves, PipeList, PortMon, ProcDump, Process Explorer, Process Monitor, PsExec, PsFile, PsGetSid, PsInfo, PsKill, PsList, PsLoggedOn, PsLogList, PsPasswd, PsPing, PsService, PsShutdown, PsSuspend, PsTools, RAMMap, RDCMan, RegDelNull, RegHide, Registry Usage (RU), RegJump, SDelete, ShareEnum, ShellRunas, Sigcheck, Streams, Strings, Sync, Sysmon, TCPView, VMMap, VolumeID, WhoIs, WinObj, ZoomIt
+- System Informer | https://systeminformer.io/ | Look closely at Windows processes, services and resources. | Desktop app | Install or run it
+- Tabame | https://github.com/Far-Se/tabame | Replace the Windows taskbar menu and add quick shortcuts. | Desktop app | Install or run it
+- TameMyCerts | https://github.com/Sleepw4lker/TameMyCerts | Policy module that adds stricter rules to a Microsoft certificate authority. | Desktop app | Install or run it
+- Taskbar Groups Fluent | https://github.com/Mun1to/TaskbarGroupsFluent | Group taskbar shortcuts into one icon. | Desktop app | Install or run it
+- taskbar-monitor | https://github.com/leandrosa81/taskbar-monitor | Show processor, memory and network graphs on the taskbar. | Desktop app | Install or run it
+- TBOK Win11 Optimizer | https://github.com/TheBeardofKnowledge/TBOK-Win11Optimizer | Clean up Windows 11 for work PCs. | Command line | Install or run it
+- TeamViewer Cleanup Tool | https://github.com/RatioJuris/TeamViewer-Cleanup-Tool | Remove everything TeamViewer leaves behind on Windows. | Desktop app | Install or run it
+- Terminals | https://github.com/Terminals-Origin/Terminals | Keep many Remote Desktop and SSH sessions in tabs. | Desktop app | Install or run it
+- Testimo | https://github.com/EvotecIT/Testimo | Run a set of health and security checks against Active Directory. | PowerShell | Install or run it
+- Text Grab | https://github.com/TheJoeFin/Text-Grab | Copy text from anything on your screen. | Desktop app | Install or run it
+- Textify | https://github.com/m417z/Textify | Copy text from windows that don't allow it. | Desktop app | Install or run it
+- thide | https://github.com/amnweb/thide | Show or hide the taskbar from the tray or command line. | Desktop app | Install or run it
+- Thio Background App Notifier | https://github.com/ThioJoe/Thio-Background-App-Notifier | Tell you when an app adds a service or scheduled task. | Desktop app | Install or run it
+- ThreadPilot | https://github.com/PrimeBuild-pc/ThreadPilot | Choose which processor cores and priority each app gets. | Desktop app | Install or run it
+- Thumbico | https://github.com/aurelitec/thumbico | See and save the icon of any file. | Desktop app | Install or run it
+- Tiny Tracker | https://github.com/Bikuuuu/tiny-tracker | Keep chosen Windows apps updated quietly from the tray. | Desktop app | Install or run it
+- Top Most Friend | https://github.com/flashwave/topmostfriend | Keep any window on top. | Desktop app | Install or run it
+- Total-Uninstall | https://github.com/huydp2/total-uninstall | Remove Windows apps along with their leftovers. | Desktop app | Install or run it
+- TRACE Forensic Toolkit | https://github.com/Gadzhovski/TRACE-Forensic-Toolkit | Examine disk images and recover deleted files. | Desktop app | Install or run it
+- TraceSpy | https://github.com/smourier/TraceSpy | Watch debug output from Windows programs. | Desktop app | Install or run it
+- TranslucentTB | https://github.com/TranslucentTB/TranslucentTB | Make the Windows taskbar see-through. | Desktop app | Install or run it
+- Tray Weather | https://github.com/FelixdelasPozas/TrayWeather | Show the local weather in the system tray. | Desktop app | Install or run it
+- TrayLight | https://headsinthecloud.blog/ | A tray app showing device details to users and support. | Desktop app | Install or run it
+- TrayToolbar | https://github.com/brondavies/TrayToolbar | Bring back taskbar folder menus in Windows 11. | Desktop app | Install or run it
+- TreeMap Disk Visualizer | https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer | See what is filling your drives. | Desktop app | Install or run it
+- TroubleShootingScript (TSS) | https://learn.microsoft.com/en-us/troubleshoot/windows-client/windows-tss/introduction-to-troubleshootingscript-toolset-tss | Collect the Windows logs and traces that Microsoft support asks for. | PowerShell | Install or run it
+- TsGui | https://github.com/MikePohatu/TsGui | Add custom question screens to Configuration Manager task sequences. | Desktop app | Install or run it
+- Twinkle Tray | https://github.com/xanderfrangos/twinkle-tray | Change monitor brightness from the system tray. | Desktop app | Install or run it
+- Ultra | https://github.com/xoofx/ultra | Profile .NET and native Windows apps. | Command line | Install or run it
+- Ultra Fast File Search | https://github.com/skyllc-ai/UltraFastFileSearch | Search whole Windows drives without building an index. | Command line | Install or run it
+- Unattend file generator | https://schneegans.de/windows/unattend-generator/ | Create autounattend.xml files for Windows setup. | Web | Paste or type: sends to its server
+- UnattendedWinstall | https://github.com/memstechtips/UnattendedWinstall | Install Windows with settings chosen in advance. | Command line | Install or run it
+- UniGetUI | https://github.com/Devolutions/UniGetUI | One window for installing and updating apps from WinGet, Chocolatey, Scoop and other package managers. | Desktop app | Install or run it
+- UpdateHub | https://github.com/CameronCodesStuff/UpdateHub | Pick which drivers, apps and Windows updates to install. | PowerShell | Install or run it
+- UpdateServicesDsc | https://github.com/dsccommunity/UpdateServicesDsc | Set up Windows Server Update Services with DSC. | PowerShell | Install or run it
+- usbipd-win | https://github.com/dorssel/usbipd-win | Share USB devices with WSL and Hyper-V virtual machines. | Command line | Install or run it
+- UserRights | https://github.com/jcasale/UserRights | View and change Windows user rights assignments. | Command line | Install or run it
+- UUP Assistant | https://github.com/Lourdle/UUPAssistant | Download Windows update files and build an ISO. | Desktop app | Install or run it
+- UUP Media Creator | https://github.com/OSTooling/UUPMediaCreator | Build Windows installation media from Windows Update files. | Command line | Install or run it
+- UWPSpy | https://github.com/m417z/UWPSpy | Inspect the layout of modern Windows apps. | Desktop app | Install or run it
+- VcRedist | https://vcredist.com/ | Download, install and deploy the Visual C++ runtimes. | PowerShell | Install or run it
+- Ventoy | https://www.ventoy.net | Start many Windows and other ISO files from one USB drive. | Desktop app | Install or run it
+- Viper | https://github.com/himselfv/viper | Manage Windows services, several at a time. | Desktop app | Install or run it
+- VirtualDesktop | https://github.com/MScholtes/VirtualDesktop | Manage Windows virtual desktops from the command line. | Command line | Install or run it
+- VirtualDesktop PowerShell module | https://github.com/MScholtes/PSVirtualDesktop | Manage Windows virtual desktops from PowerShell. | PowerShell | Install or run it
+- Visual Studio Code | https://code.visualstudio.com/ | Code editor that many Azure, PowerShell and Power Platform extensions run in. | Desktop app | Install or run it
+- Visual Studio Installer Projects | https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects | Create Windows installers in Visual Studio. | Editor extension | Install or run it
+- VMPlex Workstation | https://github.com/0xf005ba11/vmplex-ws | Tabbed window for running and managing Hyper-V virtual machines. | Desktop app | Install or run it
+- VS Code Remote Development | https://github.com/microsoft/vscode-remote-release | Work in WSL, containers and remote machines from VS Code. | Editor extension | Install or run it
+- VS Linux Debugger | https://github.com/SuessLabs/VsLinuxDebug | Debug .NET apps on Linux from Visual Studio. | Editor extension | Install or run it
+- w11arm_esd2iso | https://github.com/Technogeezer50/esd2iso | Build a Windows 11 ARM ISO from Microsoft's own files. | Command line | Install or run it
+- WAU Settings GUI | https://github.com/KnifMelti/WAU-Settings-GUI | Change every Winget-AutoUpdate setting from a window. | Desktop app | Install or run it
+- WDAC Framework | https://github.com/NathanJepson/WDAC-Framework | Create and roll out Windows application control policies. | PowerShell | Install or run it
+- Web Deploy | https://learn.microsoft.com/en-us/iis/publish/using-web-deploy/introduction-to-web-deploy | Publish and copy websites between IIS servers. | Command line | Install or run it
+- WELA | https://github.com/Yamato-Security/WELA | Check and fix which Windows events your computers actually record. | PowerShell | Install or run it
+- Where Them Logs | https://wherethemlogs.app/ | Find where applications keep their log files. | Web | No access or data needed
+- Whim | https://github.com/dalyIsaac/Whim | Arrange windows automatically, with scripting and plugins. | Desktop app | Install or run it
+- WhoYouCalling | https://github.com/H4NM/WhoYouCalling | Record the network activity of a single program. | Command line | Install or run it
+- WhyNotWin11 | https://whynotwin11.org/ | Shows exactly why a PC can't run Windows 11. | Desktop app | Install or run it
+- WIM Explorer | https://github.com/CodingWonders/WIM-Explorer | Look inside Windows image files. | Desktop app | Install or run it
+- WIM-Backup | https://github.com/cregx/wim-backup | Back up and restore a Windows partition from WinPE. | Desktop app | Install or run it
+- WimWizard | https://github.com/TacII/WimWizard | Build patched Windows 11 images with language packs. | PowerShell | Install or run it
+- win-acme | https://www.win-acme.com/ | Get and renew free certificates for IIS. | Command line | Install or run it
+- Win11 Toggle Rounded Corners | https://github.com/rich-ayr/win11-toggle-rounded-corners | Turn off rounded window corners. | Desktop app | Install or run it
+- Win11 Virtual Desktop Extension | https://github.com/starise/win11-virtual-desktop-extension | Add shortcuts and mouse wheel switching to virtual desktops. | Desktop app | Install or run it
+- Win11Migrator | https://github.com/AuthorityGate/Win11Migrator | Move apps, files and settings to a new Windows 11 PC. | Desktop app | Install or run it
+- Win32 Content Prep Tool | https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool | Package apps for Intune deployment. | Command line | Install or run it
+- win32-toolkit | https://win32toolkit.com | Package apps for Intune from start to finish. | PowerShell | Install or run it | Can change your tenant
+- WinApps | https://github.com/winapps-org/winapps | Run Windows apps such as Microsoft Office on a Linux desktop. | Command line | Install or run it
+- Winbindex | https://winbindex.m417z.com | Find and download versions of Windows system files. | Web | Access not checked
+- WinBoat | https://github.com/winboat-org/winboat | Run Windows apps on Linux. | Desktop app | Install or run it
+- WinContextTweaker | https://github.com/zWolfrost/WinContextTweaker | Edit the Windows right-click menu. | Desktop app | Install or run it
+- WinDbg | https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/ | Find out why Windows or a program crashed. | Desktop app | Install or run it
+- windbg-mcp | https://github.com/glslang/windbg-mcp | Debug Windows crashes in WinDbg with an AI assistant. | AI agent tool | Install or run it
+- Windhawk | https://github.com/ramensoftware/windhawk | Customise Windows with community add-ons. | Desktop app | Install or run it
+- Windhawk Backup Manager | https://github.com/osmanonurkoc/Windhawk-Backup-Manager | Back up and restore Windhawk mods and settings. | PowerShell | Install or run it
+- WinDirStat | https://github.com/windirstat/windirstat | See what is using disk space and find duplicates. | Desktop app | Install or run it
+- Windows 11 Context Menu Manager | https://github.com/branhill/windows-11-context-menu-manager | Turn off unwanted entries in the Windows 11 right-click menu. | Desktop app | Install or run it
+- Windows 11 Patch Tracker | https://endpointweekly.com/patch-tracker.html | Monthly fixes, known issues and a test checklist. | Web | No access or data needed
+- Windows ADK | https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install | Tools for building and deploying Windows images. | Desktop app | Install or run it | Includes: Compatibility Administrator, DISM, Standard User Analyzer, User State Migration Tool, Volume Activation Management Tool, Windows Assessment Toolkit, Windows Configuration Designer, Windows PE (separate add-on), Windows Performance Toolkit, Windows System Image Manager
+- Windows Admin Center | https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview | Manage Windows servers, clusters and PCs from a browser. | Desktop app | Install or run it
+- Windows AirPrint Bridge | https://github.com/salmanasmat/Windows-AirPrint-Bridge | Print from Apple devices to any Windows printer. | Command line | Install or run it
+- Windows App Development CLI | https://github.com/microsoft/winappCli | Set up, package and sign Windows apps from a terminal. | Command line | Install or run it
+- Windows App for Linux | https://github.com/mariuszkopowski/WindowsAppForLinux | Use Windows 365 and Azure Virtual Desktop in a Linux app. | Desktop app | Install or run it
+- Windows App Updater | https://github.com/ilukezippo/Windows-App-Updater | Update installed Windows apps in one click. | Desktop app | Install or run it
+- Windows Backup Restore Tool | https://github.com/abdullah-erturk/Windows-Backup-Restore-Tool | Back up and restore a Windows installation. | Desktop app | Install or run it
+- Windows Context Menu Tools | https://github.com/VincentBounce/Windows-Context-Menu-Tools | Add handy commands to the right-click menu. | Command line | Install or run it
+- Windows Diagnostics Toolkit | https://github.com/0x0bug/windows-diagnostics-toolkit | Create security, speed and crash reports for a PC. | PowerShell | Install or run it
+- Windows Enterprise Defaults | https://stealthpuppy.com/defaults/ | Give new Windows machines sensible business defaults. | PowerShell | Install or run it
+- Windows Imaging Tools | https://github.com/cloudbase/windows-imaging-tools | Build Windows images for Hyper-V, KVM and VMware. | PowerShell | Install or run it
+- Windows in Docker | https://github.com/dockur/windows | Run Windows inside a Docker container. | Command line | Install or run it
+- Windows ISO Downloader | https://msdl.tech-latest.com/ | Get official Windows ISO files directly from Microsoft's servers. | Web | No access or data needed
+- Windows LAPS Self‑Service Portal | https://headsinthecloud.blog/2026/03/02/windows-laps-self-service-portal/ | Let users retrieve local admin passwords securely. | Web | Install or run it | Can change your tenant
+- Windows Management MCP Server | https://github.com/AhmedLaminou/windows-mcp-server | Let an AI assistant diagnose and tidy a Windows PC. | AI agent tool | Install or run it
+- Windows Post-Install Script Generator | https://kaic.me/win-post-install | Choose apps and settings and get a setup script for a new PC. | Web | No access or data needed
+- Windows Sandbox Configuration | https://github.com/fflaten/vscode-windowssandbox-configuration | Write Windows Sandbox settings files in VS Code. | Editor extension | Install or run it
+- Windows Sandbox MCP | https://github.com/fmuecke/windows-sandbox-mcp | Let an AI agent run risky commands inside Windows Sandbox. | AI agent tool | Install or run it
+- Windows Sandbox Reloaded | https://github.com/osmanonurkoc/Windows_Sandbox_Reloaded | Turn Windows Sandbox on and open files in it from a right-click. | Desktop app | Install or run it
+- Windows Scheduled Tasks for Azure DevOps | https://github.com/deadlydog/AzureDevOps.WindowsScheduledTasks | Create and remove Windows scheduled tasks from a pipeline. | Azure DevOps extension | Install or run it
+- Windows Setup Helper | https://github.com/jmclaren7/windows-setup-helper | Add tools and choices to Windows Setup. | Desktop app | Install or run it
+- Windows Store for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=MS-RDX-MRO.windows-store-publish | Publish apps to the Microsoft Store from a pipeline. | Azure DevOps extension | Install or run it | Can change your tenant
+- Windows Subsystem for Linux | https://learn.microsoft.com/en-us/windows/wsl/install | Run Linux tools on Windows without a separate virtual machine. | Command line | Install or run it
+- Windows Terminal | https://github.com/microsoft/terminal | Tabbed terminal for PowerShell, Command Prompt and WSL. | Desktop app | Install or run it
+- Windows Terminal for VS Code | https://github.com/Tyriar/vscode-windows-terminal | Open folders in Windows Terminal from VS Code. | Editor extension | Install or run it
+- Windows Troubleshooting Report | https://github.com/petripaavola/Get-WindowsTroubleshootingReportCommunity | Combine Windows event logs and log files into one searchable timeline. | PowerShell | Install or run it
+- Windows Update Remote Service | https://github.com/EliaSaSe/windows-update-remote-service | Control Windows Update on many servers from one window. | Desktop app | Install or run it
+- Windows Update Viewer | https://github.com/Timthreetwelve/WUView | Clearer view of a computer's Windows Update history. | Desktop app | Install or run it
+- Windows Virtual Desktop Helper | https://github.com/dankrusi/WindowsVirtualDesktopHelper | Show the current virtual desktop and switch with hotkeys. | Desktop app | Install or run it
+- WindowsAccessControl | https://github.com/raandree/WindowsAccessControl | Manage Windows file, registry and other permissions. | PowerShell | Install or run it
+- WindowsClearCache | https://github.com/inode64/WindowsClearCache | Clear temporary files for every user on a PC. | PowerShell | Install or run it
+- WindowsOSBuild | https://github.com/AshleyHow/WindowsOSBuild | Look up Windows build numbers, patch dates and support status. | PowerShell | Install or run it
+- WindowsUpdateSetting | https://www.powershellgallery.com/packages/WindowsUpdateSetting | View and change Windows Update settings. | PowerShell | Install or run it
+- WinDynamicDesktop | https://github.com/t1m0thyj/WinDynamicDesktop | Change your wallpaper with the time of day. | Desktop app | Install or run it
+- winevdm | https://github.com/otya128/winevdm | Run 16-bit Windows programs on 64-bit Windows. | Desktop app | Install or run it
+- WinGet | https://github.com/microsoft/winget-cli | Install, update and remove Windows apps from the command line or PowerShell. | Command line | Install or run it
+- WinGet Chocolatey Manager | https://github.com/peterandree/winget-chocolatey-manager | Find installed apps that no package manager looks after. | Command line | Install or run it
+- WinGet Command Not Found | https://github.com/microsoft/winget-command-not-found | Get told which WinGet package has the command you're missing. | PowerShell | Install or run it
+- WinGet Create | https://github.com/microsoft/winget-create | Create and submit WinGet package manifests. | Command line | Install or run it
+- WinGet extension for Gemini CLI | https://github.com/ZhanZiyuan/winget-mcp | Manage Windows apps from Gemini CLI. | AI agent tool | Install or run it
+- WinGet for PowerToys Run | https://github.com/bostrot/PowerToysRunPluginWinget | Search and install WinGet apps from PowerToys Run. | Desktop app | Install or run it
+- WinGet GUI Installer | https://github.com/zsolt3991/WingetGUIInstaller | Install and update Windows apps in bulk. | Desktop app | Install or run it
+- WinGet Installer | https://github.com/osmanonurkoc/WinGet_Installer | Install a list of apps with WinGet from a simple window. | PowerShell | Install or run it
+- WinGet Installer (EXLOUD) | https://github.com/EXLOUD/winget-installer | Install WinGet online or offline. | PowerShell | Install or run it
+- WinGet Manifest Fetcher | https://github.com/jorgeasaurus/WinGet-Manifest-Fetcher | Get WinGet app details and installers without WinGet. | PowerShell | Install or run it
+- WinGet Releaser | https://github.com/vedantmgoyal9/winget-releaser | Publish your app updates to WinGet from GitHub. | Command line | Install or run it
+- Winget Search | https://polargoose.github.io/WingetSearchWebSite/ | Search WinGet apps in your browser. | Web | Access not checked
+- WinGet Store | https://github.com/wherewhere/WinGet-Store | Browse and install WinGet apps in a store-style window. | Desktop app | Install or run it
+- WinGet Studio | https://github.com/microsoft/winget-studio | Create and test WinGet configuration files. | Desktop app | Install or run it
+- WinGet Updater | https://github.com/ELowry/WinGet-Updater | Update Windows apps automatically with WinGet. | PowerShell | Install or run it
+- Winget-AutoUpdate | https://github.com/Romanitho/Winget-AutoUpdate | Keep apps up to date through WinGet on a schedule, with user notifications. | Desktop app | Install or run it
+- winget-install | https://github.com/asheroto/winget-install | Install WinGet on Windows and Windows Server with one command. | PowerShell | Install or run it
+- winget-pkgs-selfhost | https://github.com/pl4nty/winget-pkgs-selfhost | Host your own WinGet source with automatic updates. | Command line | Install or run it
+- WinGet-PSADT-GUI-Tool | https://github.com/Dhirajdh/WinGet-PSADT-GUI-Tool | Package WinGet apps with the deployment toolkit. | PowerShell | Install or run it | Can change your tenant
+- Winget-Repo | https://github.com/dev-fYnn/Winget-Repo-Client | Install apps from your own private WinGet source. | Desktop app | Install or run it
+- winget-tui | https://github.com/shanselman/winget-tui | Search, install and update Winget apps from a terminal menu. | Command line | Install or run it
+- WingetEasy | https://github.com/WingetEasy/WingetEasy | Keep Windows apps up to date with WinGet in the background. | Desktop app | Install or run it
+- Wingetix | https://wingetix.com/ | Update, uninstall and tidy up Windows apps with WinGet. | Desktop app | Install or run it
+- WinGetLookup | https://www.powershellgallery.com/packages/WinGetLookup | Check whether an app is in WinGet. | PowerShell | Install or run it
+- WingetRepoBrowser | https://github.com/donid/WingetRepoBrowser | Browse the WinGet package repository in a window. | Desktop app | Install or run it
+- Wingetter | https://github.com/SysAdminDoc/Wingetter | Pick and install many Windows apps at once. | PowerShell | Install or run it
+- WinMedia Builder | https://github.com/Simsen/WinMedia-Builder | Split large Windows images so they fit on installation media. | Desktop app | Install or run it
+- WinMerge | https://github.com/WinMerge/winmerge | Compare and merge files and folders. | Desktop app | Install or run it
+- WinMon | https://github.com/galenblakeman/WinMon | Record what was slowing a PC down, even after it recovers. | Desktop app | Install or run it
+- WinOpt | https://github.com/filippobrundia/WinOpt | Change Windows 11 privacy and app settings, with an undo. | PowerShell | Install or run it
+- WinPaletter | https://github.com/Abdelrhman-AK/WinPaletter | Change Windows colours, cursors and sounds. | Desktop app | Install or run it
+- WinPE Builder | https://github.com/cmartineztech/WinPEBuilder | Build Windows recovery media with your own drivers. | PowerShell | Install or run it
+- WinPloy | https://github.com/joshuacline/WinPloy | Customise and deploy Windows images. | Command line | Install or run it
+- WinPriv | https://github.com/NoMoreFood/WinPriv | Run a program with extra privileges or changed registry values, for compatibility. | Command line | Install or run it
+- WinRE Manager | https://github.com/ArthurJDurand/WinRE-Manager | Repair the Windows Recovery Environment on one or many PCs. | PowerShell | Install or run it
+- WinSCP | https://github.com/winscp/winscp | Copy files over SFTP, FTP, S3 and WebDAV. | Desktop app | Install or run it
+- WinSoftwareUpdate | https://github.com/rwidmark/WinSoftwareUpdate | Update installed software through WinGet. | PowerShell | Install or run it
+- Winsta | https://github.com/savoreux/winsta | Install, update and roll back Windows apps. | Desktop app | Install or run it
+- winstall | https://winstall.app/ | Browse Winget packages and build install commands. | Web | No access or data needed
+- WinToolify | https://github.com/burakarslan0110/WinToolify | Repair, tidy and tune Windows from one menu. | PowerShell | Install or run it
+- WinTUI | https://github.com/kts982/wintui | Search, install and update WinGet apps in a terminal menu. | Command line | Install or run it
+- WinUIShell | https://www.powershellgallery.com/packages/WinUIShell | Build modern Windows apps in PowerShell. | PowerShell | Install or run it
+- WinUtil | https://github.com/ChrisTitusTech/winutil | Install apps, apply tweaks and fix common Windows problems from one window. | PowerShell | Install or run it
+- WoeUSB-ng | https://github.com/WoeUSB/WoeUSB-ng | Create a Windows install USB drive on Linux. | Desktop app | Install or run it
+- WorkloadTools | https://github.com/spaghettidba/WorkloadTools | Capture a SQL Server workload and replay it elsewhere to compare. | Command line | Install or run it
+- WrapTune | https://github.com/thefinder808/WrapTune | Make .intunewin packages from a simple window. | Desktop app | Install or run it
+- WSBBuilder | https://github.com/MojtabaTajik/WSBBuilder | Make Windows Sandbox configuration files without writing XML. | Desktop app | Install or run it
+- WSL Container Desktop | https://github.com/mhackermsft/wslcontainerdesktop | Manage WSL's built-in Linux containers from a window. | Desktop app | Install or run it
+- WSL Dashboard | https://www.wslui.com/ | Manage WSL distributions from a lightweight dashboard. | Desktop app | Install or run it
+- WSL for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl | Open and edit projects inside Windows Subsystem for Linux. | Editor extension | Install or run it
+- WSL Manager | https://wslmanager.com/ | Install, back up, move and configure WSL distributions. | Desktop app | Install or run it | Free tier: The basic version is free. Pro is a paid upgrade
+- WSL Manager for VS Code | https://marketplace.visualstudio.com/items?itemName=jkudo.wsl-manager | Start, stop, import and export Linux distributions. | Editor extension | Install or run it
+- WSL Reveal in File Explorer | https://marketplace.visualstudio.com/items?itemName=doonfrs.wsl-reveal-explorer | Open Windows File Explorer from a WSL or SSH project. | Editor extension | Install or run it
+- WSL Toolbox | https://github.com/FalconNL93/WslToolbox | Manage WSL Linux installations from a window. | Desktop app | Install or run it
+- WSL USB Manager | https://github.com/nickbeth/wsl-usb-manager | Connect USB devices to WSL without the command line. | Desktop app | Install or run it
+- Wsl-Manager | https://www.powershellgallery.com/packages/Wsl-Manager | Create small WSL installations quickly. | PowerShell | Install or run it
+- wsl-screenshot-cli | https://github.com/Nailuu/wsl-screenshot-cli | Paste Windows screenshots into WSL terminal apps. | Command line | Install or run it
+- wsl-vpnkit | https://github.com/sakai135/wsl-vpnkit | Get WSL 2 online when a VPN blocks it. | Command line | Install or run it
+- WSL2 Hyper-V Firewall Manager | https://github.com/ssut/WSL2-HyperV-Firewall-Manager | Manage firewall rules for WSL, with rollback. | Desktop app | Install or run it
+- wsl2-auto-portproxy | https://github.com/HobaiRiku/wsl2-auto-portproxy | Reach WSL 2 services from Windows automatically. | Command line | Install or run it
+- wsl2-ssh-agent | https://github.com/mame/wsl2-ssh-agent | Use Windows' SSH keys inside WSL 2. | Command line | Install or run it
+- WSLAttachSwitch | https://github.com/dantmnf/WSLAttachSwitch | Connect WSL to a Hyper-V virtual switch. | Command line | Install or run it
+- wslcompact | https://github.com/okibcn/wslcompact | Shrink oversized WSL disk files. | PowerShell | Install or run it
+- wsld | https://github.com/nbdd0121/wsld | Keep WSL graphical apps connected after your PC sleeps. | Command line | Install or run it
+- wsldl | https://github.com/yuk7/wsldl | Install almost any Linux version on WSL. | Command line | Install or run it
+- wslgit | https://github.com/andy-5/wslgit | Use the Git inside WSL from Windows apps. | Command line | Install or run it
+- WslManager | https://github.com/wslhub/WslManager | Manage WSL installations from a window. | Desktop app | Install or run it
+- wsltop | https://github.com/adachi6k/wsltop | See what is using the processor inside WSL. | Command line | Install or run it
+- wtrace | https://github.com/lowleveldesign/wtrace | Trace what Windows programs are doing. | Command line | Install or run it
+- XAML Styler | https://github.com/Xavalon/XamlStyler | Tidy up XAML code in Visual Studio. | Editor extension | Install or run it
+- XanMod kernel for WSL 2 | https://github.com/Locietta/xanmod-kernel-WSL2 | Swap the WSL 2 kernel for a faster unofficial one. | Command line | Install or run it
+- xsukax WinGet Generator | https://xsukax.github.io/xwgg/ | Build a WinGet install script in your browser. | Web | Access not checked
+- xWSL | https://github.com/DesktopECHO/xWSL | Set up a full Ubuntu desktop in WSL over Remote Desktop. | Command line | Install or run it
+- YASB | https://github.com/amnweb/yasb | Add a custom status bar to Windows. | Desktop app | Install or run it
+- YotePad | https://github.com/YPODIN/YotePad | Use a classic-style Notepad on Windows 11. | Desktop app | Install or run it
+- Zebar | https://github.com/glzr-io/zebar | Build your own taskbars and desktop widgets. | Desktop app | Install or run it
+- ZoneStripper | https://github.com/fafalone/ZoneStripper | Unblock files downloaded from the internet. | Desktop app | Install or run it

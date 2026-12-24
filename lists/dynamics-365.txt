@@ -1,0 +1,79 @@
+# Dynamics 365 tools
+
+73 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- AL Company Data Import / Export | https://github.com/MaximeCaty/AL-Company-Data-Import-Export | Copy a company between Business Central environments. | Desktop app | Install or run it | Can change your tenant
+- AL Development Collection | https://github.com/javiarmesto/ALDC-AL-Development-Collection | Agents and skills that help AI assistants write Business Central extensions. | AI agent tool | Install or run it
+- AL Interpreter | https://github.com/MaximeCaty/AL-Interpreter | Run AL code directly in Business Central. | Web | Install or run it | Can change your tenant
+- AL Language for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al | Build apps for Dynamics 365 Business Central. | Editor extension | Install or run it | Can change your tenant
+- AL Navigator | https://marketplace.visualstudio.com/items?itemName=wbrakowski.al-navigator | Create variables, search objects and manage translations in Business Central AL code. | Editor extension | Install or run it
+- AL Object ID Ninja | https://marketplace.visualstudio.com/items?itemName=vjeko.vjeko-al-objid | Hand out Business Central object IDs without clashes across a team. | Editor extension | Install or run it
+- AL Object Relations Visualizer | https://marketplace.visualstudio.com/items?itemName=MarkoSaric.al-object-relations-visualizer | Draw how Business Central AL objects relate to each other. | Editor extension | Install or run it
+- AL Runner | https://github.com/aldevtools/BusinessCentral.AL.Runner | Run Business Central AL tests without a server or Docker. | Command line | Install or run it
+- AL Structure Creator | https://marketplace.visualstudio.com/items?itemName=EdySpider.alstructurecreator | Create the folder structure for a Business Central AL project. | Editor extension | Install or run it
+- AL syntax highlights for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.allanghighlights | Highlight Business Central AL code in Azure DevOps. | Azure DevOps extension | Install or run it
+- AL Table Visualizer | https://marketplace.visualstudio.com/items?itemName=StevenRenders.al-table-viz | Draw Business Central table relationships as a diagram. | Editor extension | Install or run it
+- AL Test Runner | https://github.com/jimmymcp/al-test-runner | Write and run Business Central tests in VS Code. | Editor extension | Install or run it
+- AL-Go for GitHub | https://github.com/microsoft/AL-Go | Build, test and release Business Central apps with GitHub. | Command line | Install or run it
+- al-smart-compile | https://github.com/StefanMaron/al-smart-compile | Compile Business Central code with less setup. | Command line | Install or run it
+- ALCops | https://github.com/ALCops/Analyzers | Extra code checks for Business Central AL development. | Editor extension | Install or run it
+- ALM4Dataverse | https://github.com/ALM4Dataverse/ALM4Dataverse | Keep Dataverse solutions in source control and deploy them automatically. | Command line | Install or run it | Can change your tenant
+- AOT Browser | https://github.com/arganollc/aotbrowser | Browse table data and code objects in Dynamics 365 Finance and Operations. | Web | Install or run it
+- BC Code Intelligence | https://github.com/JeremyVyska/bc-code-intelligence-mcp | Give your AI assistant Business Central development know-how. | AI agent tool | Install or run it
+- BC Docker Manager | https://github.com/jeffreybulanadi/bc-docker-manager | Manage Business Central containers in VS Code. | Editor extension | Install or run it
+- BC Telemetry Buddy | https://marketplace.visualstudio.com/items?itemName=waldoBC.bc-telemetry-buddy | Ask questions about Business Central telemetry in plain language. | Editor extension | Install or run it
+- bc2adls | https://github.com/Bertverbeek4PS/bc2adls | Export Business Central data to Azure Data Lake or a Fabric lakehouse. | Desktop app | Install or run it
+- BcContainerHelper | https://github.com/microsoft/navcontainerhelper | Run Business Central in Docker containers. | PowerShell | Install or run it
+- Bulk Solution Exporter | https://github.com/airiclenz/XTB-Bulk-Solution-Exporter | Export and import many Dataverse solutions at once in XrmToolBox. | Desktop app | Needs a sign-in | Can change your tenant
+- Business Central Admin MCP | https://github.com/demiliani/D365BCAdminMCP | Let an AI assistant manage Business Central environments. | AI agent tool | Install or run it | Can change your tenant
+- Business Central MCP | https://github.com/SShadowS/business-central-mcp | Let an AI assistant open pages and fill in fields in Business Central. | AI agent tool | Install or run it | Can change your tenant
+- Business Central on Linux | https://github.com/aldevtools/MsDyn365Bc.On.Linux | Run the Business Central server on Linux with Docker. | Command line | Install or run it
+- BusinessCentral.LinterCop | https://marketplace.visualstudio.com/items?itemName=StefanMaron.businesscentral-lintercop | Extra code checks for Business Central AL projects. | Editor extension | Install or run it
+- CAL to AL | https://marketplace.visualstudio.com/items?itemName=TAHERElMehdi.cal-to-al | Convert old Dynamics NAV code to Business Central AL. | Editor extension | Install or run it
+- Ciellos D365FFO Dev Tools | https://marketplace.visualstudio.com/items?itemName=Ciellos.CiellosD365FFOTools2022 | Shortcuts for X++ development in Finance and Operations. | Editor extension | Install or run it
+- Configuration Migration Tool | https://learn.microsoft.com/en-us/power-platform/admin/manage-configuration-data | Copy setup data between Dataverse environments. | Desktop app | Install or run it | Can change your tenant
+- D365 Environment Comparison | https://github.com/abhishek-t-67/D365EnvironmentComparison | Compare two Dataverse environments in XrmToolBox. | Desktop app | Needs a sign-in
+- D365 Finance and Operations MCP | https://github.com/zhound420/D365FO-claude-connector | Let an AI assistant query Finance and Operations data. | AI agent tool | Install or run it
+- D365 FO Configuration Comparator | https://github.com/prashantdce21MSFT/d365-fo-configuration-comparator | Compare Finance and Operations settings between environments. | Editor extension | Install or run it
+- D365 Publisher | https://marketplace.visualstudio.com/items?itemName=TomaszPychynski.D365Publisher64 | Publish Dynamics 365 web resources and plugins from Visual Studio. | Editor extension | Install or run it | Can change your tenant
+- D365 Tenant App Updater | https://github.com/lazejanev/d365-tenant-app-updater | Keep Dynamics 365 apps up to date across a tenant. | Command line | Install or run it | Can change your tenant
+- d365-data-tool | https://github.com/albert-canfield/d365-data-tool | Load, query and move Dataverse data. | Desktop app | Needs a sign-in | Can change your tenant
+- d365bap.tools | https://github.com/d365collaborative/d365bap.tools | Manage environments where Finance and Operations and Dataverse meet. | PowerShell | Install or run it | Can change your tenant
+- D365FO Database Sync Tool | https://github.com/TrudAX/D365FO-DB-Sync | Copy Finance and Operations data to a local test database. | Desktop app | Install or run it
+- d365fo-cli | https://github.com/dynamics365ninja/d365fo-cli | Give AI agents facts about your Finance and Operations X++ code. | Command line | Install or run it
+- d365fo.integrations | https://github.com/d365collaborative/d365fo.integrations | Work with OData and data packages in Dynamics 365 Finance and Operations. | PowerShell | Install or run it | Can change your tenant
+- d365fo.tools | https://github.com/d365collaborative/d365fo.tools | Everyday admin and developer tasks for Dynamics 365 Finance and Operations. | PowerShell | Install or run it | Can change your tenant
+- Data Import++ | https://github.com/JosephMerhej/XTBPlugins.DataImport | Import Excel data into Dataverse. | Desktop app | Install or run it | Can change your tenant
+- Dataverse MCP Server | https://github.com/rededis/dataverse-mcp-server | Read and update Dataverse records from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- Dataverse PowerTools | https://marketplace.visualstudio.com/items?itemName=dataversepowertools.dataverse-powertools | Build and deploy Dataverse plugins, web resources and solutions. | Editor extension | Install or run it | Can change your tenant
+- Dataverse Row Counter | https://www.ashishvishwakarma.com/DataverseRowCounter/ | Count the records in Dataverse tables from a browser. | Web | Needs a sign-in
+- Dataverse Tools for VS Code | https://marketplace.visualstudio.com/items?itemName=gdhillon.dataverse-environments | Connect to Dataverse, build FetchXML queries and read plugin code. | Editor extension | Install or run it | Can change your tenant
+- Dynamics 365 Finance and Operations Tools | https://marketplace.visualstudio.com/items?itemName=Dyn365FinOps.dynamics365-finops-tools | Build and deploy Finance and Operations packages from pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
+- Dynamics 365 Workflow Tools | https://github.com/demianrasko/Dynamics-365-Workflow-Tools | Extra steps you can use in Dynamics 365 workflows. | Desktop app | Install or run it
+- DynamicsCrm.DevKit | https://marketplace.visualstudio.com/items?itemName=PhuocLe.DynamicsCrmDevKit | Project templates and code generation for Dynamics 365. | Editor extension | Install or run it | Can change your tenant
+- Dyno | https://dyno.abdallahnagy.com/ | Modern toolbox for Dataverse and Dynamics 365. | Desktop app | Install or run it | Can change your tenant
+- EV Business Central Dev Tool | https://marketplace.visualstudio.com/items?itemName=ElbekVejrup.ev-business-central-dev-tool | Manage Business Central containers, environments and dependencies. | Editor extension | Install or run it | Can change your tenant
+- F&O Studio | https://github.com/nazmolla/xpp-vscode | Develop for Dynamics 365 Finance and Operations in VS Code. | Editor extension | Install or run it
+- fscps.tools | https://www.powershellgallery.com/packages/fscps.tools | Automate Finance and Supply Chain builds and releases. | PowerShell | Install or run it | Can change your tenant
+- JM Dataverse Toolbelt | https://github.com/josephmcmac/JM-Dataverse-Toolbelt | Deploy, import and tidy Dataverse, as an app or in Visual Studio. | Desktop app | Install or run it | Can change your tenant
+- LethAL | https://github.com/SShadowS/LethAL | Check how good your Business Central tests are. | Command line | Install or run it
+- Level Up for Dynamics 365 | https://github.com/rajyraman/Levelup-for-Dynamics-CRM | Shortcuts and hidden details for Dynamics 365 and model-driven apps. | Browser extension | Install or run it | Can change your tenant
+- NAB AL Tools | https://github.com/jwikman/nab-al-tools | Manage translations and code for Business Central apps in VS Code. | Editor extension | Install or run it
+- Performance Toolkit for Business Central | https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt | Run performance tests against Business Central. | Editor extension | Install or run it | Can change your tenant
+- Plugin Trace Viewer | https://github.com/rappen/PluginTraceViewer | Filter and read Dataverse plugin trace logs. | Desktop app | Install or run it
+- Power DevOps Tools | https://marketplace.visualstudio.com/items?itemName=WaelHamze.xrm-ci-framework-build-tasks | Build and deploy Dynamics 365 and Power Platform solutions from pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
+- Release Plans Visualized | https://releaseplans.net/ | Browse the Power Platform and Dynamics 365 release plans. | Web | No access or data needed
+- Security Toolkit for XrmToolBox | https://github.com/abdelkayoumd/SecurityToolkit | Review and compare Dataverse roles, teams and users. | Desktop app | Needs a sign-in | Can change your tenant
+- Solution Component Comparer | https://github.com/andrii-k-vovk01/SolutionComponentComparerTool | Find missing and duplicate parts across Dataverse solutions. | Desktop app | Needs a sign-in
+- SSD365 Visual Studio add-in | https://github.com/shashisadasivan/SSD365VSAddIn | Speed up Finance and Operations development. | Editor extension | Install or run it
+- Table Data Editor for Business Central | https://github.com/Drakonian/data-editor-for-bc | View and change table data in Business Central. | Desktop app | Install or run it | Can change your tenant
+- TRUDUtilsD365 | https://github.com/TrudAX/TRUDUtilsD365 | Visual Studio add-ins that speed up Finance and Operations development. | Editor extension | Install or run it
+- vscode-webrm | https://marketplace.visualstudio.com/items?itemName=sheeley7.vscode-webrm | Edit and publish Dynamics 365 web resources. | Editor extension | Install or run it | Can change your tenant
+- waldo's CRS AL Language Extension | https://marketplace.visualstudio.com/items?itemName=waldo.crs-al-language-extension | Adds snippets, file renaming and shortcuts for Business Central AL development. | Editor extension | Install or run it
+- Web Resources Updater for Dynamics 365 | https://marketplace.visualstudio.com/items?itemName=MaratVDeykun.MicrosoftDynamicsCRMWebResourcesUpdater | Publish Dynamics 365 web resources from Visual Studio. | Editor extension | Install or run it | Can change your tenant
+- XliffSync | https://github.com/rvanbekkum/ps-xliff-sync | Keep Business Central translation files in step. | PowerShell | Install or run it
+- Xrm Tools | https://github.com/rezanid/xrmtools | Power Platform development features for Visual Studio. | Editor extension | Install or run it | Can change your tenant
+- XrmDefinitelyTyped | https://github.com/context-and-oss/XrmDefinitelyTyped | Generate TypeScript definitions from your Dynamics 365 environment. | Command line | Install or run it
+- XrmToolBox | https://www.xrmtoolbox.com/ | Windows app that runs hundreds of community plugins for Dataverse and Dynamics 365. | Desktop app | Install or run it | Can change your tenant

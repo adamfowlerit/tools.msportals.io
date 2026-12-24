@@ -1,0 +1,191 @@
+# Intune tools
+
+185 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- 1PhoneMirror | https://msendpointmgr.com/2026/05/18/1phonemirror-free-screen-mirroring-tool-for-intune-admin/ | Mirror a phone screen to your Windows PC. | Desktop app | Install or run it
+- Admin Template Converter | https://admintemplate.intunestuff.com/ | Convert Administrative Template policies to Settings Catalog. | Web | Needs a sign-in
+- AdminSignal tools | https://www.adminsignal.com/tools | Patching, packaging and error code helpers. | Web | Paste or type: not tested | Free tier: Also sells Pro kits | Includes: BitLocker Compliance Dashboard, CMTrace Log Analyser, Dell BIOS and Driver Pilot Planner, Deployment Diagnostic Wizards, Endpoint Security Report, Intune & ConfigMgr Error Code & Log Lookup, Intune and ConfigMgr Log Navigator, Intune and SCCM Incident Triage, Intune app packaging and remediation library, Intune Deployment Intelligence, Intune Win32 Deployment Workbench, Intune Win32 Detection Script Generator, Intune Win32 Install Command & Return Code Builder, Microsoft 365 and Entra ID Sign-in Triage, Patch Tuesday rollout planner, PowerShell Report Builder, PowerShell Script Library, SCCM Client Health Centre, TPM and Secure Boot Checker, Windows 11 26H2 Fleet Readiness Planner, Windows Estate Health Dashboard, Windows lifecycle dashboard, Windows Patch Compliance Analyser, Windows Update Centre, Windows Update Troubleshooter
+- App Packager Desktop | https://github.com/jasonulbright/app-packager-desktop | Package common apps for Configuration Manager, Intune and WSUS. | Desktop app | Install or run it | Can change your tenant
+- Autopilot Assistant | https://github.com/mabdulkadr/Autopilot-Assistant | Collect and upload Windows Autopilot hardware details. | Desktop app | Install or run it | Can change your tenant
+- Autopilot Branding | https://github.com/mtniehaus/AutopilotBranding | Customise Windows during Autopilot setup, from wallpaper to removed apps. | PowerShell | Install or run it
+- Autopilot Cleanup | https://github.com/markorr321/Autopilot-Cleanup | Remove devices from Autopilot, Intune and Entra together. | PowerShell | Install or run it | Can change your tenant
+- Autopilot Import GUI | https://github.com/markorr321/Get-WindowsAutopilotImportCommunity | Register Windows devices with Autopilot from a window instead of the command line. | PowerShell | Install or run it | Can change your tenant
+- Autopilot Manager | https://github.com/okieselbach/Autopilot-Manager | Self-hosted service for registering Autopilot devices with approval. | Web | Install or run it | Can change your tenant
+- Autopilot Monitor | https://www.autopilotmonitor.com/ | Watch Autopilot enrolments as they happen. | Web | Needs a sign-in | Free tier: Has a paid Pro plan
+- Autopilot Registration Tool | https://github.com/MrOlof/autopilot-tool | Register devices from the setup screen without sharing admin sign-ins. | Web | Install or run it | Can change your tenant
+- AutopilotGroupTagger | https://github.com/ennnbeee/AutopilotGroupTagger | Change Autopilot group tags on many devices at once. | PowerShell | Install or run it | Can change your tenant
+- Autopilotlens | https://autopilotlens.com | See which policies, apps and profiles apply to Autopilot devices. | Web | Needs a sign-in
+- AutopilotQR | https://autopilotqr.app | Scan the setup screen QR code to pre-associate a device. | Web | Needs a sign-in | Can change your tenant
+- AutopilotSnap | https://autopilotsnap.msnugget.com/ | Turn an Autopilot QR code into a CSV. | Web | Paste or type: not tested
+- Awesome Intune | https://www.awesomeintune.com/ | A catalogue of community Intune tools. | Web | No access or data needed
+- AzureBlog tools | https://azureblog.co.uk/tools/ | Dozens of small Entra, Intune and Azure decoders, checkers and planners on one site. | Web | Paste or type: not tested | Includes: AADSTS error lookup, Access Map, Activity log storyteller, Am I affected?, App permission risk check, Attack Path Explorer, Autopilot CSV checker, Azure cost what-if, Azure naming generator, Azure Policy tester, Azure subnet planner, Bicep and ARM visualiser, Certificate decoder, Change request generator, Conditional Access coverage matrix, Conditional Access policy builder, Conditional Access story mode, Conditional Access visualiser, Cyber Essentials readiness check, Deadline calendar, Deadline widget, Dynamic group rule tester, Email header analyser, Email security checker, Event ID lookup, Graph permission explainer, Graph query builder, GUID lookup, Identity converter, Incident runbooks, Intune and Autopilot error codes, Intune policy conflict finder, IP range checker, JWT decoder, KQL explainer, KQL library, KQL playground, Least-privilege role finder, Licence SKU lookup, Microsoft 365 DNS checker, MSOnline & AzureAD to Graph, NSG rule tester, PowerShell and Graph error explainer, Private endpoint DNS zones, Resource ID parser, Role right-sizer, SAML decoder, Script library, Secret expiry tracker, Sign-in Investigator, Sign-in KQL builder, Sign-in log explainer, Tenant drift checker, Tenant health check, Tenant ID lookup, Timestamp converter, Token flow theatre, Troubleshooting wizards, User comms templates, VM size decoder, What do I lose if I change licence?, Which licence do I need?, Who can do this?, Win32 app command builder, Windows Sandbox config builder
+- Baseline | https://github.com/SecondSonConsulting/Baseline | Set up new Macs with little or no user input. | Desktop app | Install or run it | Can change your tenant
+- Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
+- Checkpoint | https://jordythery.be/checkpoint.html | Compare devices in Apple Business with Intune or Jamf, on a Mac. | Desktop app | Install or run it
+- CIPP | https://cipp.app/ | Manage many Microsoft 365 tenants from one place. | Web | Install or run it | Can change your tenant | Free tier: Free if you host it yourself
+- Cloud Policy Preferences | https://www.cloudpolicypreferences.com/ | Group Policy Preferences-style drives, printers and registry settings. | Web | Needs a sign-in
+- CMClientCenter | https://github.com/snowmountainer/CMClientCenter | Troubleshoot Configuration Manager clients, rebuilt from the older Client Center. | Desktop app | Install or run it
+- CMTrace Open | https://github.com/adamgell/cmtraceopen | Read Intune and Configuration Manager logs. | Desktop app | Install or run it
+- CMTrace.dev | https://cmtrace.dev/ | Read SCCM and Intune log files in the browser. | Web | Paste or type: nothing sent in our test
+- Company Portal Icons | https://companyportalicons.com/ | Download app icons for Company Portal. | Web | Sign-in optional
+- Deployment Editor | https://github.com/tugich/DeploymentEditor | Visually build PowerShell App Deployment Toolkit packages. | Desktop app | Install or run it | Can change your tenant
+- Device Offboarding Manager | https://intuneoffboarding.com/ | Remove retired devices from Intune, Entra and Autopilot. | Desktop app | Install or run it | Can change your tenant
+- DUDE Manager | https://github.com/danielpetri666/DUDE-Manager | Set up, deploy and monitor device update enforcement. | Desktop app | Install or run it | Can change your tenant
+- Edge Favorites Builder | https://github.com/Simsen/Edge-Favorit-Builder | Build managed Edge bookmark lists. | Web | No access or data needed
+- Endpoint Registry Studio | https://registry.modernendpoint.de/ | Build registry script packages for Intune. | Web | No access or data needed
+- Endpoint Toolbelt | https://github.com/soulbit-nl/endpoint-toolbelt | Lets staff fix common app install and Windows problems on Intune devices themselves. | Desktop app | Install or run it
+- EPMRuleCreator | https://zerotruststories.com/epm-rule-creator/ | Create Endpoint Privilege Management rules from a file. | Desktop app | Install or run it | Can change your tenant
+- Evergreen | https://github.com/EUCPilots/evergreen-module | Look up the latest version and download link for common Windows apps. | PowerShell | Install or run it
+- FixMyADMX | https://github.com/MHimken/FixMyADMX | Fix policy template files so Intune accepts them. | PowerShell | Install or run it
+- Foundry OSD | https://github.com/foundry-osd/foundry | Build USB, ISO or network boot media that installs Windows 11, with a guided screen for technicians. | Desktop app | Install or run it
+- Graph X-Ray | https://graphxray.merill.net/ | Shows the Graph calls behind what you do in the admin portals. | Browser extension | Install or run it
+- graph2otel | https://github.com/rknightion/graph2otel | Send Microsoft 365 metrics and logs to your monitoring system. | Command line | Install or run it
+- Greybeard | https://github.com/OpenAdminOS/greybeard | Skills that give your AI assistant Microsoft 365, Intune and Entra admin knowledge. | AI agent tool | Install or run it
+- Himmelblau | https://himmelblau-idm.org/ | Sign in to Linux computers with Entra ID and check Intune compliance. | Command line | Install or run it
+- InSight | https://github.com/MrOlof/InSight | Get a clearer view of what is in your Intune tenant. | Desktop app | Install or run it
+- InToolz | https://github.com/Kvikku/IntuneTools | Manage Intune across more than one tenant. | Desktop app | Install or run it | Can change your tenant
+- InTUI | https://github.com/jorgeasaurus/InTUI | Manage Intune from a menu in your terminal. | PowerShell | Install or run it | Can change your tenant
+- Intune App Creator | https://github.com/JayRHa/intune-app-creator | Turn Chocolatey packages into Intune apps. | PowerShell | Install or run it | Can change your tenant
+- Intune App Wrapping Tool for iOS | https://github.com/microsoftconnect/intune-app-wrapping-tool-ios | Add Intune app protection to in-house iOS apps without changing their code. | Command line | Install or run it
+- Intune Assignment Checker | https://www.intuneassignments.com/ | Find which Intune policies and apps apply to a user, group or device. | PowerShell | Install or run it
+- Intune Assignment Checker MCP | https://github.com/ugurkocde/IntuneAssignmentChecker-MCP | Ask an AI assistant who an Intune policy applies to. | AI agent tool | Install or run it
+- Intune Assistant | https://intuneassistant.cloud/ | Review and manage Intune assignments across tenants. | Web | Needs a sign-in
+- Intune Backup and Restore | https://github.com/jseerden/IntuneBackupAndRestore | Back up Intune settings and restore them, even to another tenant. | PowerShell | Install or run it | Can change your tenant
+- Intune Bulk App Assignment Tool | https://github.com/TheJamberry/Intune-Bulk-App-Assignment-Tool | Assign many Intune apps to groups at once. | PowerShell | Install or run it | Can change your tenant
+- Intune change tracking | https://github.com/pl4nty/intune-change-tracking | Follow changes to Intune's settings with a feed or on GitHub. | Web | No access or data needed
+- Intune Changelog | https://www.intunechangelog.com/ | Timeline of changes to Microsoft Intune. | Web | Needs a sign-in
+- Intune Company Portal Tray | https://github.com/JayRHa/intune-company-portal-tray | Put common Company Portal actions in the Windows taskbar. | Desktop app | Install or run it
+- Intune Compliance Builder | https://www.tiagoscarvalho.com/microsoft-intune/intune-compliance-builder-2026 | Recommend compliance policy baselines. | Web | No access or data needed
+- Intune Dashboard | https://haavarstein.github.io/intune-dashboard/ | Visualise exported Intune data. | Web | Needs a sign-in
+- Intune Debug Toolkit | https://msendpointmgr.com/intune-debug-toolkit/ | Troubleshoot devices managed by Intune. | Desktop app | Install or run it
+- Intune Deployer | https://jordythery.be/intune-deployer.html | Send Mac and iPhone settings to Intune from files, on a Mac. | Desktop app | Install or run it | Can change your tenant
+- Intune Device Details GUI | https://github.com/petripaavola/IntuneDeviceDetailsGUI | See everything assigned to an Intune device, and why, in one report. | PowerShell | Install or run it
+- Intune Device Troubleshooter | https://github.com/JayRHa/intune-device-troubleshooter | Diagnose problems on an Intune device from one window. | PowerShell | Install or run it | Can change your tenant
+- Intune Device Workbench | https://github.com/tomkimberlin/intune-device-workbench | Get LAPS passwords and support Intune devices from one window. | PowerShell | Install or run it | Can change your tenant
+- Intune Documentation | https://intunedocumentation.com/ | Generate PDF or Word documentation of your Intune tenant. | Web | Needs a sign-in | Free tier: Web version is free; desktop plans are paid
+- Intune Drive Mapping Generator | https://intunedrivemapping.azurewebsites.net/ | Turn drive mapping Group Policy into a PowerShell script for Intune. | Web | Paste or type: not tested
+- Intune dsregcmd Analyzer | https://www.intunediag.com/ | Paste dsregcmd output to diagnose device registration. | Web | Paste or type: nothing sent in our test
+- Intune EAM App Catalog | https://eam.drung.dev/ | Search the Enterprise App Management catalog. | Web | No access or data needed
+- Intune Guardian | https://intuneguardian.com/ | Browse audit events and admin changes. | Web | Needs a sign-in
+- Intune Housekeeper | https://github.com/kbentis/IntuneHousekeeper | Read-only check that lists Intune policies, apps and devices worth cleaning up. | PowerShell | Install or run it
+- Intune Hydration Kit | https://intunehydrationkit.com/ | Set up a new Intune tenant with starter policies and groups. | PowerShell | Install or run it | Can change your tenant
+- Intune Management Extension Diagnostics | https://github.com/petripaavola/Get-IntuneManagementExtensionDiagnostics | Turn Intune app and script logs into a readable timeline. | PowerShell | Install or run it
+- Intune MCP Server | https://github.com/nelladath/Intune-mcp-server | Manage Intune and Entra from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- Intune Network Drive Mapping Tool | https://github.com/Weatherlights/Intune-Network-Drive-Mapping-Tool | Map network drives on Intune devices. | Desktop app | Install or run it
+- Intune Network Requirements | https://github.com/MHimken/IntuneNetworkRequirements | Test whether your network lets Intune through. | PowerShell | Install or run it
+- Intune Onboard | https://jordythery.be/intune-onboard.html | Guide users through enrolling a Mac. | Desktop app | Install or run it
+- Intune One Data Collector | https://github.com/markstan/IntuneOneDataCollector | Collect the logs needed for an Intune support case. | PowerShell | Install or run it
+- Intune Package Grabber | https://github.com/scozzadroid-cpu/IntunePackageGrabber | Keep a copy of the Win32 packages Intune delivers to a PC. | Desktop app | Install or run it
+- Intune Patching and Compliance Dashboard | https://greebo-labs.github.io/intune-patching-os-compliance-dashboard/ | Patch compliance and Windows lifecycle reporting. | Web | Paste or type: not tested
+- Intune PPPC Utility | https://github.com/gilburns/Intune-PPPC-Utility/wiki | Create Mac privacy permission profiles. | Desktop app | Install or run it
+- Intune Preflight | https://kevinmalinoski.github.io/intune-preflight | Simulate which policies a device would receive before you deploy. | Web | Sign-in optional
+- Intune Profile Bulk Renamer Tool | https://modernworkspacehub.com/intune-bulk-rename-policies-tool/ | Rename Intune profiles in bulk. | Desktop app | Install or run it | Can change your tenant
+- Intune Profile Converter | https://github.com/gilburns/Intune-Profile-Converter/wiki | Convert Apple configuration profiles for use in Intune. | Desktop app | Install or run it
+- Intune Registry Builder | https://headsinthecloud.blog/intuneregistrybuilder/ | Build PowerShell scripts for Windows registry changes. | Web | Paste or type: not tested
+- Intune Remote Help Launcher | https://github.com/Kanlikilic/Intune-Remote-Help-Launcher | Search for a device and start Remote Help quickly. | PowerShell | Install or run it
+- Intune Server Readiness | https://github.com/SimoneTermine/IntuneServerReadiness | Check if a tenant is ready to manage Windows Server with Intune. | PowerShell | Install or run it
+- Intune Settings Catalog Viewer | https://intunesettings.app/ | Browse Intune Settings Catalog definitions without tenant access. | Web | No access or data needed
+- Intune Toolkit | https://github.com/MG-Cloudflow/Intune-Toolkit | Manage Intune policies from a graphical tool. | Desktop app | Install or run it | Can change your tenant
+- Intune USB Creator | https://github.com/SuperDOS/Intune-USB-Creator | Make a USB drive that installs Windows and enrols the device in Intune. | PowerShell | Install or run it | Can change your tenant
+- Intune-App-Sandbox | https://github.com/UniverseCitiz3n/Intune-App-Sandbox | Test app installers in Windows Sandbox. | PowerShell | Install or run it
+- intune-uploader | https://github.com/almenscorner/intune-uploader | Automate uploading Mac apps to Intune. | Command line | Install or run it | Can change your tenant
+- IntuneAccess | https://controlaltdeletetechbits.co.uk/ | Query who has what access in Intune, read only. | PowerShell | Install or run it
+- IntuneAppBuilder | https://github.com/simeoncloud/IntuneAppBuilder | Package Windows apps for Intune on Windows, Linux or macOS. | Command line | Install or run it | Can change your tenant
+- IntuneAppDoc | https://intuneappdoc.com | Document Win32 app packages from their files. | Web | Paste or type: not tested
+- IntuneBrew | https://www.intunebrew.com/ | Deploy macOS apps to Intune. | Web | Needs a sign-in | Can change your tenant
+- IntuneCD | https://github.com/almenscorner/IntuneCD | Back up Intune configuration and deliver changes from source control. | Command line | Install or run it | Can change your tenant
+- IntuneCD Monitor | https://github.com/almenscorner/intunecd-monitor | Web view of Intune backups, changes and trends. | Web | Install or run it
+- IntuneCommander | https://github.com/adamgell/IntuneCommander | Desktop console for Intune and Entra devices, with a history of changes. | Desktop app | Install or run it | Can change your tenant
+- IntuneComplianceReport | https://github.com/DanStutz/IntuneComplianceReport | Export Intune compliance to a spreadsheet, one row per device. | PowerShell | Install or run it
+- IntuneDebug | https://github.com/jonasatgit/IntuneDebug | Report on the management policies applied to a device. | PowerShell | Install or run it
+- IntuneDiff | https://intunediff.com/ | Compare Intune policies and settings. | Web | Sign-in optional
+- IntuneGet | https://www.intuneget.com/ | Deploy Winget apps to Intune. | Web | Sign-in optional | Can change your tenant
+- IntuneGraph | https://juandresrodca.github.io/IntuneGraph/ | Draw how items in your Intune tenant relate. | PowerShell | Install or run it
+- IntuneLaps | https://github.com/0125joel/IntuneLaps | Look up the Windows LAPS password for an Intune device. | PowerShell | Install or run it
+- IntuneLogWatch | https://github.com/gilburns/IntuneLogWatch | Analyse Intune logs on a Mac. | Desktop app | Install or run it
+- IntuneManagement | https://github.com/Micke-K/IntuneManagement | Copy, export and import Intune and Azure policies. | Desktop app | Install or run it | Can change your tenant
+- IntuneMermaid | https://intunemermaid.com/ | Diagram policy and app assignments. | Web | Needs a sign-in
+- IntuneMonitor | https://github.com/Kvikku/IntuneMonitor | Back up Intune, spot changes and roll them back. | Command line | Install or run it | Can change your tenant
+- Intuneomator | https://github.com/gilburns/Intuneomator | Automate the life cycle of Mac apps in Intune. | Desktop app | Install or run it | Can change your tenant
+- IntunePrepTool | https://github.com/rink-turksma/IntunePrepTool | Package apps for Intune. | Desktop app | Install or run it | Can change your tenant
+- Intuner | https://github.com/yafp/intuner | Manage and report on Intune from a terminal menu. | PowerShell | Install or run it | Can change your tenant
+- IntuneScope | https://intunescope.app/ | See Intune assignments, including by group or filter, and export them. | Web | Needs a sign-in | Can change your tenant
+- IntuneShade | https://intuneshade.com | Manage assignments, compliance and reports from one console. | Web | Needs a sign-in | Can change your tenant
+- IntuneStuff | https://www.powershellgallery.com/packages/IntuneStuff | A set of commands for Intune admin and troubleshooting. | PowerShell | Install or run it | Can change your tenant
+- intunewin | https://github.com/kenchan0130/intunewin | Create and unpack .intunewin files on any system. | Command line | Install or run it
+- IntuneWin Utility | https://github.com/mabdulkadr/IntuneWin-Utility/tree/main | Create Intune Win32 app packages. | Desktop app | Install or run it | Can change your tenant
+- intunewin-sandbox-test | https://github.com/brycessanders-a11y/intunewin-sandbox-test | Test an app package in Windows Sandbox before it goes to Intune. | PowerShell | Install or run it
+- IntuneWin32App | https://github.com/MSEndpointMgr/IntuneWin32App | Create and manage Intune Win32 apps. | PowerShell | Install or run it | Can change your tenant
+- IntuneWin32BulkManagement | https://github.com/Dhirajdh/IntuneWin32BulkManagement | Manage Intune Win32 apps in bulk. | Desktop app | Install or run it | Can change your tenant
+- IntuneWin32Deployer | https://github.com/FlorianSLZ/IntuneWin32Deployer | Turn WinGet, Chocolatey or your own installers into Win32 apps and upload them. | PowerShell | Install or run it | Can change your tenant
+- IntuneWinAppUtil GUI | https://kb.gioxx.org/Projects/M365/intunewinapputilgui | A graphical front end for Microsoft's app packaging tool. | PowerShell | Install or run it | Can change your tenant
+- IntuneWinContextPrep | https://imab.dk/intunewincontextprep | Right-click an installer to package it for Intune. | Desktop app | Install or run it
+- IPK IT Pro Kit | https://ipk.ittips.ch/ | Decoders for Autopilot hashes, Intune logs and setup status. | Web | Paste or type: not tested | Includes: Autopilot DeviceLink Decoder, Autopilot Hardware Hash Decoder, Autopilot Profile Parser, Co-Management Workloads Decoder, DHCP Options Decoder, EDID Decoder, Entra ID ObjectID to SID, ESP Progress Parser, Find Text in Files, GDID to LID, IME Apps Parser, MDM Result, Playbooks, References, Registry Preview, Update History Explorer, Update Simulator, Windows Sandbox Config Generator
+- IROD | https://github.com/markorr321/IROD | Run Intune remediations on demand for one or many devices. | PowerShell | Install or run it | Can change your tenant
+- J365 IntunePSApp | https://github.com/sesantanajr/J365-IntunePSApp | Package, test and publish Windows apps to Intune without scripting. | Desktop app | Install or run it | Can change your tenant
+- Kiosk Overseer | https://kioskoverseer.com/ | Build Windows kiosk configurations. | Web | Paste or type: nothing sent in our test
+- KuShu-Shimon | https://github.com/KuShuSec/KuShu-Shimon | Fingerprint Cloud PCs and virtual desktops so clones are spotted. | PowerShell | Install or run it
+- LanguagePackDeployer | https://rksolutions.nl/tools/#languagepack-deployer | Deploy Windows language packs with Intune. | Web | Needs a sign-in | Can change your tenant
+- lessmsi | https://github.com/activescott/lessmsi | Open an MSI installer and extract its files. | Desktop app | Install or run it
+- LogVice | https://github.com/Baldissera88/LogVice | Read Configuration Manager, Intune and Windows logs in a CMTrace-style viewer. | Desktop app | Install or run it
+- M365 Toolbelt | https://github.com/thesamuelgabor/M365Toolbelt | Launch and update community admin scripts and tools. | Desktop app | Install or run it
+- m365apps-deploy | https://github.com/haakonwibe/m365apps-deploy | Deploy Microsoft 365 Apps, Visio, Project and language packs through Intune. | PowerShell | Install or run it
+- M365Documentation | https://github.com/ThomasKur/M365Documentation | Create a Word document of your Microsoft 365 settings. | PowerShell | Install or run it
+- macOSLAPS | https://github.com/joshua-d-miller/macOSLAPS | Rotate a Mac's local admin password and store it for IT. | Command line | Install or run it
+- MacPPPC | https://macpppc.com | Create macOS privacy (PPPC) profiles for Intune. | Web | Sign-in optional | Can change your tenant
+- MDM-ODA | https://github.com/satishsinghi-gh/MDM-ODA | Look up and act on Intune and Entra data in one window. | PowerShell | Install or run it | Can change your tenant
+- Microsoft 365 Apps packager for Intune | https://github.com/aaronparker/m365apps | Package Microsoft 365 Apps for Intune with your settings. | PowerShell | Install or run it | Can change your tenant
+- Microsoft 365 provider (Deployment Theory) | https://github.com/deploymenttheory/terraform-provider-microsoft365 | Manage Microsoft 365 settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
+- Microsoft 365 provider (TerraProvider) | https://github.com/terraprovider/terraform-provider-microsoft365wp | Manage Intune and Entra settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
+- MSGraphRequest | https://www.powershellgallery.com/packages/MSGraphRequest | Make Microsoft Graph requests with less code. | PowerShell | Install or run it | Can change your tenant
+- MSIX Packaging Tool | https://learn.microsoft.com/en-us/windows/msix/packaging-tool/tool-overview | Turn existing installers into MSIX packages. | Desktop app | Install or run it
+- NameTune | https://nametune.vercel.app/ | Build consistent policy and group names. | Web | No access or data needed
+- NAPT | https://github.com/RogerCibrian/notapkgtool | Package Windows apps with PSAppDeployToolkit and deploy them to Intune automatically. | Command line | Install or run it | Can change your tenant
+- neo42 PSADT Extensions | https://github.com/neo42-GmbH/PSAppDeployToolKitExtensions | Extra functions for PSAppDeployToolkit packages. | PowerShell | Install or run it
+- NukeTune | https://www.nuketune.com/ | Bulk-delete objects from an Intune tenant. | Web | Needs a sign-in | Can change your tenant
+- OpenAdminOS | https://openadminos.com/ | AI agents for Microsoft 365 admin work that run on your own computer. | AI agent tool | Install or run it | Can change your tenant
+- OpenIntuneBaseline | https://openintunebaseline.com | A community security baseline for Intune, with a deploy option. | Web | No access or data needed | Can change your tenant
+- Packman | https://rsx7dev.github.io/Packman/ | Package apps with PSAppDeployToolkit and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
+- Portra | https://github.com/DimaVasilenko-Intune/Portra | Open each customer's admin portals in its own separate browser session. | Desktop app | Install or run it
+- Printune | https://github.com/devinmcelheran/Printune | Package printers and printer drivers for Intune. | Command line | Install or run it
+- PSADT Generator | https://psadt.workplacebuilder.nl/ | Generate deployment scripts and packages. | Web | Needs a sign-in
+- PSADT Helper | https://psadt.cloudcook.ch/ | Migrate PowerShell App Deployment Toolkit 3.x scripts. | Web | Paste or type: not tested
+- PSAppDeployToolkit | https://psappdeploytoolkit.com/ | Framework for wrapping Windows app installs with user prompts, logging and deferrals. | PowerShell | Install or run it
+- PSAppDeployToolkit.WinGet | https://www.powershellgallery.com/packages/PSAppDeployToolkit.WinGet | Use WinGet inside PSAppDeployToolkit packages. | PowerShell | Install or run it
+- PSCloudPC | https://pscloudpc.com/ | Manage Windows 365 Cloud PCs, images and settings from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- PSPackageFactory | https://github.com/aaronparker/packagefactory | Automatically build and import current versions of common apps into Intune. | PowerShell | Install or run it | Can change your tenant
+- Quorum | https://github.com/Abbasi26/endpoint-quorum | Compare device records across Intune, Entra and Defender. | PowerShell | Install or run it
+- Rebuild-WinREPartition | https://github.com/5a9awneh/Rebuild-WinREPartition | Rebuild a missing Windows recovery partition through Intune. | PowerShell | Install or run it
+- Remove Device Everywhere | https://github.com/enginsoysal/remove-device-everywhere | Find and delete a device from Intune, Entra and Autopilot at once. | Desktop app | Install or run it | Can change your tenant
+- RepoFabric | https://github.com/Ringosystems/RepoFabric-Public | A self-hosted WinGet package source. | Web | Install or run it | Can change your tenant
+- Resolve Intune Policy Conflicts | https://github.com/wbaeck/Resolve-IntunePolicyConflicts | Find and fix clashing Intune settings. | PowerShell | Install or run it | Can change your tenant
+- Right Click Tools Community Edition | https://www.recastsoftware.com/free-tool-download/ | Add right-click actions to the Configuration Manager console. | Desktop app | Install or run it | Free tier: Paid editions add more tools
+- RMM Blocker | https://rmmguard.com | Create Microsoft policies that block unwanted remote access tools. | Web | Access not checked
+- Run in Sandbox | https://github.com/damienvanrobaeys/Run-in-Sandbox | Right-click scripts and installers to test them in Windows Sandbox. | Desktop app | Install or run it
+- RVA Tech Visions IT Tools Center | https://tools.rvatechvisions.com/ | Load an export from your tenant or servers and get a health or security report. | Web | Paste or type: not tested | Includes: Account lockout troubleshooter, Active Directory health check, Active Directory hygiene check, AD and Exchange retirement planner, App registrations and consent, Azure cost and right-sizing check, Certificate expiry check, Conditional Access assessment, Copilot readiness and oversharing, DHCP scope utilization check, DNS server health check, Email domain security check, Email gateway to Defender migration, Enterprise app clean-up, Entra and Exchange group clean-up, Entra Connect Sync health check, Exchange dependency analyzer, Exchange Online mail flow review, Exchange transport health check, External sharing exposure, File share permission and data audit, Group Policy health check, Group Policy to Intune planner, Hyper-V capacity check, Intune device health check, Kerberos RC4 readiness check, LAPS and BitLocker key coverage, Mail forwarding and Inbox rule check, Mailbox storage and archive check, MFA coverage gap report, Microsoft 365 backup readiness, Microsoft 365 feature adoption check, Microsoft Secure Score review, Microsoft Sentinel cost estimator, NTLM and LDAP signing readiness, Policy coverage check, Print server audit, Privileged role check, Public DNS and domain health check, Purview data protection readiness, Secure Boot certificate check, Service account audit, SharePoint and OneDrive storage check, SQL Server health check, Stale user and guest accounts, Teams and Groups sprawl check, Virtual infrastructure map, Windows Server end-of-life check, Windows version and update check
+- Secure Boot Triage | https://endpointweekly.com/tools/secure-boot-triage.html | Explain Secure Boot status exports. | Web | Paste or type: not tested
+- Setting Lens for Intune | https://github.com/SasStu/setting-lens-for-intune | Find which Intune profile sets a given setting. | Browser extension | Install or run it
+- Shortcut Creator | https://sysadminhub.info/easily-deploy-desktop-shortcuts-with-intune-a-simple-tool-for-admins/ | Create desktop shortcuts and deploy them with Intune. | Desktop app | Install or run it
+- StateFile IntuneWin Packager | https://intunewin.statefile.com.au/ | Package installers and scripts as Intune Win32 apps. | Web | Paste or type: not tested
+- SvRooij.ContentPrep.Cmdlet | https://www.powershellgallery.com/packages/SvRooij.ContentPrep.Cmdlet | Create and unpack .intunewin files. | PowerShell | Install or run it
+- swiftDialog ESP Configurator | https://www.mac-esp.com/ | Build progress dialog packages for Mac enrolment. | Web | Paste or type: not tested
+- SwitchCraft | https://github.com/FaserF/SwitchCraft | Find silent install switches and package apps for Intune. | Desktop app | Install or run it | Can change your tenant
+- SwitchHunt | https://getrff.com/switchhunt/ | Drop in an installer and get its silent install commands. | Web | Paste or type: not tested
+- SyncML Viewer | https://oliverkieselbach.com/2025/01/27/syncml-viewer-update-with-autopilot-hash-decoding/ | Watch device management traffic on Windows. | Desktop app | Install or run it
+- TenuVault | https://www.tenuvault.com/intune-backup | Back up and restore Intune configuration. | Desktop app | Install or run it | Can change your tenant | Free tier: Free for one tenant; Pro and MSP plans are paid
+- TrayLight | https://headsinthecloud.blog/ | A tray app showing device details to users and support. | Desktop app | Install or run it
+- TsGui | https://github.com/MikePohatu/TsGui | Add custom question screens to Configuration Manager task sequences. | Desktop app | Install or run it
+- VcRedist | https://vcredist.com/ | Download, install and deploy the Visual C++ runtimes. | PowerShell | Install or run it
+- Where Them Logs | https://wherethemlogs.app/ | Find where applications keep their log files. | Web | No access or data needed
+- WhoGetsIt | https://whogetsit.app/ | Model who gets an Intune policy or app, using made-up names. | Web | No access or data needed
+- Win32 App Migration Tool | https://github.com/byteben/Win32App-Migration-Tool | Move Configuration Manager apps to Intune. | PowerShell | Install or run it | Can change your tenant
+- Win32 Content Prep Tool | https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool | Package apps for Intune deployment. | Command line | Install or run it
+- win32-toolkit | https://win32toolkit.com | Package apps for Intune from start to finish. | PowerShell | Install or run it | Can change your tenant
+- Windows Troubleshooting Report | https://github.com/petripaavola/Get-WindowsTroubleshootingReportCommunity | Combine Windows event logs and log files into one searchable timeline. | PowerShell | Install or run it
+- Winget Intune Packager | https://github.com/Romanitho/WingetIntunePackager | Create Intune apps straight from the Winget catalogue. | Desktop app | Install or run it | Can change your tenant
+- Winget-AutoUpdate | https://github.com/Romanitho/Winget-AutoUpdate | Keep apps up to date through WinGet on a schedule, with user notifications. | Desktop app | Install or run it
+- WinGet-PSADT-GUI-Tool | https://github.com/Dhirajdh/WinGet-PSADT-GUI-Tool | Package WinGet apps with the deployment toolkit. | PowerShell | Install or run it | Can change your tenant
+- Wintuner | https://wintuner.app/ | Upload WinGet apps to Intune and keep them updated. | PowerShell | Install or run it | Can change your tenant
+- WrapTune | https://github.com/thefinder808/WrapTune | Make .intunewin packages from a simple window. | Desktop app | Install or run it

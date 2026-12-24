@@ -1,0 +1,15 @@
+# Licensing tools
+
+9 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- Azure Savings Plan Insights | https://github.com/DirkBrinkmann/azure-savingsplan-insights | Export and compare Azure savings plan recommendations. | PowerShell | Needs a sign-in
+- Compliance to SKU Mapper | https://m365admintools.com/compliance-sku-mapper | Map compliance frameworks to the licences needed. | Web | No access or data needed
+- Licence Matrix | https://m365admintools.com/license-matrix | Compare plans and pricing. | Web | No access or data needed
+- Licensing Decision Builder | https://www.tiagoscarvalho.com/security-compliance/licensing-decision-builder-2026 | Compare Business Premium, E3 and E5 by scenario. | Web | No access or data needed
+- M365 Licence Comparison | https://medhacloud.com/tools/m365-license-comparison | Compare plan features side by side. | Web | No access or data needed
+- M365 License Architect | https://github.com/leonatwork/M365-License-Architect | Work out which Microsoft 365 licences different groups of staff need. | Web | Install or run it
+- Microsoft 365 Maps | https://m365maps.com/ | Licensing diagrams and feature comparisons. | Web | No access or data needed
+- MSCommerce | https://www.powershellgallery.com/packages/MSCommerce | Control which Microsoft 365 products staff can buy themselves. | PowerShell | Install or run it | Can change your tenant
+- SeanShares Microsoft 365 tools | https://seanshares.com/microsoft-365-tools/ | Check tenant names, decode licence SKUs, read email headers and look up sign-in errors. | Web | Paste or type: not tested | Includes: AADSTS Error Code Lookup, M365 Graph Permissions Lookup, M365 License SKU Lookup, Microsoft 365 Email Header Analyzer, Microsoft 365 Tenant Name Check

@@ -1,0 +1,43 @@
+# Defender tools
+
+37 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
+- ContentOps | https://github.com/SecM8/ContentOps | Manage Sentinel and Defender detection rules as code. | Command line | Install or run it | Can change your tenant
+- Defender for Endpoint Client Analyzer | https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-windows | Check why a device has trouble with Defender for Endpoint. | Command line | Install or run it
+- Defender for Office 365 Policy Builder | https://www.tiagoscarvalho.com/security-compliance/defender-office-365-policy-builder-2026 | Choose between Standard, Strict and Custom protection. | Web | No access or data needed
+- Defender MCP server | https://github.com/MenkW/Defender-MCP | Let an AI assistant investigate Defender alerts and devices. | AI agent tool | Install or run it | Can change your tenant
+- DefenderForIdentity | https://www.powershellgallery.com/packages/DefenderForIdentity | Set up and test the audit settings Defender for Identity needs. | PowerShell | Install or run it | Can change your tenant
+- Detection Rule Health | https://github.com/Cerberus-Cyber-Consulting/DetectionRuleHealth | Check the health of Sentinel and Defender XDR detection rules. | Web | Install or run it
+- Export-MDOConfig | https://github.com/scalva/Export-MDOConfig | Document Defender for Office 365 settings. | PowerShell | Install or run it
+- GoXDR | https://goxdr.fyi/ | Search a library of KQL detections. | Web | No access or data needed
+- Harden Windows Security | https://github.com/HotCakeX/Harden-Windows-Security | Apply and check Windows hardening using Microsoft's own supported settings, and manage App Control policies. | Desktop app | Install or run it
+- KQL Assistant | https://marketplace.visualstudio.com/items?itemName=petstuk.kql-assistant | Check KQL queries offline for errors and cost. | Editor extension | Install or run it
+- KQLab | https://vinsk0h.github.io/KQLab/ | Self-hosted library for saving, tagging and sharing KQL queries. | Web | Install or run it
+- Kuskus Kusto extensions | https://marketplace.visualstudio.com/items?itemName=rosshamish.kuskus-extensions-pack | Highlighting, completion and themes for KQL files. | Editor extension | Install or run it
+- Kusto Explorer for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-kusto.kusto-explorer-vscode | Write, run and chart Kusto queries. | Editor extension | Install or run it
+- Kusto Workbench | https://marketplace.visualstudio.com/items?itemName=angelos-petropoulos.vscode-kusto-workbench | Run KQL in a notebook with charts. | Editor extension | Install or run it
+- KustoForge | https://github.com/ChrisHuber1/KustoForge | Build KQL queries for Defender and Sentinel from a form. | Desktop app | Install or run it
+- KustoHawk | https://github.com/Bert-JanP/KustoHawk | Collect signs of compromise for a user or device from Defender and Sentinel. | PowerShell | Install or run it
+- LogLens | https://zrnge.com/LogLens/ | Explore any log file and query it with KQL. | Web | Paste or type: not tested
+- M365DefenderStuff | https://www.powershellgallery.com/packages/M365DefenderStuff | Work with Defender APIs from PowerShell. | PowerShell | Install or run it
+- macOS Device Control Editor | https://macdevicecontrol.sastu-insights.com | Edit Defender device control policies for macOS. | Web | No access or data needed
+- MDE API GUI | https://github.com/microsoft/mde-api-gui | Run Defender for Endpoint actions on many devices at once. | PowerShell | Install or run it | Can change your tenant
+- MDEValidator | https://github.com/NateHutch365/MDEValidator | Check Defender for Endpoint settings. | PowerShell | Install or run it
+- MET | https://github.com/pthoor/MET | Check email and Teams security settings. | PowerShell | Install or run it
+- Microsoft Defender Scout | https://github.com/samikroy/ms-defender-scout | Create and run Defender advanced hunting queries with help from GitHub Copilot. | PowerShell | Install or run it
+- Microsoft Safety Scanner | https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download | Scan a Windows PC for malware on demand. | Desktop app | Install or run it
+- Microsoft Security DevOps | https://marketplace.visualstudio.com/items?itemName=ms-securitydevops.microsoft-security-devops-azdevops | Run Microsoft's security scanners in Azure Pipelines. | Azure DevOps extension | Install or run it
+- Microsoft Sentinel for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel | Build notebooks, graphs and connectors for Microsoft Sentinel. | Editor extension | Install or run it | Can change your tenant
+- ORCA | https://github.com/cammurray/orca | Compare Defender for Office 365 settings with recommended practice. | PowerShell | Install or run it
+- Quorum | https://github.com/Abbasi26/endpoint-quorum | Compare device records across Intune, Entra and Defender. | PowerShell | Install or run it
+- RMM Blocker | https://rmmguard.com | Create Microsoft policies that block unwanted remote access tools. | Web | Access not checked
+- Security Investigator | https://github.com/SCStelz/security-investigator | Automate investigations across Sentinel and Defender XDR. | AI agent tool | Install or run it
+- SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
+- SIGMA Rule Generator | https://wadforth.github.io/sigma-generator/ | Build Sigma rules and convert them to KQL. | Web | No access or data needed
+- Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: not tested | Free tier: The site also has paid plans
+- vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
+- XDRConverter | https://www.powershellgallery.com/packages/XDRConverter | Convert Defender XDR detection rules between formats. | PowerShell | Install or run it
+- XDRInternals | https://github.com/MSCloudInternals/XDRInternals | Work with the Defender XDR portal from PowerShell. | PowerShell | Install or run it | Can change your tenant

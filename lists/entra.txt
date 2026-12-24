@@ -1,0 +1,168 @@
+# Entra tools
+
+162 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- 365AutomatedLab | https://www.powershellgallery.com/packages/365AutomatedLab | Fill a Microsoft 365 test tenant with users and groups. | PowerShell | Install or run it | Can change your tenant
+- AADInternals OSINT | https://osint.aadinternals.com/ | Public information about a tenant, looked up from its domain. | Web | Needs a sign-in
+- AADSTS Errors | https://entraerrors.aboutcloud.io/ | Search sign-in error codes. | Web | No access or data needed
+- ADFS Diagnostic Tracing | https://github.com/CSS-Identity/ADFS-Diag | Collect the logs Microsoft support needs for AD FS problems. | PowerShell | Install or run it
+- Admin Roles Builder | https://www.tiagoscarvalho.com/security-compliance/microsoft-365-admin-roles-builder-2026 | Design a least privilege admin role model. | Web | No access or data needed
+- AdminDroid Free Edition | https://admindroid.com/pricing | Entra reports and user management for Microsoft 365 admins. | Desktop app | Install or run it | Can change your tenant | Free tier: The free plan has 140+ Entra reports and 60 management actions
+- ADSyncTools | https://www.powershellgallery.com/packages/ADSyncTools | Troubleshoot Microsoft Entra Connect. | PowerShell | Install or run it | Can change your tenant
+- API Token Tool | https://apitoken.tools/ | Request and check Entra tokens for testing an app registration. | Web | Paste or type: not tested
+- Armite | https://armite.cloud/ | Run a local copy of Azure with working identity and permissions for testing. | Command line | Install or run it
+- Authentication Assessment Toolkit | https://github.com/Secure-At-Work/saw-authentication-assessment-toolkit | Review a tenant's sign-in method settings. | PowerShell | Install or run it
+- AuthFlowMap | https://jinssi.github.io/AuthFlowMap/ | Step through how OAuth, Conditional Access and agent sign-ins work. | Web | No access or data needed
+- Autopilot Cleanup | https://github.com/markorr321/Autopilot-Cleanup | Remove devices from Autopilot, Intune and Entra together. | PowerShell | Install or run it | Can change your tenant
+- Awesome Entra | https://github.com/merill/awesome-entra | A list of Entra tools and reading. | Web | No access or data needed
+- az2aws | https://github.com/kuma0128/az2aws | Sign in to the AWS command line with your Entra account. | Command line | Install or run it
+- AzADServicePrincipalInsights | https://github.com/JulianHayward/AzAdServicePrincipalInsights | Report on app registrations and service principals. | PowerShell | Install or run it
+- AzAdvertizer | https://www.azadvertizer.net | Daily tracking of changes to Azure Policy, RBAC and Entra permissions. | Web | No access or data needed
+- AzAuth | https://github.com/PalmEmanuel/AzAuth | Get Azure and Entra access tokens from PowerShell. | PowerShell | Install or run it
+- Azure Hub Tenant Lookup | https://azurehub.org/tools/tenant-lookup/ | Find a tenant ID from a domain. | Web | Paste or type: not tested
+- AzureAD provider | https://registry.terraform.io/providers/hashicorp/azuread/latest/docs | Manage Entra ID users, groups and apps with Terraform. | Terraform provider | Install or run it | Can change your tenant
+- AzureADHybridAuthenticationManagement | https://www.powershellgallery.com/packages/AzureADHybridAuthenticationManagement | Set up passwordless sign-in to on-premises resources. | PowerShell | Install or run it | Can change your tenant
+- AzureADKerberosTest | https://www.powershellgallery.com/packages/AzureADKerberosTest | Test Entra Kerberos sign-in. | PowerShell | Install or run it
+- AzureBlog tools | https://azureblog.co.uk/tools/ | Dozens of small Entra, Intune and Azure decoders, checkers and planners on one site. | Web | Paste or type: not tested | Includes: AADSTS error lookup, Access Map, Activity log storyteller, Am I affected?, App permission risk check, Attack Path Explorer, Autopilot CSV checker, Azure cost what-if, Azure naming generator, Azure Policy tester, Azure subnet planner, Bicep and ARM visualiser, Certificate decoder, Change request generator, Conditional Access coverage matrix, Conditional Access policy builder, Conditional Access story mode, Conditional Access visualiser, Cyber Essentials readiness check, Deadline calendar, Deadline widget, Dynamic group rule tester, Email header analyser, Email security checker, Event ID lookup, Graph permission explainer, Graph query builder, GUID lookup, Identity converter, Incident runbooks, Intune and Autopilot error codes, Intune policy conflict finder, IP range checker, JWT decoder, KQL explainer, KQL library, KQL playground, Least-privilege role finder, Licence SKU lookup, Microsoft 365 DNS checker, MSOnline & AzureAD to Graph, NSG rule tester, PowerShell and Graph error explainer, Private endpoint DNS zones, Resource ID parser, Role right-sizer, SAML decoder, Script library, Secret expiry tracker, Sign-in Investigator, Sign-in KQL builder, Sign-in log explainer, Tenant drift checker, Tenant health check, Tenant ID lookup, Timestamp converter, Token flow theatre, Troubleshooting wizards, User comms templates, VM size decoder, What do I lose if I change licence?, Which licence do I need?, Who can do this?, Win32 app command builder, Windows Sandbox config builder
+- Blast Radius | https://pslorenz.github.io/blast-radius/ | See what a stolen app credential could reach. | Web | No access or data needed
+- CA Insight | https://github.com/emiliensocchi/entra-ca-insight | Find gaps in your Conditional Access policies. | Command line | Install or run it
+- CA Policy Reviewer | https://www.cloudekhosting.com/tools/conditional-access-policy-reviewer.html | Find gaps in exported Conditional Access policies. | Web | Paste or type: not tested
+- CA Policy Simulator | https://jasperbernaers.com/conditional-access-policy-simulator/ | Simulate sign-ins against Conditional Access policies. | Web | Paste or type: not tested
+- CA Simulator | https://ca.haakonwibe.com/ | Test how Conditional Access policies would apply. | Web | Sign-in optional
+- CA-PowerToys | https://github.com/hugobatista/zerotrust-ca-powertoys | Export, import and document Conditional Access policies. | Command line | Install or run it | Can change your tenant
+- Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
+- CaPolice | https://github.com/svrooij/CaPolice | Keep Conditional Access policies in version control and deploy them from there. | PowerShell | Install or run it | Can change your tenant
+- Cayosoft Guardian Protector | https://www.cayosoft.com/products/guardian/guardian-protector/ | Watch Active Directory, Entra and Microsoft 365 for risky changes and threats. | Desktop app | Install or run it | Free tier: Monitoring and alerts are free. Undoing changes needs a paid product
+- CIPP | https://cipp.app/ | Manage many Microsoft 365 tenants from one place. | Web | Install or run it | Can change your tenant | Free tier: Free if you host it yourself
+- Conditional Access Blueprint | https://www.jbaes.be/Conditional-Access-Blueprint | A starting set of Conditional Access policies. | Web | No access or data needed
+- Conditional Access Policy Reviewer | https://github.com/ChiefW0mbat505/ConditionalPolReviewer | Review Conditional Access policies and MFA coverage. | PowerShell | Install or run it
+- ConditionalAccessDocumentation | https://github.com/nicolonsky/ConditionalAccessDocumentation | Document Conditional Access policies. | PowerShell | Install or run it
+- Consentra | https://whennotif.io/tools/consentra | Score the risk of app consents in your tenant. | Web | Needs a sign-in
+- Device Offboarding Manager | https://intuneoffboarding.com/ | Remove retired devices from Intune, Entra and Autopilot. | Desktop app | Install or run it | Can change your tenant
+- DSInternals | https://github.com/MichaelGrafnetter/DSInternals | Audit password quality and look inside Active Directory databases, including offline copies. | PowerShell | Install or run it
+- DSInternals.Passkeys | https://www.powershellgallery.com/packages/DSInternals.Passkeys | Register passkeys for other people in Entra. | PowerShell | Install or run it | Can change your tenant
+- dsregcmd Reader | https://endpointweekly.com/tools/dsregcmd-reader.html | Explain dsregcmd output in plain English. | Web | Paste or type: not tested
+- EasyPIM | https://github.com/kayasax/EasyPIM | Manage Privileged Identity Management settings. | PowerShell | Install or run it | Can change your tenant
+- EffectivePasskey | https://xsignon-secure.github.io/EffectivePasskey/ | Offline report of which passkeys each Entra ID user can really register and use. | Command line | Install or run it
+- EMOS | https://github.com/kayasax/EMOS | Find Entra groups and policies that use the retired MemberOf rule. | PowerShell | Needs a sign-in
+- Enterprise Zapp | https://github.com/scottalt/Enterprise-Zapp | Find unused or risky enterprise apps in Entra. | Command line | Install or run it
+- Entra App Auditor | https://github.com/pryrotech/entra-app-auditor | Find apps that users have approved themselves. | PowerShell | Install or run it
+- Entra App Exposure | https://github.com/0xDarknightHacks/EntraAppExposure | Find Entra apps whose permissions, owners or secrets need review. | PowerShell | Needs a sign-in
+- Entra App Registration Expiry Check | https://github.com/Vostrugin/entra-app-registration-expiry-check | Find app secrets and certificates that have expired or soon will. | PowerShell | Needs a sign-in
+- Entra Change Tracker | https://entratracker.aboutcloud.io/ | Track Entra retirements and breaking changes. | Web | No access or data needed
+- Entra Connect for Samba | https://github.com/tranquilit/AzureADConnect_Samba4 | Sync a Samba Active Directory to Entra. | Command line | Install or run it | Can change your tenant
+- Entra Diff | https://entradiff.merill.net/ | A daily log of changes in Entra. | Web | No access or data needed
+- Entra Emulator | https://github.com/calvinchengx/entra-emulator | Run a local copy of Entra sign-in for testing apps. | Command line | Install or run it
+- Entra ID Applications Exporter | https://github.com/HadesShade/entra-id-applications-exporter | Feed app registration secret and certificate expiry dates into Prometheus. | Command line | Install or run it
+- Entra ID Device Trust | https://github.com/MSEndpointMgr/EntraIDDeviceTrust | Let Azure functions verify that a request comes from a trusted device. | PowerShell | Install or run it
+- Entra ID User Writeback | https://github.com/fortytwoservices/powershell-module-entraiduserwriteback | Copy users from Entra ID to on-premises Active Directory. | PowerShell | Needs a sign-in | Can change your tenant
+- Entra Local | https://github.com/cmaneu/entra-local | Imitates Entra ID on your own computer for testing app sign-in. | Desktop app | Install or run it
+- Entra News MCP Server | https://github.com/darrenjrobinson/EntraNewsMCPServer | Search the Entra.News newsletter archive from an AI assistant. | AI agent tool | Install or run it
+- Entra Object Inspector | https://github.com/0xDarknightHacks/EntraObjectInspector | See everything connected to one Entra user, group or app. | PowerShell | Needs a sign-in
+- Entra PIM Manager | https://github.com/junisconsulting/entra-pim-manager | Activate PIM roles in several tenants from the Windows tray. | Desktop app | Needs a sign-in | Can change your tenant
+- Entra Policy Suite | https://github.com/KnudsenMorten/EntraPolicySuite | Roll out and maintain Conditional Access policies in stages. | PowerShell | Install or run it | Can change your tenant | Free tier: The Community edition is free, including at work. Pro is paid
+- Entra Provision On Demand | https://github.com/darrenjrobinson/EntraProvisionOnDemand | Provision chosen users to an enterprise app straight away. | PowerShell | Install or run it | Can change your tenant
+- Entra RoleLens | https://entrarolelens.aboutcloud.io/ | Describe an admin task and find the smallest Entra role that can do it. | Web | No access or data needed
+- Entra Roles Calculator | https://azurehub.org/tools/entraid-roles-calculator/ | Find the least privileged directory role. | Web | No access or data needed
+- Entra sign-in for WordPress | https://github.com/psignoret/aad-sso-wordpress | Let people sign in to WordPress with Entra. | Web | Install or run it
+- Entra Sign-in URL Builder | https://signin.merill.net/ | Build Entra sign-in URLs for testing. | Web | Paste or type: nothing sent in our test
+- Entra-PIM | https://github.com/markorr321/Entra-PIM | Activate and deactivate privileged roles from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- EntraAuth | https://www.powershellgallery.com/packages/EntraAuth | Sign in to Entra and call its services from scripts. | PowerShell | Install or run it
+- EntraCP | https://entracp.yvand.net/ | Look up Entra users and groups from SharePoint Server. | Desktop app | Install or run it
+- EntraDeviceAuth | https://github.com/FlorianSLZ/EntraDeviceAuth | Authenticate joined devices using their certificates. | PowerShell | Install or run it
+- EntraIDAccessToken | https://github.com/fortytwoservices/powershell-module-entraidaccesstoken | Get Entra access tokens in your own scripts and modules. | PowerShell | Install or run it
+- EntraMap | https://github.com/enginsoysal/EntraMap | Self-hosted map of how users, groups, devices, apps and policies connect. | Web | Install or run it
+- EntraOps | https://github.com/Cloud-Architekt/EntraOps | Classify and monitor privileged access. | PowerShell | Install or run it
+- EntraOps Maester Pack | https://github.com/Cloud-Architekt/EntraOps-MaesterPack | Show EntraOps privileged access findings as Maester tests. | PowerShell | Needs a sign-in
+- EntraPass | https://entrapass.aboutcloud.io | Check readiness for moving to passkeys. | Web | Needs a sign-in
+- EntraPulse | https://github.com/darrenjrobinson/EntraPulseLite | Ask questions of Microsoft Graph and documentation with AI. | Desktop app | Install or run it | Can change your tenant
+- EntraScopes | https://entrascopes.com/ | Explore Microsoft's own Entra apps and their permissions. | Web | No access or data needed
+- EntraTopology | https://github.com/0xDarknightHacks/EntraTopology | Draw how Entra objects connect and track changes. | PowerShell | Needs a sign-in
+- entraYK | https://github.com/JMarkstrom/entraYK | Register and manage YubiKeys in Entra. | PowerShell | Install or run it | Can change your tenant
+- Error Code Lookup | https://www.cloudekhosting.com/tools/microsoft-error-code-explainer.html | Explain delivery, sign-in and Windows error codes. | Web | Paste or type: not tested
+- ez-token | https://github.com/pschugt/ez-token | Get an Entra access token for testing. | Command line | Install or run it
+- FIDO MDS Explorer | https://www.token2.com/tools/fido2-mds | Search FIDO security key metadata. | Web | No access or data needed
+- Graph Permissions Explorer | https://graphpermissions.merill.net/ | Find the least privileged Graph permission for an API or cmdlet. | Web | No access or data needed
+- Graph X-Ray | https://graphxray.merill.net/ | Shows the Graph calls behind what you do in the admin portals. | Browser extension | Install or run it
+- Graph.EasyPIM | https://github.com/rakheshster/PowerShell-GraphEasyPIM | Activate your own Entra admin roles from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- graph2otel | https://github.com/rknightion/graph2otel | Send Microsoft 365 metrics and logs to your monitoring system. | Command line | Install or run it
+- GraphLens | https://graphlens.rksolutions.nl | Explore Microsoft Graph permissions, roles and endpoints. | Web | Paste or type: not tested
+- GraphTools | https://github.com/MARCO-K/GraphTools | Entra security checks, incident response and reports. | PowerShell | Install or run it | Can change your tenant
+- GSA Client Diagnostics Toolkit | https://github.com/michaelmsonne/GSAClientDiagnosticsToolkit | Troubleshoot the Entra Global Secure Access client. | PowerShell | Install or run it
+- Guerrilla | https://github.com/jimrtyler/Guerrilla | Read-only security assessment of Active Directory, Entra ID and Microsoft 365. | PowerShell | Install or run it
+- Hello Sign-in Methods | https://endpointweekly.com/tools/hello-signin-methods.html | Chart PIN, password and biometric use from script output. | Web | Paste or type: not tested
+- Himmelblau | https://himmelblau-idm.org/ | Sign in to Linux computers with Entra ID and check Intune compliance. | Command line | Install or run it
+- HybridScope | https://thonno.github.io/hybridscope/ | One report across Active Directory, on-premises Exchange and Microsoft 365. | PowerShell | Install or run it
+- Identity Atlas | https://identityatlas.io/ | Self-hosted access review and role mining for Entra ID. | Web | Install or run it
+- idPowerToys | https://idpowertoys.merill.net/ | Identity tools for Entra admins, including a Conditional Access visualiser. | Web | Paste or type: not tested | Includes: Conditional Access Documenter, Microsoft Entra Mind Map
+- IDWolf | https://github.com/g4bri-3l3/IDWolf | Read-only health check of Active Directory and Entra. | PowerShell | Install or run it
+- Intune Device Workbench | https://github.com/tomkimberlin/intune-device-workbench | Get LAPS passwords and support Intune devices from one window. | PowerShell | Install or run it | Can change your tenant
+- Intune dsregcmd Analyzer | https://www.intunediag.com/ | Paste dsregcmd output to diagnose device registration. | Web | Paste or type: nothing sent in our test
+- Intune MCP Server | https://github.com/nelladath/Intune-mcp-server | Manage Intune and Entra from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- IntuneCommander | https://github.com/adamgell/IntuneCommander | Desktop console for Intune and Entra devices, with a history of changes. | Desktop app | Install or run it | Can change your tenant
+- IntuneScope | https://intunescope.app/ | See Intune assignments, including by group or filter, and export them. | Web | Needs a sign-in | Can change your tenant
+- kubelogin | https://github.com/Azure/kubelogin | Sign in to Azure Kubernetes clusters with Entra. | Command line | Install or run it
+- LDAP-wrapper for Entra ID | https://github.com/ahaenggli/AzureAD-LDAP-wrapper | Let older apps and NAS devices sign in with Entra ID users over LDAP. | Command line | Install or run it
+- LeastPrivilegedEntra | https://github.com/Mynster9361/LeastPrivilegedEntra | Report on which Entra admin roles people actually use. | PowerShell | Install or run it
+- Linux Entra SSO | https://github.com/siemens/linux-entra-sso | Single sign-on to Entra ID sites in the browser on Linux. | Browser extension | Install or run it
+- Lithnet Resource Management | https://github.com/lithnet/resourcemanagement-powershell | Manage Microsoft Identity Manager from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Log Explorer | https://jasperbernaers.com/log-explorer/ | Read exported sign-in and event logs. | Web | Paste or type: not tested
+- Lokka | https://lokka.dev/ | Lets an AI agent work with Microsoft Graph from your computer. | AI agent tool | Install or run it | Can change your tenant
+- M365 Incident Response Console | https://github.com/fusiontechstrategies/M365-Incident-Response-Console | Investigate and contain a hacked Microsoft 365 account. | PowerShell | Install or run it | Can change your tenant
+- M365 Investigation Toolkit | https://github.com/securigeek/M365-Investigation-Toolkit | Read-only checks for a suspected Microsoft 365 account compromise. | PowerShell | Install or run it
+- M365 User Provisioning Portal | https://github.com/eusouzati/m365-user-provisioning-portal | Portal in Portuguese for onboarding and offboarding Microsoft 365 users. | Web | Install or run it | Can change your tenant
+- M365Documentation | https://github.com/ThomasKur/M365Documentation | Create a Word document of your Microsoft 365 settings. | PowerShell | Install or run it
+- M365IdentityPosture | https://github.com/Noble-Effeciency13/M365IdentityPosture | Assess identity security across Microsoft 365. | PowerShell | Install or run it
+- M365Triage | https://github.com/marichu-kt/M365Triage | Investigate exported Microsoft 365 logs without a connection. | Command line | Install or run it
+- Maester | https://github.com/maester365/maester | Run automated security tests on your tenant. | PowerShell | Install or run it
+- MDM-ODA | https://github.com/satishsinghi-gh/MDM-ODA | Look up and act on Intune and Entra data in one window. | PowerShell | Install or run it | Can change your tenant
+- MgGraphCommunity | https://github.com/ugurkocde/MgGraphCommunity | Community replacement for Connect-MgGraph sign-in. | PowerShell | Install or run it | Can change your tenant
+- Microsoft 365 provider (TerraProvider) | https://github.com/terraprovider/terraform-provider-microsoft365wp | Manage Intune and Entra settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
+- Microsoft Entra PowerShell | https://github.com/microsoftgraph/entra-powershell | Microsoft's PowerShell module for managing Entra ID. | PowerShell | Install or run it | Can change your tenant
+- Microsoft first-party app names | https://aka.ms/AppNames | A daily updated list of Microsoft app names and IDs. | Web | No access or data needed
+- Microsoft Graph PowerShell | https://learn.microsoft.com/en-us/powershell/microsoftgraph/installation | Manage Microsoft 365 and Entra through Microsoft Graph. | PowerShell | Install or run it | Can change your tenant
+- Microsoft USER | https://github.com/darrenjrobinson/Microsoft-User-Security-Evaluation-Reporter | Report on how well protected each Entra user is. | Web | Install or run it
+- Microsoft-Analyzer-Suite | https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite | Analyse Microsoft 365 and Entra ID logs collected with Microsoft-Extractor-Suite. | PowerShell | Install or run it
+- Monkey365 | https://github.com/silverhack/monkey365 | Security assessment of Microsoft 365, Azure and Entra ID with a report of findings. | PowerShell | Install or run it
+- MS Cloud Ninja User Management Tool | https://github.com/OfirGavish/MSCloudNinjaUserManagementTool | Onboard and offboard Microsoft 365 users. | Desktop app | Install or run it | Can change your tenant
+- MSGraphPermissions | https://github.com/Mynster9361/MSGraphPermissions | Find the lowest Microsoft Graph permission for a request. | PowerShell | Install or run it
+- MSGraphRequest | https://www.powershellgallery.com/packages/MSGraphRequest | Make Microsoft Graph requests with less code. | PowerShell | Install or run it | Can change your tenant
+- NameTune | https://nametune.vercel.app/ | Build consistent policy and group names. | Web | No access or data needed
+- OAuthSentry | https://oauthsentry.github.io/ | Look up risky or malicious app IDs. | Web | No access or data needed
+- OpenP2S | https://github.com/wyruweso/openp2s | Connect to an Azure VPN from Linux with an Entra sign-in. | Command line | Install or run it
+- Passkey AAGUIDs | https://aaguid.nicolasuter.ch/ | List passkey device identifiers, with queries. | Web | No access or data needed
+- PasswordSolution | https://www.powershellgallery.com/packages/PasswordSolution | Email people before their passwords expire. | PowerShell | Install or run it | Can change your tenant
+- Permissions Helper | https://permissions.factorlabs.pl/ | Find Entra ID and Azure RBAC permissions. | Web | No access or data needed
+- PIM Dashboard | https://github.com/jackozi45/PIM-Dashboard | Report on eligible and active Entra role assignments. | PowerShell | Needs a sign-in
+- PIM Portal | https://pimportal.cloud | Activate several privileged roles at once. | Web | Needs a sign-in | Can change your tenant
+- PIM Tray | https://github.com/ThomasMarcussen/PIMTray | Activate your Entra admin roles from the Windows taskbar. | Desktop app | Install or run it | Can change your tenant
+- PIMActivation | https://www.powershellgallery.com/packages/PIMActivation | Activate your PIM roles from a window. | PowerShell | Install or run it | Can change your tenant
+- PIMBuddy | https://pimbuddy.cloudcook.ch/ | Review Privileged Identity Management and deploy its policies. | Web | Needs a sign-in | Can change your tenant
+- Portra | https://github.com/DimaVasilenko-Intune/Portra | Open each customer's admin portals in its own separate browser session. | Desktop app | Install or run it
+- PSGraphToolbox | https://github.com/alflokken/PSGraphToolbox | Batch, sync and report on Microsoft Graph data from PowerShell. | PowerShell | Install or run it
+- PSMSAL | https://www.powershellgallery.com/packages/PSMSAL | Get Entra access tokens in PowerShell 7. | PowerShell | Install or run it
+- Purple Knight | https://www.semperis.com/purple-knight/ | Check Active Directory and Entra ID for security weaknesses. | Desktop app | Install or run it
+- Quorum | https://github.com/Abbasi26/endpoint-quorum | Compare device records across Intune, Entra and Defender. | PowerShell | Install or run it
+- rdpgw | https://github.com/bolkedebruin/rdpgw | Run a Remote Desktop gateway on Linux. | Command line | Install or run it
+- Remove Device Everywhere | https://github.com/enginsoysal/remove-device-everywhere | Find and delete a device from Intune, Entra and Autopilot at once. | Desktop app | Install or run it | Can change your tenant
+- RoleReaper | https://github.com/FrodeHus/EntraRoleReaper | Suggests smaller Entra roles for people, based on what they actually do. | Web | Install or run it
+- RVA Tech Visions IT Tools Center | https://tools.rvatechvisions.com/ | Load an export from your tenant or servers and get a health or security report. | Web | Paste or type: not tested | Includes: Account lockout troubleshooter, Active Directory health check, Active Directory hygiene check, AD and Exchange retirement planner, App registrations and consent, Azure cost and right-sizing check, Certificate expiry check, Conditional Access assessment, Copilot readiness and oversharing, DHCP scope utilization check, DNS server health check, Email domain security check, Email gateway to Defender migration, Enterprise app clean-up, Entra and Exchange group clean-up, Entra Connect Sync health check, Exchange dependency analyzer, Exchange Online mail flow review, Exchange transport health check, External sharing exposure, File share permission and data audit, Group Policy health check, Group Policy to Intune planner, Hyper-V capacity check, Intune device health check, Kerberos RC4 readiness check, LAPS and BitLocker key coverage, Mail forwarding and Inbox rule check, Mailbox storage and archive check, MFA coverage gap report, Microsoft 365 backup readiness, Microsoft 365 feature adoption check, Microsoft Secure Score review, Microsoft Sentinel cost estimator, NTLM and LDAP signing readiness, Policy coverage check, Print server audit, Privileged role check, Public DNS and domain health check, Purview data protection readiness, Secure Boot certificate check, Service account audit, SharePoint and OneDrive storage check, SQL Server health check, Stale user and guest accounts, Teams and Groups sprawl check, Virtual infrastructure map, Windows Server end-of-life check, Windows version and update check
+- ScEntra | https://github.com/azurekid/ScEntra | Find risky permissions and escalation paths in Entra. | PowerShell | Install or run it
+- SCIM Playground | https://scim.dev/ | Test user provisioning against a hosted SCIM server. | Web | Sign-in optional | Free tier: Pro plan keeps your test data
+- SCIMTool | https://github.com/kayasax/SCIMTool | Monitor and test user provisioning from Entra. | Web | Install or run it
+- ScubaGear | https://github.com/cisagov/ScubaGear | Check tenant settings against US government security baselines. | PowerShell | Install or run it
+- Sign-in Log Analyzer | https://a2z.tools/entra-sign-in-log-analyzer | Summarise sign-in failures and locations. | Web | Paste or type: not tested | Free tier: The site also has paid plans
+- Steampipe | https://steampipe.io/ | Query Azure, Entra ID and many other services with SQL. | Command line | Install or run it
+- sub2tenant | https://sub2tenant.com/ | Find the tenant behind an Azure subscription ID or domain. | Web | Paste or type: sends to its server
+- Tenant Management Framework | https://github.com/ATVWGS/tenant-management-framework | Manage Entra and Microsoft 365 settings as configuration files. | PowerShell | Install or run it | Can change your tenant
+- tenant.fyi | https://tenant.fyi/ | Look up a tenant ID and domains. | Web | Paste or type: not tested
+- TenantLens | https://github.com/xGreeny/tenant-lens | Document a tenant and see what has changed since last time, read-only. | PowerShell | Install or run it
+- TOTP Token Inventory | https://github.com/token2/token_inventory | Upload and activate hardware sign-in tokens in Entra. | Web | Install or run it | Can change your tenant
+- Uninstall-Graph | https://uninstall-graph.merill.net/ | Cleanly removes Microsoft Graph, Entra and Azure PowerShell modules. | PowerShell | Install or run it
+- Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
+- WatchTra | https://github.com/nicowyss/watchtra | Check that Entra user details follow your rules. | Web | Install or run it
+- What is my tenant ID | https://www.whatismytenantid.com | Get a tenant ID from a domain name. | Web | Paste or type: sends only to Microsoft
+- Windows LAPS Self‑Service Portal | https://headsinthecloud.blog/2026/03/02/windows-laps-self-service-portal/ | Let users retrieve local admin passwords securely. | Web | Install or run it | Can change your tenant
+- Zero Trust Assessment | https://github.com/microsoft/zerotrustassessment | Assess tenant settings against Zero Trust guidance. | PowerShell | Install or run it

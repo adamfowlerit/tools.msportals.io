@@ -1,0 +1,95 @@
+# Power BI tools
+
+89 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- AI Readiness Score for Power BI | https://github.com/fowzanmohamed/ai-readiness-score | Check whether Power BI models are ready for Fabric IQ. | Command line | Needs a sign-in
+- AI-in-One Dashboard | https://github.com/microsoft/AI-in-One-Dashboard | Power BI report on Microsoft 365 Copilot, Copilot Chat and agent use. | Desktop app | Install or run it
+- Analysis Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftAnalysisServicesModelingProjects2022 | Design Analysis Services models in Visual Studio. | Editor extension | Install or run it
+- bc2adls | https://github.com/Bertverbeek4PS/bc2adls | Export Business Central data to Azure Data Lake or a Fabric lakehouse. | Desktop app | Install or run it
+- BI Doc Maker | https://github.com/math-rosa/bi-doc-maker | Write documentation for a Power BI project. | Desktop app | Install or run it
+- BI Reporting Actions | https://marketplace.visualstudio.com/items?itemName=maikvandergaag.maikvandergaag-power-bi-actions | Publish and manage Power BI reports from pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
+- Bravo for Power BI | https://bravo.bi/ | Analyse a Power BI model, tidy its DAX and add date tables. | Desktop app | Install or run it
+- Contoso Data Generator | https://github.com/sql-bi/Contoso-Data-Generator-V2 | Create realistic sample data for Power BI and Fabric. | Command line | Install or run it
+- CopilotScope | https://github.com/microsoft/CopilotScope | Power BI reports on Copilot adoption, readiness and value. | Desktop app | Install or run it
+- Dataverse to Power BI | https://github.com/mscottsewell/DataverseToPowerBI | Build a Power BI model from Dataverse tables. | Desktop app | Install or run it
+- DAX Formatter | https://www.daxformatter.com/ | Format DAX formulas. | Web | Paste or type: sends to its server
+- DAX Guide | https://dax.guide/ | Reference for the DAX formula language. | Web | No access or data needed
+- DAX Studio | https://daxstudio.org/ | Write, run and tune DAX queries. | Desktop app | Install or run it
+- DAX.do | https://dax.do/ | Write, run and share DAX queries against sample data. | Web | Paste or type: sends to its server
+- Deneb | https://deneb.guide/ | Build custom Power BI visuals with the Vega language. | Desktop app | Install or run it
+- Excel Power Query Editor | https://github.com/ewc3labs/excel-power-query-editor | Edit an Excel workbook's Power Query code in VS Code. | Editor extension | Install or run it
+- Fab Inspector | https://github.com/NatVanG/fab-inspector | Test Power BI reports and Fabric items against your own rules. | Desktop app | Install or run it
+- fabio | https://github.com/iemejia/fabio | Manage Microsoft Fabric from a terminal or an AI agent. | Command line | Install or run it | Can change your tenant
+- Fabric Archive Bot | https://github.com/JamesDBartlett3/Fabric-Archive-Bot | Back up every report and item in your Fabric or Power BI tenant. | PowerShell | Install or run it
+- Fabric Data Engineering for VS Code | https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse | Edit and run Microsoft Fabric notebooks and Spark jobs. | Editor extension | Install or run it | Can change your tenant
+- Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
+- Fabric Lakehouse Developer | https://marketplace.visualstudio.com/items?itemName=ShasVaddi.fabric-lakehouse-developer | Build Fabric lakehouses, pipelines and models in VS Code. | Editor extension | Install or run it | Can change your tenant
+- Fabric Real-Time Intelligence MCP Server | https://github.com/microsoft/fabric-rti-mcp | Let AI agents query Fabric Eventhouse and Azure Data Explorer. | AI agent tool | Install or run it | Can change your tenant
+- Fabric Schedule Inventory | https://github.com/kilianbs/fabric-schedule-inventory | See every scheduled Fabric item on a timeline. | Web | Install or run it
+- Fabric Schema Drift Detection | https://github.com/naveenjujaray/microsoft-fabric-schema-drift-detection | Notice when Fabric tables change shape. | Command line | Install or run it
+- Fabric Studio | https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.fabricstudio | Browse, manage and develop Microsoft Fabric items. | Editor extension | Install or run it | Can change your tenant
+- Fabric user data functions for VS Code | https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-functions | Write, test and publish Microsoft Fabric user data functions. | Editor extension | Install or run it | Can change your tenant
+- fabric-cicd | https://github.com/microsoft/fabric-cicd | Deploy Microsoft Fabric items from source control. | Command line | Install or run it | Can change your tenant
+- fabric-emulator | https://github.com/calvinchengx/fabric-emulator | Run a local copy of Microsoft Fabric for testing. | Command line | Install or run it
+- fabric-lens | https://fabric-lens.com/ | Check the health and security of your Fabric tenant in a browser. | Web | Needs a sign-in
+- Fabric.Toolbox | https://github.com/gbrueckl/Fabric.Toolbox | Notebooks and helpers for working in Microsoft Fabric. | Command line | Install or run it
+- FabricTools | https://github.com/dataplat/FabricTools | Manage Microsoft Fabric and Power BI from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- FinOps toolkit | https://microsoft.github.io/finops-toolkit/ | Reports, workbooks and automation for understanding and cutting Azure costs. | PowerShell | Install or run it
+- Horizun PBI MCP | https://github.com/HorizunGroup/horizun-pbi-mcp | Build and fix Power BI reports by describing what you want. | AI agent tool | Install or run it
+- HTML Content for Power BI | https://html-content.com/ | Show HTML from your data in a Power BI report. | Desktop app | Install or run it
+- Impact IQ | https://github.com/BeSmarterWithData/ImpactIQ | See what a Power BI change will affect, and back up reports and models. | Desktop app | Install or run it
+- Invoke-DQVTesting | https://www.powershellgallery.com/packages/Invoke-DQVTesting | Run automated tests on Power BI models. | PowerShell | Install or run it
+- isHiddenInViewMode | https://jonathanjihwankim.github.io/isHiddenInViewMode/ | Hide, show and reorder many Power BI filters at once. | Web | Access not checked
+- M365 Copilot Adoption Dashboard | https://github.com/chancecontra/M365-Copilot-Adoption-Dashboard | Power BI report that tracks how people use Microsoft 365 Copilot. | Desktop app | Install or run it
+- M365 Copilot Audit Report | https://github.com/BojanBuhac/M365-Copilot-Audit-Report | Power BI report on how staff use Copilot and Copilot Chat. | Desktop app | Install or run it
+- Microsoft Fabric CLI | https://github.com/microsoft/fabric-cli | Explore and manage Microsoft Fabric like a file system. | Command line | Install or run it | Can change your tenant
+- Microsoft Fabric for VS Code | https://github.com/microsoft/vscode-fabric | Browse and edit Fabric workspaces in VS Code. | Editor extension | Install or run it | Can change your tenant
+- Microsoft Fabric provider | https://registry.terraform.io/providers/microsoft/fabric | Manage Microsoft Fabric with Terraform. | Terraform provider | Install or run it | Can change your tenant
+- Microsoft.FabricPipelineUpgrade | https://www.powershellgallery.com/packages/Microsoft.FabricPipelineUpgrade | Move Azure Data Factory pipelines to Fabric. | PowerShell | Install or run it | Can change your tenant
+- Model Alchemist | https://github.com/goreckir/model_alchemist | Compare Power BI models and deploy only the changes you pick. | Web | Install or run it | Can change your tenant
+- MPARR Collector | https://github.com/microsoft/Microsoft-Purview-Advanced-Rich-Reports-MPARR-Collector | Gather Purview data for detailed Power BI reports. | PowerShell | Install or run it
+- OneLake Studio | https://github.com/djouallah/onelake_studio | Browse and query Fabric tables and files in VS Code, read only. | Editor extension | Install or run it
+- PBI Fixer | https://github.com/KornAlexander/pbi_fixer | Check and fix Power BI reports from a Fabric notebook. | Command line | Install or run it | Can change your tenant
+- PBI Inspector | https://github.com/NatVanG/PBI-Inspector | Test Power BI report layouts against your own rules. | Command line | Install or run it
+- PBI Lens | https://marketplace.visualstudio.com/items?itemName=duckduck-beps.pbi-lens-vscode | View Power BI reports in VS Code and show them to an AI assistant. | Editor extension | Install or run it
+- PBI Lineage Lenz | https://jonathanjihwankim.github.io/pbi-lineage-lenz/ | Trace Power BI columns back to where they come from. | Web | Access not checked
+- pbi-cli | https://github.com/MinaSaad1/pbi-cli | Command line for Power BI models and reports, designed for AI coding agents. | Command line | Install or run it
+- pbi-context | https://github.com/Osc2405/pbi-context | Give AI assistants a readable copy of a Power BI model. | AI agent tool | Install or run it
+- pbi-tools | https://pbi.tools/ | Put Power BI files under source control. | Command line | Install or run it
+- PBIP Documenter | https://jonathanjihwankim.github.io/pbip-documenter/ | Document Power BI semantic models. | Web | Paste or type: not tested
+- PBIP Impact Analyzer | https://jonathanjihwankim.github.io/pbip-impact-analyzer/ | See what breaks before you rename things in a Power BI model. | Web | Paste or type: not tested
+- PBIP Lineage Explorer | https://jonathanjihwankim.github.io/pbip-lineage-explorer/ | Trace where Power BI measures get their data. | Web | Paste or type: not tested
+- PBIP Studio | https://github.com/mohammedadnant/pbip-studio | Edit and check Power BI projects and move their data sources. | Desktop app | Install or run it
+- pbir-utils | https://github.com/akhilannan/pbir-utils | Automate repeated clean-up jobs in Power BI report files. | Command line | Install or run it
+- PBIX Analyzer | https://github.com/diegomb86/pbix-analyzer | See how the measures in a Power BI file depend on each other. | Web | Install or run it
+- pbix-mcp | https://github.com/d0nk3yhm/pbix-mcp | Let an AI assistant read and edit Power BI files without Power BI Desktop. | AI agent tool | Install or run it
+- Power BI Agentic Development | https://github.com/data-goblin/power-bi-agentic-development | Teach AI coding assistants to build Power BI models and reports. | AI agent tool | Install or run it | Can change your tenant
+- Power BI Desktop | https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop | Build Power BI reports and data models on your computer. | Desktop app | Install or run it | Free tier: The app is free. Sharing reports online usually needs a paid licence
+- Power BI management cmdlets | https://www.powershellgallery.com/packages/MicrosoftPowerBIMgmt | Manage Power BI workspaces, reports and capacities. | PowerShell | Install or run it | Can change your tenant
+- Power BI MCP Server | https://github.com/sulaiman013/powerbi-mcp | Query and change Power BI models from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- Power BI Metrics Book | https://github.com/enum-studio/powerbi-metrics-book | Keep a catalogue of your team's Power BI metrics. | Web | Install or run it
+- Power BI Modeling MCP Server | https://github.com/microsoft/powerbi-modeling-mcp | Let AI assistants build and change Power BI semantic models. | AI agent tool | Install or run it | Can change your tenant
+- Power BI PBIP tools | https://github.com/CSalcedoDataBI/powerbi-pbip-tools | Automate changes to Power BI project files. | PowerShell | Install or run it
+- Power BI Report Builder | https://learn.microsoft.com/en-us/power-bi/paginated-reports/report-builder-power-bi | Design printable, page-perfect Power BI reports. | Desktop app | Install or run it
+- Power BI Studio | https://github.com/gbrueckl/PowerBI-VSCode | Manage Power BI workspaces and models from VS Code. | Editor extension | Install or run it | Can change your tenant
+- Power BI Visual Tools | https://github.com/microsoft/PowerBI-visuals-tools | Create and package your own Power BI visuals. | Command line | Install or run it
+- Power BI VS Code Extension Pack | https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode-extensionpack | Installs a set of Power BI extensions for VS Code. | Editor extension | Install or run it
+- Power Query for VS Code | https://github.com/microsoft/vscode-powerquery | Write Power Query M code with completion and checking. | Editor extension | Install or run it
+- Real-Time Data Simulator | https://github.com/Azure-Player/Real-Time-Data-Simulator | Send made-up streaming data to Event Hubs and Fabric. | Desktop app | Install or run it
+- Report Builder MCP server | https://github.com/mafaq229/pbirb-mcp | Let an AI assistant edit paginated reports. | AI agent tool | Install or run it
+- Reporting Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftReportProjectsforVisualStudio2022 | Design SQL Server Reporting Services reports in Visual Studio. | Editor extension | Install or run it
+- ripbi | https://github.com/bgarcevic/ripbi | Find unused objects and broken references in Power BI models. | Command line | Install or run it
+- Semantic Link Labs | https://github.com/microsoft/semantic-link-labs | Python library for managing Power BI and Fabric from a notebook. | Command line | Install or run it | Can change your tenant
+- Semantic Model Explainer | https://github.com/mjtpena/fabric-app-model-explainer | Understand a Power BI model quickly. | Web | Install or run it
+- Semantic Model Health | https://github.com/fowzanmohamed/semantic-model-health | Score Power BI semantic models and suggest fixes from a Fabric notebook. | Command line | Needs a sign-in
+- Semantic Model Viewer | https://mrperfecth.github.io/Semantic-Model-Viewer/ | View the tables, relationships and measures in a Power BI model. | Web | Paste or type: not tested
+- SemanticOps MCP for Power BI | https://marketplace.visualstudio.com/items?itemName=maxanatsko.mcp-engine | Let an AI assistant read and change Power BI models. | Editor extension | Install or run it | Free tier: The core is free. Pro features need a paid licence
+- Semanticus | https://github.com/tenfingerseddy/semanticus-vscode | Build and test Power BI models in VS Code, alongside an AI assistant. | Editor extension | Install or run it | Can change your tenant | Free tier: The basic version is free. Pro is a paid upgrade
+- Skills for Fabric | https://github.com/microsoft/skills-for-fabric | Teach AI assistants to work with Microsoft Fabric. | AI agent tool | Install or run it | Can change your tenant
+- SQLBI Whiteboard | https://whiteboard.sqlbi.com/ | Whiteboard for teaching DAX, SQL and data modelling. | Desktop app | Install or run it
+- T-SQL Fabric Debugger | https://marketplace.visualstudio.com/items?itemName=redrex-tech.tsql-fabric-debugger-vscode | Step through stored procedures on Microsoft Fabric Warehouse. | Editor extension | Install or run it
+- Tableau to Power BI Migration Toolkit | https://github.com/Guust-Franssens/tableau-to-powerbi-migration | Turn Tableau workbooks into Power BI projects with an AI assistant. | AI agent tool | Install or run it
+- Tabular Editor 2 | https://github.com/TabularEditor/TabularEditor | Edit Power BI and Analysis Services models. | Desktop app | Install or run it
+- VertiPaq Analyzer | https://www.sqlbi.com/tools/vertipaq-analyzer/ | See what takes up space in a Power BI or Analysis Services model. | Desktop app | Install or run it

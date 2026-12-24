@@ -1,0 +1,256 @@
+# Security tools
+
+250 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- 365Inspect | https://github.com/soteria-security/365Inspect | Check a Microsoft 365 tenant's security and get a report. | PowerShell | Install or run it
+- AADInternals OSINT | https://osint.aadinternals.com/ | Public information about a tenant, looked up from its domain. | Web | Needs a sign-in
+- AaronLocker V2 | https://github.com/AaronMargosis/AaronLockerV2 | Allow only trusted programs to run, using AppLocker. | PowerShell | Install or run it
+- ACME-ADCS Server | https://github.com/glatzert/ACME-Server-ADCS | Issue certificates automatically from your own Windows certificate authority. | Desktop app | Install or run it
+- Acmebot | https://acmebot.dev/ | Issue and renew TLS certificates automatically into Azure Key Vault. | Web | Install or run it | Can change your tenant
+- Action1 | https://www.action1.com/free-edition/ | Patch and manage Windows computers from the cloud. | Web | Install or run it | Free tier: Free for the first 200 endpoints
+- Active Directory Tier Model | https://github.com/microsoft/ActiveDirectoryTierModel | Deploy and audit a tiered admin structure in Active Directory. | PowerShell | Install or run it
+- AD ACL Scanner | https://github.com/canix1/ADACLScanner | Report who has permissions on Active Directory objects. | PowerShell | Install or run it
+- AD Privileged Audit | https://github.com/ziesemer/ad-privileged-audit | Quick read-only security reports on Active Directory. | PowerShell | Install or run it
+- AD Tools | https://github.com/chrisdfennell/ad-tools | Manage Active Directory from a web page. | Web | Install or run it
+- ADAudit | https://www.powershellgallery.com/packages/ADAudit | Record and test the state of Active Directory. | PowerShell | Install or run it
+- ADCSTools | https://github.com/richardhicks/adcstools | Manage Active Directory Certificate Services. | PowerShell | Install or run it
+- ADeleg | https://github.com/mtth-bfft/adeleg | List every delegated permission in Active Directory and flag risky ones. | Desktop app | Install or run it
+- ADPulse | https://github.com/Naif-Asiri/ADPulse | Check the health and security of Active Directory. | PowerShell | Install or run it
+- ADSec | https://www.powershellgallery.com/packages/ADSec | Manage permissions in Active Directory. | PowerShell | Install or run it
+- ADTimeline | https://github.com/ANSSI-FR/ADTimeline | Show when Active Directory objects changed, for investigations. | PowerShell | Install or run it
+- AIPService | https://www.powershellgallery.com/packages/AIPService | Manage the Azure Rights Management service behind Purview encryption. | PowerShell | Install or run it | Can change your tenant
+- akv-tui | https://github.com/jkoessle/akv-tui-rs | Manage Azure Key Vault secrets in a terminal. | Command line | Install or run it | Can change your tenant
+- App Control Policy Wizard | https://github.com/MicrosoftDocs/WDAC-Toolkit | Build Windows application control policies without editing XML. | Desktop app | Install or run it
+- Argus | https://github.com/griffin31-public/argus | Self-hosted Microsoft 365 reports and alerts, with optional fixes. | Web | Install or run it | Can change your tenant
+- Attack Surface Analyzer | https://github.com/microsoft/AttackSurfaceAnalyzer | See what an installer changed that could affect security. | Command line | Install or run it
+- AuditTAP | https://www.powershellgallery.com/packages/ATAPAuditor | Check Windows against security standards. | PowerShell | Install or run it
+- AuditVane | https://www.auditvane.org/ | Analyse audit and sign-in log exports. | Web | Paste or type: not tested
+- Authentication Assessment Toolkit | https://github.com/Secure-At-Work/saw-authentication-assessment-toolkit | Review a tenant's sign-in method settings. | PowerShell | Install or run it
+- AuthFlowMap | https://jinssi.github.io/AuthFlowMap/ | Step through how OAuth, Conditional Access and agent sign-ins work. | Web | No access or data needed
+- AutoRuns PowerShell module | https://www.powershellgallery.com/packages/AutoRuns | List everything that starts with Windows. | PowerShell | Install or run it
+- AzADServicePrincipalInsights | https://github.com/JulianHayward/AzAdServicePrincipalInsights | Report on app registrations and service principals. | PowerShell | Install or run it
+- Azure Compliance for Powerpipe | https://github.com/turbot/steampipe-mod-azure-compliance | Check Azure against CIS and other security standards. | Command line | Install or run it
+- Azure Key Vault Exporter | https://github.com/webdevops/azure-keyvault-exporter | Track when Key Vault secrets and certificates expire in Prometheus. | Command line | Install or run it
+- azure.permissions.cloud | https://azure.permissions.cloud/ | Reference for Azure permissions. | Web | No access or data needed
+- AzureADHybridAuthenticationManagement | https://www.powershellgallery.com/packages/AzureADHybridAuthenticationManagement | Set up passwordless sign-in to on-premises resources. | PowerShell | Install or run it | Can change your tenant
+- AzureBlog tools | https://azureblog.co.uk/tools/ | Dozens of small Entra, Intune and Azure decoders, checkers and planners on one site. | Web | Paste or type: not tested | Includes: AADSTS error lookup, Access Map, Activity log storyteller, Am I affected?, App permission risk check, Attack Path Explorer, Autopilot CSV checker, Azure cost what-if, Azure naming generator, Azure Policy tester, Azure subnet planner, Bicep and ARM visualiser, Certificate decoder, Change request generator, Conditional Access coverage matrix, Conditional Access policy builder, Conditional Access story mode, Conditional Access visualiser, Cyber Essentials readiness check, Deadline calendar, Deadline widget, Dynamic group rule tester, Email header analyser, Email security checker, Event ID lookup, Graph permission explainer, Graph query builder, GUID lookup, Identity converter, Incident runbooks, Intune and Autopilot error codes, Intune policy conflict finder, IP range checker, JWT decoder, KQL explainer, KQL library, KQL playground, Least-privilege role finder, Licence SKU lookup, Microsoft 365 DNS checker, MSOnline & AzureAD to Graph, NSG rule tester, PowerShell and Graph error explainer, Private endpoint DNS zones, Resource ID parser, Role right-sizer, SAML decoder, Script library, Secret expiry tracker, Sign-in Investigator, Sign-in KQL builder, Sign-in log explainer, Tenant drift checker, Tenant health check, Tenant ID lookup, Timestamp converter, Token flow theatre, Troubleshooting wizards, User comms templates, VM size decoder, What do I lose if I change licence?, Which licence do I need?, Who can do this?, Win32 app command builder, Windows Sandbox config builder
+- BitlockerTimer | https://github.com/patatoish/BitlockerTimer | Show BitLocker encryption progress in a small bar. | Desktop app | Install or run it
+- Blast Radius | https://pslorenz.github.io/blast-radius/ | See what a stolen app credential could reach. | Web | No access or data needed
+- BlueTuxedo | https://github.com/jakehildreth/BlueTuxedo | Find and fix common DNS mistakes in Active Directory. | PowerShell | Install or run it | Can change your tenant
+- CA Insight | https://github.com/emiliensocchi/entra-ca-insight | Find gaps in your Conditional Access policies. | Command line | Install or run it
+- CA Policy Reviewer | https://www.cloudekhosting.com/tools/conditional-access-policy-reviewer.html | Find gaps in exported Conditional Access policies. | Web | Paste or type: not tested
+- CA Policy Simulator | https://jasperbernaers.com/conditional-access-policy-simulator/ | Simulate sign-ins against Conditional Access policies. | Web | Paste or type: not tested
+- CA Simulator | https://ca.haakonwibe.com/ | Test how Conditional Access policies would apply. | Web | Sign-in optional
+- CA-PowerToys | https://github.com/hugobatista/zerotrust-ca-powertoys | Export, import and document Conditional Access policies. | Command line | Install or run it | Can change your tenant
+- CaPolice | https://github.com/svrooij/CaPolice | Keep Conditional Access policies in version control and deploy them from there. | PowerShell | Install or run it | Can change your tenant
+- Cayosoft Guardian Protector | https://www.cayosoft.com/products/guardian/guardian-protector/ | Watch Active Directory, Entra and Microsoft 365 for risky changes and threats. | Desktop app | Install or run it | Free tier: Monitoring and alerts are free. Undoing changes needs a paid product
+- CertAdmin | https://www.powershellgallery.com/packages/CertAdmin | Manage server certificates and who can use them. | PowerShell | Install or run it
+- Check | https://check.tech/ | Warns people when a page is imitating the Microsoft 365 sign-in. | Browser extension | Install or run it
+- Check UEFI Secure Boot Variables | https://github.com/cjee21/Check-UEFISecureBootVariables | See whether a PC has the updated Secure Boot certificates. | PowerShell | Install or run it
+- CheckCA2023 | https://github.com/claude-boucher/CheckCA2023 | Check whether a PC has the 2023 Secure Boot certificate update. | PowerShell | Install or run it
+- Checkov | https://github.com/bridgecrewio/checkov | Find misconfigurations in infrastructure code. | Command line | Install or run it
+- Cloud Custodian | https://github.com/cloud-custodian/cloud-custodian | Write rules that find and fix risky or wasteful cloud resources. | Command line | Install or run it | Can change your tenant
+- Conditional Access Blueprint | https://www.jbaes.be/Conditional-Access-Blueprint | A starting set of Conditional Access policies. | Web | No access or data needed
+- Conditional Access Policy Reviewer | https://github.com/ChiefW0mbat505/ConditionalPolReviewer | Review Conditional Access policies and MFA coverage. | PowerShell | Install or run it
+- ConditionalAccessDocumentation | https://github.com/nicolonsky/ConditionalAccessDocumentation | Document Conditional Access policies. | PowerShell | Install or run it
+- Consentra | https://whennotif.io/tools/consentra | Score the risk of app consents in your tenant. | Web | Needs a sign-in
+- ContentOps | https://github.com/SecM8/ContentOps | Manage Sentinel and Defender detection rules as code. | Command line | Install or run it | Can change your tenant
+- Defender MCP server | https://github.com/MenkW/Defender-MCP | Let an AI assistant investigate Defender alerts and devices. | AI agent tool | Install or run it | Can change your tenant
+- DefenderForIdentity | https://www.powershellgallery.com/packages/DefenderForIdentity | Set up and test the audit settings Defender for Identity needs. | PowerShell | Install or run it | Can change your tenant
+- Detection Rule Health | https://github.com/Cerberus-Cyber-Consulting/DetectionRuleHealth | Check the health of Sentinel and Defender XDR detection rules. | Web | Install or run it
+- DevSkim | https://github.com/microsoft/DevSkim | Spot security mistakes while you write code. | Editor extension | Install or run it
+- DFIR Hub | https://dfirhub.com | Look up Windows forensic evidence and how to collect it. | Web | Access not checked
+- DFIRWS | https://github.com/reuteras/dfirws | Investigate suspicious files inside Windows Sandbox. | PowerShell | Install or run it
+- DLP Planner | https://www.thepurviewpractitioner.com/tools/dlp | Plan data loss prevention policies. | Web | No access or data needed
+- DLPaC | https://github.com/s0undsystem/DLP-as-Code | Write Purview data loss prevention policies as files, test them and deploy them. | Command line | Install or run it | Can change your tenant
+- DSInternals | https://github.com/MichaelGrafnetter/DSInternals | Audit password quality and look inside Active Directory databases, including offline copies. | PowerShell | Install or run it
+- DSInternals.Passkeys | https://www.powershellgallery.com/packages/DSInternals.Passkeys | Register passkeys for other people in Entra. | PowerShell | Install or run it | Can change your tenant
+- EasyTCM | https://github.com/kayasax/EasyTCM | Watch for unwanted changes to Microsoft 365 tenant settings. | PowerShell | Install or run it | Can change your tenant
+- EffectivePasskey | https://xsignon-secure.github.io/EffectivePasskey/ | Offline report of which passkeys each Entra ID user can really register and use. | Command line | Install or run it
+- EguibarIT | https://github.com/vreguibar/EguibarIT | Build a tiered admin model in Active Directory. | PowerShell | Install or run it
+- Email Header Analyzer | https://www.cloudekhosting.com/tools/email-header-analyzer.html | Read delays, authentication results and spam headers. | Web | Paste or type: not tested
+- Email Health Check | https://www.cloudekhosting.com/tools/email-health-check.html | Score a domain's email authentication records. | Web | Paste or type: not tested
+- Enterprise Zapp | https://github.com/scottalt/Enterprise-Zapp | Find unused or risky enterprise apps in Entra. | Command line | Install or run it
+- Entra App Auditor | https://github.com/pryrotech/entra-app-auditor | Find apps that users have approved themselves. | PowerShell | Install or run it
+- Entra App Exposure | https://github.com/0xDarknightHacks/EntraAppExposure | Find Entra apps whose permissions, owners or secrets need review. | PowerShell | Needs a sign-in
+- Entra ID Applications Exporter | https://github.com/HadesShade/entra-id-applications-exporter | Feed app registration secret and certificate expiry dates into Prometheus. | Command line | Install or run it
+- Entra ID Device Trust | https://github.com/MSEndpointMgr/EntraIDDeviceTrust | Let Azure functions verify that a request comes from a trusted device. | PowerShell | Install or run it
+- Entra Object Inspector | https://github.com/0xDarknightHacks/EntraObjectInspector | See everything connected to one Entra user, group or app. | PowerShell | Needs a sign-in
+- Entra PIM Manager | https://github.com/junisconsulting/entra-pim-manager | Activate PIM roles in several tenants from the Windows tray. | Desktop app | Needs a sign-in | Can change your tenant
+- Entra Policy Suite | https://github.com/KnudsenMorten/EntraPolicySuite | Roll out and maintain Conditional Access policies in stages. | PowerShell | Install or run it | Can change your tenant | Free tier: The Community edition is free, including at work. Pro is paid
+- Entra RoleLens | https://entrarolelens.aboutcloud.io/ | Describe an admin task and find the smallest Entra role that can do it. | Web | No access or data needed
+- Entra Roles Calculator | https://azurehub.org/tools/entraid-roles-calculator/ | Find the least privileged directory role. | Web | No access or data needed
+- EntraDeviceAuth | https://github.com/FlorianSLZ/EntraDeviceAuth | Authenticate joined devices using their certificates. | PowerShell | Install or run it
+- EntraMap | https://github.com/enginsoysal/EntraMap | Self-hosted map of how users, groups, devices, apps and policies connect. | Web | Install or run it
+- EntraOps | https://github.com/Cloud-Architekt/EntraOps | Classify and monitor privileged access. | PowerShell | Install or run it
+- EntraOps Maester Pack | https://github.com/Cloud-Architekt/EntraOps-MaesterPack | Show EntraOps privileged access findings as Maester tests. | PowerShell | Needs a sign-in
+- EntraPass | https://entrapass.aboutcloud.io | Check readiness for moving to passkeys. | Web | Needs a sign-in
+- EntraScopes | https://entrascopes.com/ | Explore Microsoft's own Entra apps and their permissions. | Web | No access or data needed
+- entraYK | https://github.com/JMarkstrom/entraYK | Register and manage YubiKeys in Entra. | PowerShell | Install or run it | Can change your tenant
+- EPMRuleCreator | https://zerotruststories.com/epm-rule-creator/ | Create Endpoint Privilege Management rules from a file. | Desktop app | Install or run it | Can change your tenant
+- Eric Zimmerman's Tools | https://ericzimmerman.github.io/ | Read Windows event logs, registry files and other traces when investigating a PC. | Desktop app | Install or run it | Includes: AmcacheParser, AppCompatCacheParser, bstrings, EvtxECmd, EZViewer, Hasher, iisGeoLocate, JLECmd, JumpList Explorer, LECmd, MFTECmd, MFTExplorer, PECmd, RBCmd, RecentFileCacheParser, RECmd, Registry Explorer, RLA, SBECmd, SDB Explorer, ShellBags Explorer, SQLECmd, SrumECmd, SumECmd, TimeApp, Timeline Explorer, VSCMount, WxTCmd, XWFIM
+- EthicalInsight | https://github.com/AlchemiistCreative/EthicalInsight | Collect audit events from several domain controllers in one place. | Web | Install or run it
+- EtwSuite | https://github.com/Idov31/EtwSuite | Browse and record Windows event tracing data. | Desktop app | Install or run it
+- External Sharing Policy Builder | https://www.tiagoscarvalho.com/security-compliance/sharepoint-external-sharing-policy-builder-2026 | Draft tenant and site sharing controls. | Web | No access or data needed
+- fabric-lens | https://fabric-lens.com/ | Check the health and security of your Fabric tenant in a browser. | Web | Needs a sign-in
+- Fibratus | https://github.com/rabbitstack/fibratus | Detect threats on Windows as they happen. | Command line | Install or run it
+- FIDO MDS Explorer | https://www.token2.com/tools/fido2-mds | Search FIDO security key metadata. | Web | No access or data needed
+- GetCert2 | https://github.com/GeorgeSchiro/GetCert2 | Get and renew website certificates automatically on Windows. | Desktop app | Install or run it
+- GoXDR | https://goxdr.fyi/ | Search a library of KQL detections. | Web | No access or data needed
+- Graph.EasyPIM | https://github.com/rakheshster/PowerShell-GraphEasyPIM | Activate your own Entra admin roles from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- GraphTools | https://github.com/MARCO-K/GraphTools | Entra security checks, incident response and reports. | PowerShell | Install or run it | Can change your tenant
+- GSA Client Diagnostics Toolkit | https://github.com/michaelmsonne/GSAClientDiagnosticsToolkit | Troubleshoot the Entra Global Secure Access client. | PowerShell | Install or run it
+- Guerrilla | https://github.com/jimrtyler/Guerrilla | Read-only security assessment of Active Directory, Entra ID and Microsoft 365. | PowerShell | Install or run it
+- Harden AD | https://github.com/LoicVeirman/HardenAD | Set up a hardened Active Directory with tiering, policies and delegation. | PowerShell | Install or run it
+- Harden Windows Security | https://github.com/HotCakeX/Harden-Windows-Security | Apply and check Windows hardening using Microsoft's own supported settings, and manage App Control policies. | Desktop app | Install or run it
+- Hardening Lens | https://github.com/xGreeny/hardening-lens | Check Windows security settings without changing anything. | PowerShell | Install or run it
+- HardeningKitty | https://github.com/scipag/HardeningKitty | Compare a Windows setup with a hardening checklist, and apply the settings if you choose. | PowerShell | Install or run it
+- HardenSysvol | https://www.powershellgallery.com/packages/HardenSysvol | Scan the SYSVOL folder for passwords and risky files. | PowerShell | Install or run it
+- Hawk | https://github.com/T0pCyber/hawk | Collect Microsoft 365 log evidence when you suspect an account is compromised. | PowerShell | Install or run it
+- Hayabusa | https://github.com/Yamato-Security/hayabusa | Search Windows event logs for signs of an attack and build a timeline. | Command line | Install or run it
+- Icewolf.EXO.SpamAnalyze | https://www.powershellgallery.com/packages/Icewolf.EXO.SpamAnalyze | See why Exchange Online treated a message as spam. | PowerShell | Install or run it
+- Identity Atlas | https://identityatlas.io/ | Self-hosted access review and role mining for Entra ID. | Web | Install or run it
+- idPowerToys | https://idpowertoys.merill.net/ | Identity tools for Entra admins, including a Conditional Access visualiser. | Web | Paste or type: not tested | Includes: Conditional Access Documenter, Microsoft Entra Mind Map
+- IDWolf | https://github.com/g4bri-3l3/IDWolf | Read-only health check of Active Directory and Entra. | PowerShell | Install or run it
+- Insider Risk Planner | https://www.thepurviewpractitioner.com/tools/insider-risk | Plan insider risk policies. | Web | No access or data needed
+- Intune Compliance Builder | https://www.tiagoscarvalho.com/microsoft-intune/intune-compliance-builder-2026 | Recommend compliance policy baselines. | Web | No access or data needed
+- Intune Guardian | https://intuneguardian.com/ | Browse audit events and admin changes. | Web | Needs a sign-in
+- IntuneLaps | https://github.com/0125joel/IntuneLaps | Look up the Windows LAPS password for an Intune device. | PowerShell | Install or run it
+- IPBan | https://github.com/DigitalRuby/IPBan | Block repeated failed sign-ins to RDP, Exchange and SQL Server. | Desktop app | Install or run it | Free tier: The basic version is free. Pro is a paid upgrade
+- KeePassPasskey | https://github.com/yusei36/KeePassPasskey | Store Windows 11 passkeys in KeePass. | Desktop app | Install or run it
+- Kerberos Crypto tools | https://github.com/microsoft/Kerberos-Crypto | Find accounts and devices still using weak Kerberos encryption. | PowerShell | Install or run it
+- KQL Assistant | https://marketplace.visualstudio.com/items?itemName=petstuk.kql-assistant | Check KQL queries offline for errors and cost. | Editor extension | Install or run it
+- KQL Search | https://www.kqlsearch.com/ | Search published KQL queries. | Web | No access or data needed
+- KQLab | https://vinsk0h.github.io/KQLab/ | Self-hosted library for saving, tagging and sharing KQL queries. | Web | Install or run it
+- KubeBuddy | https://github.com/KubeDeckio/KubeBuddy | Health and security check for Kubernetes and AKS clusters. | Command line | Install or run it
+- KustoForge | https://github.com/ChrisHuber1/KustoForge | Build KQL queries for Defender and Sentinel from a form. | Desktop app | Install or run it
+- KustoHawk | https://github.com/Bert-JanP/KustoHawk | Collect signs of compromise for a user or device from Defender and Sentinel. | PowerShell | Install or run it
+- LAPS4LINUX | https://github.com/schorschii/LAPS4LINUX | Use LAPS from Linux and macOS, and rotate Linux admin passwords. | Desktop app | Install or run it
+- LazaScope | https://github.com/kimineechan/LazaScope | See and explain what a PC is running and connecting to. | Desktop app | Install or run it
+- LeastPrivilegedEntra | https://github.com/Mynster9361/LeastPrivilegedEntra | Report on which Entra admin roles people actually use. | PowerShell | Install or run it
+- Lepide Freeware | https://www.lepide.com/freeware/ | Small tools for Active Directory accounts, lockouts and open shares. | Desktop app | Install or run it | Includes: Account Lockout Examiner, Active Directory User Status, Find Inactive Users in AD, Find Open Shares, Lepide Change Reporter, List AD Admin Users
+- Limon-IT M365 Triage | https://triage.limon-it.nl/ | Check a possibly compromised account. | Web | Needs a sign-in
+- Lithnet Access Manager | https://github.com/lithnet/access-manager | Web page for giving staff controlled access to LAPS passwords, BitLocker keys and temporary admin rights. | Desktop app | Install or run it | Free tier: Community edition is free for up to 100 devices
+- Lithnet Password Protection | https://github.com/lithnet/ad-password-protection | Block breached and weak passwords in Active Directory. | Desktop app | Install or run it
+- Locksmith | https://github.com/jakehildreth/Locksmith | Find and fix common misconfigurations in Active Directory Certificate Services. | PowerShell | Install or run it
+- Log Horizon | https://github.com/lnfernux/log-horizon | See which Sentinel logs are worth paying for. | PowerShell | Install or run it
+- LogonTracer | https://github.com/JPCERTCC/LogonTracer | Investigate suspicious Windows logons by drawing them as a graph. | Web | Install or run it
+- M365 ARGUS | https://github.com/dbianchi02/M365-ARGUS | Score Microsoft 365 governance with a read-only check. | PowerShell | Needs a sign-in
+- M365 Assess | https://github.com/Galvnyz/M365-Assess | Read-only security checks for a tenant, with an offline HTML report. | PowerShell | Install or run it
+- M365 Assessment Toolkit | https://github.com/malcolmmcdonald1982/M365-Assessment-Toolkit | Check a Microsoft 365 tenant for common security problems from your own PC. | Desktop app | Install or run it
+- M365 Incident Response Console | https://github.com/fusiontechstrategies/M365-Incident-Response-Console | Investigate and contain a hacked Microsoft 365 account. | PowerShell | Install or run it | Can change your tenant
+- M365 Investigation Toolkit | https://github.com/securigeek/M365-Investigation-Toolkit | Read-only checks for a suspected Microsoft 365 account compromise. | PowerShell | Install or run it
+- M365DefenderStuff | https://www.powershellgallery.com/packages/M365DefenderStuff | Work with Defender APIs from PowerShell. | PowerShell | Install or run it
+- M365IdentityPosture | https://github.com/Noble-Effeciency13/M365IdentityPosture | Assess identity security across Microsoft 365. | PowerShell | Install or run it
+- M365Triage | https://github.com/marichu-kt/M365Triage | Investigate exported Microsoft 365 logs without a connection. | Command line | Install or run it
+- macOSLAPS | https://github.com/joshua-d-miller/macOSLAPS | Rotate a Mac's local admin password and store it for IT. | Command line | Install or run it
+- Maester | https://github.com/maester365/maester | Run automated security tests on your tenant. | PowerShell | Install or run it
+- Mail Header Analyzer | https://github.com/pfstr/MailHeaderAnalyzer | Read email headers offline to trace delays and failed checks. | PowerShell | Install or run it
+- MDEValidator | https://github.com/NateHutch365/MDEValidator | Check Defender for Endpoint settings. | PowerShell | Install or run it
+- MET | https://github.com/pthoor/MET | Check email and Teams security settings. | PowerShell | Install or run it
+- Microsoft 365 Admin MCP Server | https://github.com/okapi-ca/ms-365-admin-mcp-server | Check security, audit and reports for Microsoft 365 from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- Microsoft 365 Compliance for Powerpipe | https://github.com/turbot/steampipe-mod-microsoft365-compliance | Check Microsoft 365 against the CIS benchmark. | Command line | Install or run it
+- Microsoft Defender Scout | https://github.com/samikroy/ms-defender-scout | Create and run Defender advanced hunting queries with help from GitHub Copilot. | PowerShell | Install or run it
+- Microsoft Safety Scanner | https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download | Scan a Windows PC for malware on demand. | Desktop app | Install or run it
+- Microsoft Security DevOps | https://marketplace.visualstudio.com/items?itemName=ms-securitydevops.microsoft-security-devops-azdevops | Run Microsoft's security scanners in Azure Pipelines. | Azure DevOps extension | Install or run it
+- Microsoft Sentinel for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel | Build notebooks, graphs and connectors for Microsoft Sentinel. | Editor extension | Install or run it | Can change your tenant
+- Microsoft USER | https://github.com/darrenjrobinson/Microsoft-User-Security-Evaluation-Reporter | Report on how well protected each Entra user is. | Web | Install or run it
+- Microsoft-Analyzer-Suite | https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite | Analyse Microsoft 365 and Entra ID logs collected with Microsoft-Extractor-Suite. | PowerShell | Install or run it
+- Microsoft-Extractor-Suite | https://github.com/invictus-ir/Microsoft-Extractor-Suite | Collect evidence from Microsoft 365 and Azure for investigations. | PowerShell | Install or run it
+- Minimal Firewall | https://github.com/deminimis/minimalfirewall | Get asked before a new program connects, using Windows Firewall. | Desktop app | Install or run it
+- monarch-kit | https://github.com/pm-global/monarch-kit | Audit an Active Directory domain and create an HTML report. | PowerShell | Install or run it
+- Monkey365 | https://github.com/silverhack/monkey365 | Security assessment of Microsoft 365, Azure and Entra ID with a report of findings. | PowerShell | Install or run it
+- MsrcSecurityUpdates | https://www.powershellgallery.com/packages/MsrcSecurityUpdates | Get Microsoft security update details from PowerShell. | PowerShell | Install or run it
+- Netwrix Freeware | https://netwrix.com/en/resources/freeware/ | Small tools for Active Directory accounts, permissions and Windows servers. | Desktop app | Install or run it | Includes: Account Lockout Examiner, Auditor Free Community Edition, Bulk Password Reset, Disk Space Monitor, Effective Permissions Reporting Tool, Event Log Manager, Inactive User Tracker, Password Expiration Notifier, Service Monitor
+- NoID Privacy | https://github.com/NexusOne23/noid-privacy | Apply security and privacy hardening to Windows 11. | PowerShell | Install or run it
+- NTFS Permissions Reporter | https://www.cjwdev.com/Software/NtfsReports/Info.html | Report who has access to which folders. | Desktop app | Install or run it | Free tier: The Free Edition has fewer features than the paid Standard Edition
+- OAuthSentry | https://oauthsentry.github.io/ | Look up risky or malicious app IDs. | Web | No access or data needed
+- Obsidian Windows Hardening | https://github.com/ObsidianCorps/windows-hardening | Check and tighten Windows security settings from a menu. | PowerShell | Install or run it
+- OpenIntuneBaseline | https://openintunebaseline.com | A community security baseline for Intune, with a deploy option. | Web | No access or data needed | Can change your tenant
+- ORCA | https://github.com/cammurray/orca | Compare Defender for Office 365 settings with recommended practice. | PowerShell | Install or run it
+- PassFiltEx | https://github.com/ryanries/PassFiltEx | Block bad passwords in Active Directory using your own word list. | Desktop app | Install or run it
+- Passkey AAGUIDs | https://aaguid.nicolasuter.ch/ | List passkey device identifiers, with queries. | Web | No access or data needed
+- PIM Dashboard | https://github.com/jackozi45/PIM-Dashboard | Report on eligible and active Entra role assignments. | PowerShell | Needs a sign-in
+- PIM Portal | https://pimportal.cloud | Activate several privileged roles at once. | Web | Needs a sign-in | Can change your tenant
+- PIM Tray | https://github.com/ThomasMarcussen/PIMTray | Activate your Entra admin roles from the Windows taskbar. | Desktop app | Install or run it | Can change your tenant
+- PIMActivation | https://www.powershellgallery.com/packages/PIMActivation | Activate your PIM roles from a window. | PowerShell | Install or run it | Can change your tenant
+- PIMBuddy | https://pimbuddy.cloudcook.ch/ | Review Privileged Identity Management and deploy its policies. | Web | Needs a sign-in | Can change your tenant
+- Ping Castle | https://github.com/netwrix/pingcastle | Assess the security of Active Directory. | PowerShell | Install or run it | Free tier: Free for your own use; some uses need a paid licence
+- Posh-ACME | https://poshac.me/docs/latest/ | Get free TLS certificates from Let's Encrypt. | PowerShell | Install or run it
+- Posh-ACME.Deploy | https://github.com/rmbolger/Posh-ACME.Deploy | Install certificates into IIS, Exchange, RDP and more. | PowerShell | Install or run it
+- PowerShellProtect | https://www.powershellgallery.com/packages/PowerShellProtect | Audit and block PowerShell scripts. | PowerShell | Install or run it
+- Pretty Policy Analyzer | https://github.com/mirbach/Pretty-Policy-Analyzer | Browse and compare Group Policy backups and check them against baselines. | Desktop app | Install or run it
+- Prowler | https://github.com/prowler-cloud/prowler | Check Azure, Microsoft 365 and other clouds against security standards. | Command line | Install or run it | Free tier: The self-hosted version is free; Prowler Cloud is a separate hosted service
+- PS.MTA-STS | https://www.powershellgallery.com/packages/PS.MTA-STS | Set up MTA-STS email security for Exchange Online. | PowerShell | Install or run it | Can change your tenant
+- PSCertificateEnrollment | https://github.com/Sleepw4lker/PSCertificateEnrollment | Create certificate requests and self-signed certificates on Windows. | PowerShell | Install or run it
+- PSJsonWebToken | https://github.com/anthonyg-1/PSJsonWebToken | Create, check and read JSON web tokens in PowerShell. | PowerShell | Install or run it
+- PSPKI | https://www.powershellgallery.com/packages/PSPKI | Manage Windows certificate authorities. | PowerShell | Install or run it
+- Purple Knight | https://www.semperis.com/purple-knight/ | Check Active Directory and Entra ID for security weaknesses. | Desktop app | Install or run it
+- Purviewer | https://purviewer.dannystewart.com | Analyse Purview audit logs. | Command line | Install or run it
+- Raml KQL | https://kql.raml.ch/ | Run one KQL query across many Log Analytics workspaces and tenants. | Desktop app | Install or run it
+- RBAC Calculator | https://azurehub.org/tools/azure-rbac-calculator/ | Find the least privileged Azure roles. | Web | No access or data needed
+- RC4-ADAssessment | https://github.com/BetaHydri/RC4-ADAssessment | Find accounts and systems in Active Directory that still rely on RC4 or DES. | PowerShell | Install or run it
+- RDP-Forensic | https://github.com/BetaHydri/RDP-Forensic | See who connected to a PC over Remote Desktop. | PowerShell | Install or run it
+- rdpwall | https://github.com/aliforever/rdpwall | Block addresses that keep failing to sign in over Remote Desktop. | Command line | Install or run it
+- Repacls | https://github.com/NoMoreFood/Repacls | Audit, repair and migrate NTFS permissions in bulk. | Command line | Install or run it
+- RMM Blocker | https://rmmguard.com | Create Microsoft policies that block unwanted remote access tools. | Web | Access not checked
+- RoleReaper | https://github.com/FrodeHus/EntraRoleReaper | Suggests smaller Entra roles for people, based on what they actually do. | Web | Install or run it
+- RuleBeat | https://github.com/rulebeat/rulebeat | Check your Azure resources against your own rules. | Web | Install or run it
+- RVA Tech Visions IT Tools Center | https://tools.rvatechvisions.com/ | Load an export from your tenant or servers and get a health or security report. | Web | Paste or type: not tested | Includes: Account lockout troubleshooter, Active Directory health check, Active Directory hygiene check, AD and Exchange retirement planner, App registrations and consent, Azure cost and right-sizing check, Certificate expiry check, Conditional Access assessment, Copilot readiness and oversharing, DHCP scope utilization check, DNS server health check, Email domain security check, Email gateway to Defender migration, Enterprise app clean-up, Entra and Exchange group clean-up, Entra Connect Sync health check, Exchange dependency analyzer, Exchange Online mail flow review, Exchange transport health check, External sharing exposure, File share permission and data audit, Group Policy health check, Group Policy to Intune planner, Hyper-V capacity check, Intune device health check, Kerberos RC4 readiness check, LAPS and BitLocker key coverage, Mail forwarding and Inbox rule check, Mailbox storage and archive check, MFA coverage gap report, Microsoft 365 backup readiness, Microsoft 365 feature adoption check, Microsoft Secure Score review, Microsoft Sentinel cost estimator, NTLM and LDAP signing readiness, Policy coverage check, Print server audit, Privileged role check, Public DNS and domain health check, Purview data protection readiness, Secure Boot certificate check, Service account audit, SharePoint and OneDrive storage check, SQL Server health check, Stale user and guest accounts, Teams and Groups sprawl check, Virtual infrastructure map, Windows Server end-of-life check, Windows version and update check
+- Saeros | https://github.com/Saeros-Security/Saeros | Detect intrusions on Windows computers and Active Directory. | Desktop app | Install or run it
+- ScEntra | https://github.com/azurekid/ScEntra | Find risky permissions and escalation paths in Entra. | PowerShell | Install or run it
+- ScubaGear | https://github.com/cisagov/ScubaGear | Check tenant settings against US government security baselines. | PowerShell | Install or run it
+- SecretManagement and SecretStore | https://learn.microsoft.com/en-us/powershell/utility-modules/secretmanagement/overview | Keep passwords and keys out of your PowerShell scripts. | PowerShell | Install or run it
+- Secure Boot Triage | https://endpointweekly.com/tools/secure-boot-triage.html | Explain Secure Boot status exports. | Web | Paste or type: not tested
+- SecureAppLocker | https://github.com/osmanonurkoc/SecureAppLocker | Put a password on Windows apps. | Desktop app | Install or run it
+- Security Compliance Toolkit | https://www.microsoft.com/en-us/download/details.aspx?id=55319 | Security baselines and policy analysis tools for Windows. | Desktop app | Install or run it | Includes: GPO to Policy Rules, LGPO, Policy Analyzer, Set Object Security
+- Security Copilot Snippets | https://marketplace.visualstudio.com/items?itemName=mrbrahmbhatt.security-copilot-snippets | Snippets and templates for Microsoft Security Copilot agents and plugins. | Editor extension | Install or run it
+- Security Events Explorer | https://github.com/Balzu/Security-Events-Explorer | Make sense of Windows security events. | Desktop app | Install or run it
+- Security Investigator | https://github.com/SCStelz/security-investigator | Automate investigations across Sentinel and Defender XDR. | AI agent tool | Install or run it
+- Security Toolkit for XrmToolBox | https://github.com/abdelkayoumd/SecurityToolkit | Review and compare Dataverse roles, teams and users. | Desktop app | Needs a sign-in | Can change your tenant
+- SecurityFever | https://www.powershellgallery.com/packages/SecurityFever | Commands for Windows security, credentials and audit settings. | PowerShell | Install or run it
+- Sentinel As Code | https://github.com/noodlemctwoodle/Sentinel-As-Code | Deploy and maintain a Microsoft Sentinel setup from a pipeline. | Command line | Install or run it | Can change your tenant
+- Sentinel Custom Ingestion Audit Tool | https://github.com/rohit8096-ag/sentinel-ingestion-analyzer | Find out what feeds each custom table in Microsoft Sentinel. | PowerShell | Install or run it
+- Sentinel LogSeeder | https://github.com/javiersoriano/sentinel-logseeder | Fill a test Sentinel workspace with realistic sample logs. | PowerShell | Install or run it | Can change your tenant
+- Sentinel MITRE ATT&CK Coverage Analyzer | https://github.com/rohit8096-ag/sentinel-mitre-analyzer | See which attack techniques your Sentinel rules cover. | PowerShell | Install or run it
+- Sentinel Onboarding Planner | https://github.com/mariavaladas/sentinel-onboarding-planner | Plan a Sentinel rollout and its data sources. | Web | Access not checked
+- Sentinel Triage Assistant (STAT) | https://github.com/briandelmsft/SentinelAutomationModules | Add automatic triage checks to Sentinel incidents. | Web | Install or run it
+- SentinelARConverter | https://github.com/f-bader/SentinelARConverter | Convert Microsoft Sentinel analytics rules between YAML and ARM templates. | PowerShell | Install or run it
+- SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
+- SharePoint Smart Permissions | https://github.com/sregan1/SharePoint-Smart-Permissions | Let site owners see who has access to what. | Web | Install or run it
+- SIGMA Rule Generator | https://wadforth.github.io/sigma-generator/ | Build Sigma rules and convert them to KQL. | Web | No access or data needed
+- Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: not tested | Free tier: The site also has paid plans
+- Sign-in Log Analyzer | https://a2z.tools/entra-sign-in-log-analyzer | Summarise sign-in failures and locations. | Web | Paste or type: not tested | Free tier: The site also has paid plans
+- Simple LAPS GUI | https://github.com/htcfreek/SimpleLapsGui | Look up LAPS passwords and change when they expire. | Desktop app | Install or run it
+- SMB Best Practice Tool | https://github.com/amirjafarian/SMBBestPracticeTool | Set up a small business Microsoft 365 tenant to Microsoft's recommended baselines. | PowerShell | Install or run it | Can change your tenant
+- Specops Password Auditor | https://specopssoft.com/product/specops-password-auditor/ | Read-only scan of Active Directory for weak, reused and leaked passwords. | Desktop app | Install or run it
+- SpeculationControl | https://www.powershellgallery.com/packages/SpeculationControl | Check whether Windows is protected against processor flaws such as Spectre. | PowerShell | Install or run it
+- SPFx Permission Visualizer | https://github.com/BillySharePoint/spfx-permission-visualizer | Show broken inheritance and direct permissions on a SharePoint site. | Web | Install or run it
+- SRPManager | https://github.com/vkuz-dev/SRPManager | Manage AppLocker rules and see what they block. | Desktop app | Install or run it
+- Suzaku | https://github.com/Yamato-Security/suzaku | Search cloud logs for attacks and build a timeline. | Command line | Install or run it
+- System Informer | https://systeminformer.io/ | Look closely at Windows processes, services and resources. | Desktop app | Install or run it
+- TameMyCerts | https://github.com/Sleepw4lker/TameMyCerts | Policy module that adds stricter rules to a Microsoft certificate authority. | Desktop app | Install or run it
+- TDSProxy | https://github.com/tech-software/TDSProxy | Control sign-in to SQL Server through a proxy. | Command line | Install or run it
+- TenantBaseline | https://www.tenantbaseline.com/ | Watch tenant settings and report when they drift from your baseline. | PowerShell | Install or run it | Can change your tenant
+- TenantReports | https://github.com/systommy/TenantReports | Security reports for Microsoft 365 and Azure tenants. | PowerShell | Install or run it
+- Testimo | https://github.com/EvotecIT/Testimo | Run a set of health and security checks against Active Directory. | PowerShell | Install or run it
+- TOTP Token Inventory | https://github.com/token2/token_inventory | Upload and activate hardware sign-in tokens in Entra. | Web | Install or run it | Can change your tenant
+- TRACE Forensic Toolkit | https://github.com/Gadzhovski/TRACE-Forensic-Toolkit | Examine disk images and recover deleted files. | Desktop app | Install or run it
+- Trivy | https://github.com/aquasecurity/trivy | Scan infrastructure code for security problems. | Command line | Install or run it
+- Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
+- UserRights | https://github.com/jcasale/UserRights | View and change Windows user rights assignments. | Command line | Install or run it
+- vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
+- WDAC Framework | https://github.com/NathanJepson/WDAC-Framework | Create and roll out Windows application control policies. | PowerShell | Install or run it
+- WELA | https://github.com/Yamato-Security/WELA | Check and fix which Windows events your computers actually record. | PowerShell | Install or run it
+- WhoYouCalling | https://github.com/H4NM/WhoYouCalling | Record the network activity of a single program. | Command line | Install or run it
+- win-acme | https://www.win-acme.com/ | Get and renew free certificates for IIS. | Command line | Install or run it
+- Windows 11 Patch Tracker | https://endpointweekly.com/patch-tracker.html | Monthly fixes, known issues and a test checklist. | Web | No access or data needed
+- Windows Sandbox MCP | https://github.com/fmuecke/windows-sandbox-mcp | Let an AI agent run risky commands inside Windows Sandbox. | AI agent tool | Install or run it
+- Windows Sandbox Reloaded | https://github.com/osmanonurkoc/Windows_Sandbox_Reloaded | Turn Windows Sandbox on and open files in it from a right-click. | Desktop app | Install or run it
+- WindowsAccessControl | https://github.com/raandree/WindowsAccessControl | Manage Windows file, registry and other permissions. | PowerShell | Install or run it
+- WSL2 Hyper-V Firewall Manager | https://github.com/ssut/WSL2-HyperV-Firewall-Manager | Manage firewall rules for WSL, with rollback. | Desktop app | Install or run it
+- XDRConverter | https://www.powershellgallery.com/packages/XDRConverter | Convert Defender XDR detection rules between formats. | PowerShell | Install or run it
+- XDRInternals | https://github.com/MSCloudInternals/XDRInternals | Work with the Defender XDR portal from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Zero Trust Assessment | https://github.com/microsoft/zerotrustassessment | Assess tenant settings against Zero Trust guidance. | PowerShell | Install or run it

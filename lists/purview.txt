@@ -1,0 +1,28 @@
+# Purview tools
+
+22 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- AIPService | https://www.powershellgallery.com/packages/AIPService | Manage the Azure Rights Management service behind Purview encryption. | PowerShell | Install or run it | Can change your tenant
+- Compliance to SKU Mapper | https://m365admintools.com/compliance-sku-mapper | Map compliance frameworks to the licences needed. | Web | No access or data needed
+- ComplianceUtility | https://www.powershellgallery.com/packages/ComplianceUtility | Collect logs to troubleshoot Purview labelling. | PowerShell | Install or run it
+- Custom SIT Builder | https://www.thepurviewpractitioner.com/tools/sit-builder | Build and test custom sensitive information types. | Web | Paste or type: not tested
+- DLP Planner | https://www.thepurviewpractitioner.com/tools/dlp | Plan data loss prevention policies. | Web | No access or data needed
+- DLPaC | https://github.com/s0undsystem/DLP-as-Code | Write Purview data loss prevention policies as files, test them and deploy them. | Command line | Install or run it | Can change your tenant
+- Exchange Online PowerShell | https://learn.microsoft.com/en-us/powershell/exchange/exchange-online-powershell-v2 | Manage Exchange Online, and connect to Purview, from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Insider Risk Planner | https://www.thepurviewpractitioner.com/tools/insider-risk | Plan insider risk policies. | Web | No access or data needed
+- Label Decision Builder | https://www.tiagoscarvalho.com/security-compliance/sensitivity-labels-decision-builder-2026 | Work through sensitivity label choices. | Web | No access or data needed
+- Label Policy Planner | https://www.thepurviewpractitioner.com/tools/label-policies | Plan label publishing and auto-labelling. | Web | No access or data needed
+- Label Taxonomy Builder | https://www.thepurviewpractitioner.com/tools/taxonomy | Design a sensitivity label hierarchy. | Web | No access or data needed
+- MPARR Collector | https://github.com/microsoft/Microsoft-Purview-Advanced-Rich-Reports-MPARR-Collector | Gather Purview data for detailed Power BI reports. | PowerShell | Install or run it
+- PAX Cookbook | https://github.com/microsoft/PAX-Cookbook | Turn Copilot audit logs into Power BI dashboards. | Desktop app | Install or run it
+- Purview DLM Diagnostics MCP | https://github.com/microsoft/purview-dlm-mcp | Find out why Purview retention isn't working, using an AI assistant. | AI agent tool | Install or run it
+- Purview eDiscovery CLI | https://github.com/aberoham/ms-purview-cli | Run Purview eDiscovery cases and exports from a terminal. | Command line | Install or run it | Can change your tenant
+- Purview Roles Explorer | https://www.thepurviewpractitioner.com/tools/roles | Find the right Purview role groups. | Web | No access or data needed
+- Purviewer | https://purviewer.dannystewart.com | Analyse Purview audit logs. | Command line | Install or run it
+- PurviewInternals | https://github.com/MSCloudInternals/PurviewInternals | Query the Purview portal from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- PurviewPS | https://github.com/ittytheitstar/PurviewPS | Work with Purview's data governance from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Retention Builder | https://www.thepurviewpractitioner.com/tools/retention | Plan retention policies. | Web | No access or data needed
+- SIT Explorer | https://www.thepurviewpractitioner.com/tools/sit-explorer | Browse sensitive information types. | Web | No access or data needed
+- SIT X-Ray | https://www.thepurviewpractitioner.com/tools/sit-xray | See why a built-in sensitive information type matches. | Web | Paste or type: not tested

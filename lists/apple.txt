@@ -1,0 +1,30 @@
+# Apple tools
+
+24 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+Each line is: name | address | what it does | type | access it needs | other notes.
+Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
+
+- AppPruner | https://github.com/almenscorner/AppPruner | Remove macOS apps and their leftover files. | Command line | Install or run it | Can change your tenant
+- Barkeep | https://github.com/BenStreet365/barkeep | Keep supported apps updated on managed Macs. | Desktop app | Install or run it | Can change your tenant
+- Baseline | https://github.com/SecondSonConsulting/Baseline | Set up new Macs with little or no user input. | Desktop app | Install or run it | Can change your tenant
+- BrowserConfigEditor | https://github.com/gilburns/BrowserConfigEditor/wiki | Build browser policy files for Macs. | Desktop app | Install or run it
+- Checkpoint | https://jordythery.be/checkpoint.html | Compare devices in Apple Business with Intune or Jamf, on a Mac. | Desktop app | Install or run it
+- Cube Explorer for Excel | https://github.com/danaenayati/excel-ssas-mac | Connect Excel for Mac to Analysis Services cubes. | Desktop app | Install or run it
+- Decant | https://github.com/BenStreet365/decant | Install Mac apps from vendor disk images. | Desktop app | Install or run it | Can change your tenant
+- Intune App Wrapping Tool for iOS | https://github.com/microsoftconnect/intune-app-wrapping-tool-ios | Add Intune app protection to in-house iOS apps without changing their code. | Command line | Install or run it
+- Intune Deployer | https://jordythery.be/intune-deployer.html | Send Mac and iPhone settings to Intune from files, on a Mac. | Desktop app | Install or run it | Can change your tenant
+- Intune Onboard | https://jordythery.be/intune-onboard.html | Guide users through enrolling a Mac. | Desktop app | Install or run it
+- Intune PPPC Utility | https://github.com/gilburns/Intune-PPPC-Utility/wiki | Create Mac privacy permission profiles. | Desktop app | Install or run it
+- Intune Profile Converter | https://github.com/gilburns/Intune-Profile-Converter/wiki | Convert Apple configuration profiles for use in Intune. | Desktop app | Install or run it
+- intune-uploader | https://github.com/almenscorner/intune-uploader | Automate uploading Mac apps to Intune. | Command line | Install or run it | Can change your tenant
+- IntuneBrew | https://www.intunebrew.com/ | Deploy macOS apps to Intune. | Web | Needs a sign-in | Can change your tenant
+- IntuneLogWatch | https://github.com/gilburns/IntuneLogWatch | Analyse Intune logs on a Mac. | Desktop app | Install or run it
+- Intuneomator | https://github.com/gilburns/Intuneomator | Automate the life cycle of Mac apps in Intune. | Desktop app | Install or run it | Can change your tenant
+- macOS Device Control Editor | https://macdevicecontrol.sastu-insights.com | Edit Defender device control policies for macOS. | Web | No access or data needed
+- macOSLAPS | https://github.com/joshua-d-miller/macOSLAPS | Rotate a Mac's local admin password and store it for IT. | Command line | Install or run it
+- MacPPPC | https://macpppc.com | Create macOS privacy (PPPC) profiles for Intune. | Web | Sign-in optional | Can change your tenant
+- Microsoft Mac Downloads | https://mofa.cocolabs.dev | Microsoft app downloads and update information for Mac. | Web | No access or data needed
+- SupportCompanion | https://github.com/macadmins/SupportCompanion | Give Mac users quick access to information and fixes. | Desktop app | Install or run it
+- swiftDialog ESP Configurator | https://www.mac-esp.com/ | Build progress dialog packages for Mac enrolment. | Web | Paste or type: not tested
+- Third Party Patcher | https://github.com/gilburns/Third-Party-Patcher | Patch third-party apps on Macs. | Desktop app | Install or run it | Can change your tenant
+- Windows AirPrint Bridge | https://github.com/salmanasmat/Windows-AirPrint-Bridge | Print from Apple devices to any Windows printer. | Command line | Install or run it
