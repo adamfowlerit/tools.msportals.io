@@ -1,6 +1,6 @@
 # Community tools for Microsoft admins
 
-1797 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+1807 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -60,7 +60,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ADSyncTools | https://www.powershellgallery.com/packages/ADSyncTools | Troubleshoot Microsoft Entra Connect. | PowerShell | Install or run it | Can change your tenant
 - ADSys | https://github.com/ubuntu/adsys | Apply Group Policy to Ubuntu computers. | Command line | Install or run it
 - ADTimeline | https://github.com/ANSSI-FR/ADTimeline | Show when Active Directory objects changed, for investigations. | PowerShell | Install or run it
+- Agent 365 Admin MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connect-agent-365-admin-mcp-server | Let an AI assistant list, review and govern the AI agents in your tenant. | AI agent tool | Needs a sign-in | Can change your tenant
 - Agent 365 Bulk Actions | https://github.com/AkramMSFT/Agent365-Bulk-Actions | List, block and retire stale Agent 365 and Copilot agents in bulk. | PowerShell | Install or run it | Can change your tenant
+- Agent 365 Business Analytics MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/business-analytics/advanced/cowork-plugin | Ask an AI assistant about Copilot and agent use, adoption and cost. | AI agent tool | Needs a sign-in
 - AI Readiness Score for Power BI | https://github.com/fowzanmohamed/ai-readiness-score | Check whether Power BI models are ready for Fabric IQ. | Command line | Needs a sign-in
 - AI SQL Refactoring Tool | https://github.com/Savelor/AISQL_Refactoring_Tool | Improve T-SQL code with AI. | Desktop app | Install or run it
 - AI-in-One Dashboard | https://github.com/microsoft/AI-in-One-Dashboard | Power BI report on Microsoft 365 Copilot, Copilot Chat and agent use. | Desktop app | Install or run it
@@ -163,6 +165,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure AI Speech Toolkit | https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit | Try and build apps that use Azure Speech. | Editor extension | Install or run it | Can change your tenant
 - Azure Amortized Cost Management | https://github.com/gitpavleenbali/azure-amortized-cost-management | Get budget alerts that spread reservation costs properly. | Web | Install or run it | Can change your tenant
 - Azure API Center for VS Code | https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center | Find, register and use APIs from Azure API Center. | Editor extension | Install or run it | Can change your tenant
+- Azure API Center MCP Server | https://learn.microsoft.com/en-us/azure/api-center/discover-catalog-mcp-server | Let an AI assistant search your organisation's catalogue of APIs and AI tools. | AI agent tool | Needs a sign-in
 - Azure API Management for VS Code | https://github.com/microsoft/vscode-apimanagement | Manage Azure APIs in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Azure API Management Policy Toolkit | https://github.com/Azure/azure-api-management-policy-toolkit | Write and test API Management policies in C#. | Command line | Install or run it
 - Azure API MCP | https://github.com/Azure/azure-api-mcp | Let an AI assistant run Azure CLI commands, with a read-only mode. | AI agent tool | Install or run it | Can change your tenant
@@ -216,6 +219,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure FinOps Portal | https://github.com/nicolaibaralmueller/azure-finops-portal | See Azure costs, changes and savings across a tenant. | Web | Install or run it
 - Azure Functions Core Tools | https://github.com/Azure/azure-functions-core-tools | Create, test and publish Azure Functions from your computer. | Command line | Install or run it | Can change your tenant
 - Azure Functions for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions | Create, debug and deploy Azure Functions. | Editor extension | Install or run it | Can change your tenant
+- Azure Functions Skills | https://github.com/Azure/azure-functions-skills | Teach AI coding agents how to build and deploy Azure Functions. | AI agent tool | Install or run it
 - Azure Governance Visualizer | https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting | Document Azure management groups, policies and role assignments in one report. | PowerShell | Install or run it
 - Azure Hub & Spoke Lab Builder | https://github.com/PieterbasNagengast/Azure-HubSpoke-LabBuilder | Deploy a test network in Azure with a hub and spokes. | Command line | Install or run it | Can change your tenant
 - Azure Hub Tenant Lookup | https://azurehub.org/tools/tenant-lookup/ | Find a tenant ID from a domain. | Web | Paste or type: not tested
@@ -314,6 +318,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/install | Describe Azure resources in short, readable files and deploy them. | Command line | Install or run it | Can change your tenant
 - Bicep for Visual Studio | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.visualstudiobicep | Write Bicep files in Visual Studio. | Editor extension | Install or run it
 - Bicep for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep | Write Bicep files with checking, completion and a visual view. | Editor extension | Install or run it
+- Bicep MCP Server | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-mcp-server | Help an AI assistant write, check and format Bicep files. | AI agent tool | Install or run it
 - Bicep Tasks for Azure DevOps | https://github.com/piraces/azure-devops-bicep-task | Run Bicep in Azure Pipelines. | Browser extension | Install or run it | Can change your tenant
 - Bicep to Terraform | https://jsontotable.org/bicep-to-terraform | A first draft of Terraform from a Bicep file. | Web | Paste or type: not tested
 - Bicep Toolkit | https://github.com/anthony-c-martin/bicep-toolkit | Create Markdown documentation and more from Bicep files. | Command line | Install or run it
@@ -331,6 +336,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - BuilderVault | https://buildervault.camwow.tv/tools | Formatters, checkers and builders for Power Platform. | Web | Paste or type: not tested | Includes: Adaptive Card Builder for Teams, App.OnStart to Named Formulas Converter, CSV and JSON to Power Fx Table Converter, Dataverse Table Naming Helper, Date Format and Time Zone Tester, Deployment Settings File Generator, Excel Formula to Power Fx Translator, Filter Query Builder, Parse JSON Schema Generator, Power Apps Color Token Generator, Power Apps Delegation Checker, Power Apps Gallery Search and Filter Builder, Power Apps Naming Convention Checker, Power Apps Patch Formula Builder, Power Automate Expression Builder, Power Automate Recurrence Schedule Planner, Power Fx Formatter, Power Fx Regex Tester, Power Platform Error Message Finder, SharePoint Column Formatting JSON Builder, SharePoint HTTP Request Builder, SharePoint Internal Name Helper, Solution Layering Checklist Generator, Trigger Condition Builder
 - Bulk Crap Uninstaller | https://www.bcuninstaller.com/ | Remove many unwanted apps at once. | Desktop app | Install or run it
 - Bulk Solution Exporter | https://github.com/airiclenz/XTB-Bulk-Solution-Exporter | Export and import many Dataverse solutions at once in XrmToolBox. | Desktop app | Needs a sign-in | Can change your tenant
+- Business Central Admin Center MCP Server | https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/administration-center-api-mcp | Let an AI assistant check, copy and update Business Central environments. | AI agent tool | Needs a sign-in | Can change your tenant
 - Business Central Admin MCP | https://github.com/demiliani/D365BCAdminMCP | Let an AI assistant manage Business Central environments. | AI agent tool | Install or run it | Can change your tenant
 - Business Central MCP | https://github.com/SShadowS/business-central-mcp | Let an AI assistant open pages and fill in fields in Business Central. | AI agent tool | Install or run it | Can change your tenant
 - Business Central on Linux | https://github.com/aldevtools/MsDyn365Bc.On.Linux | Run the Business Central server on Linux with Docker. | Command line | Install or run it
@@ -665,6 +671,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Fluent Store | https://github.com/yoshiask/FluentStore | Search the Microsoft Store, WinGet and more together. | Desktop app | Install or run it
 - FluentTaskScheduler | https://github.com/TRGamer-tech/FluentTaskScheduler | A modern view of Windows Task Scheduler. | Desktop app | Install or run it
 - Flux for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=allensandiego.as-azure-devops | Work with Azure DevOps items from VS Code. | Editor extension | Install or run it | Can change your tenant
+- Foundry IQ MCP endpoint | https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-retrieve | Let an AI assistant query a Foundry IQ (Azure AI Search) knowledge base. | AI agent tool | Needs a sign-in
 - Foundry MCP Server | https://learn.microsoft.com/en-us/azure/foundry/mcp/get-started | Let an AI assistant work with your Microsoft Foundry models and agents. | AI agent tool | Needs a sign-in | Can change your tenant
 - Foundry OSD | https://github.com/foundry-osd/foundry | Build USB, ISO or network boot media that installs Windows 11, with a guided screen for technicians. | Desktop app | Install or run it
 - Foundry PTU Calculator | https://ptucalc.com | Compare Azure OpenAI pricing options. | Web | No access or data needed
@@ -682,6 +689,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Git for Command Palette | https://github.com/niels9001/CommandPalette-Git | Open your Git projects from PowerToys Command Palette. | Desktop app | Install or run it
 - Git Repos for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=neilbarkhina.gitdownloadazurerepos | Pick and clone Azure DevOps repositories from VS Code. | Editor extension | Install or run it
 - Git Repository Clone | https://marketplace.visualstudio.com/items?itemName=Febiunz.GitClone | Clone a second repository during a pipeline run. | Azure DevOps extension | Install or run it
+- GitHub Copilot modernization MCP Server | https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview | Help an AI assistant upgrade Java and .NET apps and move them to Azure. | AI agent tool | Install or run it
 - GitHub MCP Server | https://github.com/github/github-mcp-server | Let an AI assistant work with GitHub code, issues and pull requests. | AI agent tool | Needs a sign-in | Can change your tenant
 - GitTools for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=gittools.gittools | Work out version numbers and create release notes in pipelines. | Azure DevOps extension | Install or run it
 - godap | https://github.com/Macmod/godap | Browse and edit Active Directory in a terminal. | Command line | Install or run it | Can change your tenant
@@ -1183,6 +1191,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Posh-ACME.Deploy | https://github.com/rmbolger/Posh-ACME.Deploy | Install certificates into IIS, Exchange, RDP and more. | PowerShell | Install or run it
 - PoshFunctions | https://www.powershellgallery.com/packages/PoshFunctions | More than 250 everyday PowerShell commands. | PowerShell | Install or run it
 - PostgreSQL MCP Server (Microsoft) | https://github.com/microsoft/postgres-mcp | Let an AI assistant query and tune PostgreSQL, including on Azure. | AI agent tool | Install or run it | Can change your tenant
+- Power Apps Canvas Authoring MCP Server | https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-canvas-external-tools | Let an AI assistant build and edit canvas apps open in Power Apps Studio. | AI agent tool | Install or run it | Can change your tenant
 - Power Apps Fusion Studio | https://marketplace.visualstudio.com/items?itemName=VladimiroLuis.powerapps-fusion-studio | Edit Power Apps source files in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Power Automate Desktop MCP | https://github.com/ttiaMa/pad-mcp | Let an AI assistant write Power Automate Desktop flows. | AI agent tool | Install or run it
 - Power Automate Expressions for VS Code | https://github.com/gncnpk/power-automate-expressions | Write Power Automate expressions with completion and checking. | Editor extension | Install or run it
@@ -1190,11 +1199,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Power Automate for desktop | https://learn.microsoft.com/en-us/power-automate/desktop-flows/install | Automate repeated tasks in Windows apps and websites. | Desktop app | Install or run it | Free tier: Running flows yourself is free. Scheduling and sharing need a paid plan
 - Power Automate Tools | https://github.com/rithala/power-automate-tools | Edit a Power Automate flow as JSON in your browser. | Browser extension | Install or run it | Can change your tenant
 - Power BI Agentic Development | https://github.com/data-goblin/power-bi-agentic-development | Teach AI coding assistants to build Power BI models and reports. | AI agent tool | Install or run it | Can change your tenant
+- Power BI Authoring MCP Server | https://learn.microsoft.com/en-us/power-bi/developer/mcp/power-bi-authoring-mcp | Let AI assistants build and change Power BI semantic models. | AI agent tool | Install or run it | Can change your tenant
 - Power BI Desktop | https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop | Build Power BI reports and data models on your computer. | Desktop app | Install or run it | Free tier: The app is free. Sharing reports online usually needs a paid licence
 - Power BI management cmdlets | https://www.powershellgallery.com/packages/MicrosoftPowerBIMgmt | Manage Power BI workspaces, reports and capacities. | PowerShell | Install or run it | Can change your tenant
 - Power BI MCP Server | https://github.com/sulaiman013/powerbi-mcp | Query and change Power BI models from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Power BI Metrics Book | https://github.com/enum-studio/powerbi-metrics-book | Keep a catalogue of your team's Power BI metrics. | Web | Install or run it
-- Power BI Modeling MCP Server | https://github.com/microsoft/powerbi-modeling-mcp | Let AI assistants build and change Power BI semantic models. | AI agent tool | Install or run it | Can change your tenant
 - Power BI PBIP tools | https://github.com/CSalcedoDataBI/powerbi-pbip-tools | Automate changes to Power BI project files. | PowerShell | Install or run it
 - Power BI Report Builder | https://learn.microsoft.com/en-us/power-bi/paginated-reports/report-builder-power-bi | Design printable, page-perfect Power BI reports. | Desktop app | Install or run it
 - Power BI Studio | https://github.com/gbrueckl/PowerBI-VSCode | Manage Power BI workspaces and models from VS Code. | Editor extension | Install or run it | Can change your tenant
@@ -1680,6 +1689,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Windows Backup Restore Tool | https://github.com/abdullah-erturk/Windows-Backup-Restore-Tool | Back up and restore a Windows installation. | Desktop app | Install or run it
 - Windows Diagnostics Toolkit | https://github.com/0x0bug/windows-diagnostics-toolkit | Create security, speed and crash reports for a PC. | PowerShell | Install or run it
 - Windows Enterprise Defaults | https://stealthpuppy.com/defaults/ | Give new Windows machines sensible business defaults. | PowerShell | Install or run it
+- Windows Event Tracing MCP Server | https://www.nuget.org/packages/Microsoft.Windows.EventTracing.MCP | Let an AI assistant analyse Windows performance traces (ETL files). | AI agent tool | Install or run it
 - Windows File Explorer MCP connector | https://learn.microsoft.com/en-us/windows/ai/mcp/file-connector | Let an AI assistant find and work with files on a Windows PC. | AI agent tool | Install or run it
 - Windows Imaging Tools | https://github.com/cloudbase/windows-imaging-tools | Build Windows images for Hyper-V, KVM and VMware. | PowerShell | Install or run it
 - Windows in Docker | https://github.com/dockur/windows | Run Windows inside a Docker container. | Command line | Install or run it

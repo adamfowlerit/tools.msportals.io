@@ -1,6 +1,6 @@
 # Power Platform tools
 
-86 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+87 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -46,6 +46,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PACX | https://github.com/neronotte/Greg.Xrm.Command | Extra Dataverse commands that Microsoft's own tool doesn't have. | Command line | Install or run it | Can change your tenant
 - Paqvilo | https://paqvilo.dev/ | Build and preview Power Pages sites on your own computer. | Editor extension | Install or run it
 - Plugin Trace Viewer | https://github.com/rappen/PluginTraceViewer | Filter and read Dataverse plugin trace logs. | Desktop app | Install or run it
+- Power Apps Canvas Authoring MCP Server | https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-canvas-external-tools | Let an AI assistant build and edit canvas apps open in Power Apps Studio. | AI agent tool | Install or run it | Can change your tenant
 - Power Apps Fusion Studio | https://marketplace.visualstudio.com/items?itemName=VladimiroLuis.powerapps-fusion-studio | Edit Power Apps source files in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Power Automate Desktop MCP | https://github.com/ttiaMa/pad-mcp | Let an AI assistant write Power Automate Desktop flows. | AI agent tool | Install or run it
 - Power Automate Expressions for VS Code | https://github.com/gncnpk/power-automate-expressions | Write Power Automate expressions with completion and checking. | Editor extension | Install or run it

@@ -1,6 +1,6 @@
 # Dynamics 365 tools
 
-73 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+74 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -27,6 +27,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - bc2adls | https://github.com/Bertverbeek4PS/bc2adls | Export Business Central data to Azure Data Lake or a Fabric lakehouse. | Desktop app | Install or run it
 - BcContainerHelper | https://github.com/microsoft/navcontainerhelper | Run Business Central in Docker containers. | PowerShell | Install or run it
 - Bulk Solution Exporter | https://github.com/airiclenz/XTB-Bulk-Solution-Exporter | Export and import many Dataverse solutions at once in XrmToolBox. | Desktop app | Needs a sign-in | Can change your tenant
+- Business Central Admin Center MCP Server | https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/administration-center-api-mcp | Let an AI assistant check, copy and update Business Central environments. | AI agent tool | Needs a sign-in | Can change your tenant
 - Business Central Admin MCP | https://github.com/demiliani/D365BCAdminMCP | Let an AI assistant manage Business Central environments. | AI agent tool | Install or run it | Can change your tenant
 - Business Central MCP | https://github.com/SShadowS/business-central-mcp | Let an AI assistant open pages and fill in fields in Business Central. | AI agent tool | Install or run it | Can change your tenant
 - Business Central on Linux | https://github.com/aldevtools/MsDyn365Bc.On.Linux | Run the Business Central server on Linux with Docker. | Command line | Install or run it

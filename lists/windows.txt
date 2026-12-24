@@ -1,6 +1,6 @@
 # Windows tools
 
-581 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+582 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -488,6 +488,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Windows Backup Restore Tool | https://github.com/abdullah-erturk/Windows-Backup-Restore-Tool | Back up and restore a Windows installation. | Desktop app | Install or run it
 - Windows Diagnostics Toolkit | https://github.com/0x0bug/windows-diagnostics-toolkit | Create security, speed and crash reports for a PC. | PowerShell | Install or run it
 - Windows Enterprise Defaults | https://stealthpuppy.com/defaults/ | Give new Windows machines sensible business defaults. | PowerShell | Install or run it
+- Windows Event Tracing MCP Server | https://www.nuget.org/packages/Microsoft.Windows.EventTracing.MCP | Let an AI assistant analyse Windows performance traces (ETL files). | AI agent tool | Install or run it
 - Windows File Explorer MCP connector | https://learn.microsoft.com/en-us/windows/ai/mcp/file-connector | Let an AI assistant find and work with files on a Windows PC. | AI agent tool | Install or run it
 - Windows Imaging Tools | https://github.com/cloudbase/windows-imaging-tools | Build Windows images for Hyper-V, KVM and VMware. | PowerShell | Install or run it
 - Windows in Docker | https://github.com/dockur/windows | Run Windows inside a Docker container. | Command line | Install or run it

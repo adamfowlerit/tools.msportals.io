@@ -74,11 +74,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PBIX Analyzer | https://github.com/diegomb86/pbix-analyzer | See how the measures in a Power BI file depend on each other. | Web | Install or run it
 - pbix-mcp | https://github.com/d0nk3yhm/pbix-mcp | Let an AI assistant read and edit Power BI files without Power BI Desktop. | AI agent tool | Install or run it
 - Power BI Agentic Development | https://github.com/data-goblin/power-bi-agentic-development | Teach AI coding assistants to build Power BI models and reports. | AI agent tool | Install or run it | Can change your tenant
+- Power BI Authoring MCP Server | https://learn.microsoft.com/en-us/power-bi/developer/mcp/power-bi-authoring-mcp | Let AI assistants build and change Power BI semantic models. | AI agent tool | Install or run it | Can change your tenant
 - Power BI Desktop | https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop | Build Power BI reports and data models on your computer. | Desktop app | Install or run it | Free tier: The app is free. Sharing reports online usually needs a paid licence
 - Power BI management cmdlets | https://www.powershellgallery.com/packages/MicrosoftPowerBIMgmt | Manage Power BI workspaces, reports and capacities. | PowerShell | Install or run it | Can change your tenant
 - Power BI MCP Server | https://github.com/sulaiman013/powerbi-mcp | Query and change Power BI models from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Power BI Metrics Book | https://github.com/enum-studio/powerbi-metrics-book | Keep a catalogue of your team's Power BI metrics. | Web | Install or run it
-- Power BI Modeling MCP Server | https://github.com/microsoft/powerbi-modeling-mcp | Let AI assistants build and change Power BI semantic models. | AI agent tool | Install or run it | Can change your tenant
 - Power BI PBIP tools | https://github.com/CSalcedoDataBI/powerbi-pbip-tools | Automate changes to Power BI project files. | PowerShell | Install or run it
 - Power BI Report Builder | https://learn.microsoft.com/en-us/power-bi/paginated-reports/report-builder-power-bi | Design printable, page-perfect Power BI reports. | Desktop app | Install or run it
 - Power BI Studio | https://github.com/gbrueckl/PowerBI-VSCode | Manage Power BI workspaces and models from VS Code. | Editor extension | Install or run it | Can change your tenant

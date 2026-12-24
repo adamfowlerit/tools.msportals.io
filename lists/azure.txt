@@ -1,6 +1,6 @@
 # Azure tools
 
-374 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+379 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -48,6 +48,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure AI Speech Toolkit | https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit | Try and build apps that use Azure Speech. | Editor extension | Install or run it | Can change your tenant
 - Azure Amortized Cost Management | https://github.com/gitpavleenbali/azure-amortized-cost-management | Get budget alerts that spread reservation costs properly. | Web | Install or run it | Can change your tenant
 - Azure API Center for VS Code | https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center | Find, register and use APIs from Azure API Center. | Editor extension | Install or run it | Can change your tenant
+- Azure API Center MCP Server | https://learn.microsoft.com/en-us/azure/api-center/discover-catalog-mcp-server | Let an AI assistant search your organisation's catalogue of APIs and AI tools. | AI agent tool | Needs a sign-in
 - Azure API Management for VS Code | https://github.com/microsoft/vscode-apimanagement | Manage Azure APIs in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Azure API Management Policy Toolkit | https://github.com/Azure/azure-api-management-policy-toolkit | Write and test API Management policies in C#. | Command line | Install or run it
 - Azure API MCP | https://github.com/Azure/azure-api-mcp | Let an AI assistant run Azure CLI commands, with a read-only mode. | AI agent tool | Install or run it | Can change your tenant
@@ -101,6 +102,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure FinOps Portal | https://github.com/nicolaibaralmueller/azure-finops-portal | See Azure costs, changes and savings across a tenant. | Web | Install or run it
 - Azure Functions Core Tools | https://github.com/Azure/azure-functions-core-tools | Create, test and publish Azure Functions from your computer. | Command line | Install or run it | Can change your tenant
 - Azure Functions for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions | Create, debug and deploy Azure Functions. | Editor extension | Install or run it | Can change your tenant
+- Azure Functions Skills | https://github.com/Azure/azure-functions-skills | Teach AI coding agents how to build and deploy Azure Functions. | AI agent tool | Install or run it
 - Azure Governance Visualizer | https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting | Document Azure management groups, policies and role assignments in one report. | PowerShell | Install or run it
 - Azure Hub & Spoke Lab Builder | https://github.com/PieterbasNagengast/Azure-HubSpoke-LabBuilder | Deploy a test network in Azure with a hub and spokes. | Command line | Install or run it | Can change your tenant
 - Azure Hub Tenant Lookup | https://azurehub.org/tools/tenant-lookup/ | Find a tenant ID from a domain. | Web | Paste or type: not tested
@@ -183,6 +185,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/install | Describe Azure resources in short, readable files and deploy them. | Command line | Install or run it | Can change your tenant
 - Bicep for Visual Studio | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.visualstudiobicep | Write Bicep files in Visual Studio. | Editor extension | Install or run it
 - Bicep for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep | Write Bicep files with checking, completion and a visual view. | Editor extension | Install or run it
+- Bicep MCP Server | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-mcp-server | Help an AI assistant write, check and format Bicep files. | AI agent tool | Install or run it
 - Bicep Tasks for Azure DevOps | https://github.com/piraces/azure-devops-bicep-task | Run Bicep in Azure Pipelines. | Browser extension | Install or run it | Can change your tenant
 - Bicep to Terraform | https://jsontotable.org/bicep-to-terraform | A first draft of Terraform from a Bicep file. | Web | Paste or type: not tested
 - Bicep Toolkit | https://github.com/anthony-c-martin/bicep-toolkit | Create Markdown documentation and more from Bicep files. | Command line | Install or run it
@@ -235,6 +238,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - FinOps toolkit | https://microsoft.github.io/finops-toolkit/ | Reports, workbooks and automation for understanding and cutting Azure costs. | PowerShell | Install or run it
 - Floci AZ | https://floci.io/floci-az/ | Run a local stand-in for Azure services to test against, without an account. | Command line | Install or run it
 - Flux for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=allensandiego.as-azure-devops | Work with Azure DevOps items from VS Code. | Editor extension | Install or run it | Can change your tenant
+- Foundry IQ MCP endpoint | https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-retrieve | Let an AI assistant query a Foundry IQ (Azure AI Search) knowledge base. | AI agent tool | Needs a sign-in
 - Foundry MCP Server | https://learn.microsoft.com/en-us/azure/foundry/mcp/get-started | Let an AI assistant work with your Microsoft Foundry models and agents. | AI agent tool | Needs a sign-in | Can change your tenant
 - Foundry PTU Calculator | https://ptucalc.com | Compare Azure OpenAI pricing options. | Web | No access or data needed
 - Foundry Toolkit for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio | Build and test AI agents and models with Microsoft Foundry. | Editor extension | Install or run it | Can change your tenant
@@ -243,6 +247,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Git Credential Manager | https://github.com/git-ecosystem/git-credential-manager | Sign in to Azure Repos and GitHub from Git safely. | Command line | Install or run it
 - Git Repos for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=neilbarkhina.gitdownloadazurerepos | Pick and clone Azure DevOps repositories from VS Code. | Editor extension | Install or run it
 - Git Repository Clone | https://marketplace.visualstudio.com/items?itemName=Febiunz.GitClone | Clone a second repository during a pipeline run. | Azure DevOps extension | Install or run it
+- GitHub Copilot modernization MCP Server | https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview | Help an AI assistant upgrade Java and .NET apps and move them to Azure. | AI agent tool | Install or run it
 - GitTools for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=gittools.gittools | Work out version numbers and create release notes in pipelines. | Azure DevOps extension | Install or run it
 - GuestConfiguration | https://www.powershellgallery.com/packages/GuestConfiguration | Create Azure machine configuration packages. | PowerShell | Install or run it | Can change your tenant
 - IIS Web App Deployment Using WinRM | https://marketplace.visualstudio.com/items?itemName=ms-vscs-rm.iiswebapp | Deploy websites to IIS and databases to SQL Server from a pipeline. | Azure DevOps extension | Install or run it

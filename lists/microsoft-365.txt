@@ -1,6 +1,6 @@
 # Microsoft 365 tools
 
-202 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+204 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -11,7 +11,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Admin Roles Builder | https://www.tiagoscarvalho.com/security-compliance/microsoft-365-admin-roles-builder-2026 | Design a least privilege admin role model. | Web | No access or data needed
 - AdminDroid Free Edition | https://admindroid.com/pricing | Entra reports and user management for Microsoft 365 admins. | Desktop app | Install or run it | Can change your tenant | Free tier: The free plan has 140+ Entra reports and 60 management actions
 - AdminDroid Graph Explorer | https://admindroid.com/admindroid-graph-explorer-m365 | Run Microsoft Graph queries and see the results as tables. | Web | Access not checked
+- Agent 365 Admin MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connect-agent-365-admin-mcp-server | Let an AI assistant list, review and govern the AI agents in your tenant. | AI agent tool | Needs a sign-in | Can change your tenant
 - Agent 365 Bulk Actions | https://github.com/AkramMSFT/Agent365-Bulk-Actions | List, block and retire stale Agent 365 and Copilot agents in bulk. | PowerShell | Install or run it | Can change your tenant
+- Agent 365 Business Analytics MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/business-analytics/advanced/cowork-plugin | Ask an AI assistant about Copilot and agent use, adoption and cost. | AI agent tool | Needs a sign-in
 - Argus | https://github.com/griffin31-public/argus | Self-hosted Microsoft 365 reports and alerts, with optional fixes. | Web | Install or run it | Can change your tenant
 - AsBuiltReport Veeam Backup for Microsoft 365 | https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VB365 | Document how your Veeam backup for Microsoft 365 is set up. | PowerShell | Install or run it
 - ask-marcel-office | https://github.com/ask-marcel/ask-marcel-office-cli | Read-only command line that lets AI assistants read your Microsoft 365 mail and files. | AI agent tool | Install or run it
