@@ -1,6 +1,6 @@
 # Microsoft 365 tools
 
-215 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+229 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -9,16 +9,19 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - a365cli | https://github.com/sozercan/a365cli | Work with mail, Teams, Planner and more from a terminal. | Command line | Install or run it | Can change your tenant
 - Adjutant | https://github.com/MarimerLLC/adjutant | Give an AI assistant mail, calendars and contacts from several accounts. | AI agent tool | Needs a sign-in
 - Admin Roles Builder | https://www.tiagoscarvalho.com/security-compliance/microsoft-365-admin-roles-builder-2026 | Design a least privilege admin role model. | Web | No access or data needed
+- AdminDroid AI Assistant | https://admindroid.com/admindroid-ai-assistant-m365 | Ask questions about Microsoft 365 and run admin tasks in plain English. | AI agent tool | Install or run it | Can change your tenant
 - AdminDroid Free Edition | https://admindroid.com/pricing | Entra reports and user management for Microsoft 365 admins. | Desktop app | Install or run it | Can change your tenant | Free tier: The free plan has 140+ Entra reports and 60 management actions
 - AdminDroid Graph Explorer | https://admindroid.com/admindroid-graph-explorer-m365 | Run Microsoft Graph queries and see the results as tables. | Web | Access not checked
 - Agent 365 Admin MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connect-agent-365-admin-mcp-server | Let an AI assistant list, review and govern the AI agents in your tenant. | AI agent tool | Needs a sign-in | Can change your tenant
 - Agent 365 Bulk Actions | https://github.com/AkramMSFT/Agent365-Bulk-Actions | List, block and retire stale Agent 365 and Copilot agents in bulk. | PowerShell | Install or run it | Can change your tenant
 - Agent 365 Business Analytics MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/business-analytics/advanced/cowork-plugin | Ask an AI assistant about Copilot and agent use, adoption and cost. | AI agent tool | Needs a sign-in
+- Agent 365 DevTools CLI | https://github.com/microsoft/Agent365-devTools | Set up and publish agents for Microsoft Agent 365. | Command line | Install or run it | Can change your tenant
 - Argus | https://github.com/griffin31-public/argus | Self-hosted Microsoft 365 reports and alerts, with optional fixes. | Web | Install or run it | Can change your tenant
 - AsBuiltReport Veeam Backup for Microsoft 365 | https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VB365 | Document how your Veeam backup for Microsoft 365 is set up. | PowerShell | Install or run it
 - ask-marcel-office | https://github.com/ask-marcel/ask-marcel-office-cli | Read-only command line that lets AI assistants read your Microsoft 365 mail and files. | AI agent tool | Install or run it
 - AuditVane | https://www.auditvane.org/ | Analyse audit and sign-in log exports. | Web | Paste or type: not tested
 - AutoGraphPS | https://github.com/adamedx/autographps | Explore Microsoft Graph from PowerShell as if it were a file system. | PowerShell | Install or run it
+- AutoOffice365 | https://github.com/jmclaren7/auto-office-365 | Install Microsoft 365 apps without editing the Office Deployment Tool's file. | Desktop app | Install or run it
 - Azure DevOps Open in Excel | https://marketplace.visualstudio.com/items?itemName=blueprint.vsts-open-work-items-in-excel | Open work items and query results in Excel. | Azure DevOps extension | Install or run it | Can change your tenant
 - Azure Estate Viewer | https://github.com/cloudwithusamah/AEV | See Microsoft 365, Entra, Intune and Azure in one window. | Desktop app | Install or run it
 - Azure icons for draw.io | https://github.com/dwarfered/azure-architecture-icons-for-drawio | Azure and Microsoft 365 icon libraries that load straight into draw.io. | Web | No access or data needed
@@ -31,6 +34,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Check | https://check.tech/ | Warns people when a page is imitating the Microsoft 365 sign-in. | Browser extension | Install or run it
 - CIPP | https://cipp.app/ | Manage many Microsoft 365 tenants from one place. | Web | Install or run it | Can change your tenant | Free tier: Free if you host it yourself
 - CIPP API module | https://github.com/BNWEIN/CIPPAPIModule | Automate CIPP from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- CIPP MCP server | https://github.com/WYRE-AI/cipp-mcp | Let an AI assistant work with your customers' tenants through CIPP. | AI agent tool | Install or run it | Can change your tenant
 - CLI for Microsoft 365 | https://pnp.github.io/cli-microsoft365/ | Manage a Microsoft 365 tenant from Windows, macOS or Linux. | Command line | Install or run it | Can change your tenant
 - CLI for Microsoft 365 for VS Code | https://github.com/pnp/vscode-cli-microsoft365 | Write CLI for Microsoft 365 scripts faster in VS Code. | Editor extension | Install or run it
 - CLI for Microsoft 365 MCP Server | https://github.com/pnp/cli-microsoft365-mcp-server | Run CLI for Microsoft 365 commands by asking an AI assistant. | AI agent tool | Install or run it | Can change your tenant
@@ -67,12 +71,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Fix-OneDrive-Zip | https://github.com/pmqs/Fix-OneDrive-Zip | Repair large zip files from OneDrive that won't open. | Command line | Install or run it
 - GetCurrent | https://updates.getcurrent.cloud | Dashboard of Message Center changes and updates. | Web | Sign-in optional | Free tier: Has paid tiers
 - graph2otel | https://github.com/rknightion/graph2otel | Send Microsoft 365 metrics and logs to your monitoring system. | Command line | Install or run it
+- GraphMind | https://github.com/askaresh/graphmind | Give an AI assistant up-to-date knowledge of Microsoft Graph. | AI agent tool | Install or run it
 - Greybeard | https://github.com/OpenAdminOS/greybeard | Skills that give your AI assistant Microsoft 365, Intune and Entra admin knowledge. | AI agent tool | Install or run it
 - Guerrilla | https://github.com/jimrtyler/Guerrilla | Read-only security assessment of Active Directory, Entra ID and Microsoft 365. | PowerShell | Install or run it
 - Hawk | https://github.com/T0pCyber/hawk | Collect Microsoft 365 log evidence when you suspect an account is compromised. | PowerShell | Install or run it
 - ImportExcel | https://github.com/dfinke/ImportExcel | Read and write Excel files from PowerShell without Excel. | PowerShell | Install or run it
 - ImRizwan developer tools | https://imrizwan.com/tools | Utilities for SharePoint, SPFx, Power Platform and Microsoft 365 developers. | Web | Paste or type: not tested | Includes: Adaptive Card AI Generator, CAML Query Builder, Graph API Explorer Lite, JSON Column Formatter, M365 Architecture Canvas, Permission Matrix Generator, PnP PowerShell Generator, Power Automate Expressions, Power Automate HTML Table Styler, REST API Builder, SharePoint & Power Platform Error Decoder, Site Script Generator
 - Install Office | https://github.com/farag2/Install-Office | Download and install only the Office apps you choose. | PowerShell | Install or run it
+- IT Partner licensing calculators | https://o365hq.com/tools | Work out what Microsoft 365, Windows Server, SQL Server, Teams Phone and Dynamics 365 licences would cost. | Web | No access or data needed | Includes: CAL Calculator, Copilot Studio Capacity Estimator, Dynamics 365 Licensing Calculator, E5 vs E3 + Add-ons Calculator, ESU Calculator, Microsoft 365 Cost Calculator, SQL Server Licensing Calculator, Teams Phone Licensing Calculator, Visual Studio Calculator, Windows 365 vs Azure Virtual Desktop, Windows Server Licensing Calculator
 - k1drive | https://github.com/kartas39/k1drive | Use OneDrive on Linux with files on demand. | Desktop app | Install or run it | Can change your tenant
 - Killer Tools | https://killertools.net/ | Lookups for Windows errors, events, licence names and Exchange bounces, plus email record checks. | Web | Paste or type: not tested | Includes: Domain Lookup, Email Header Parser, Email Record Generator, Exchange NDR Lookup, Group Policy Reference, Killer Modules, Killer Scripts, M365 License SKU Decoder, PowerShell Builder, Windows Error Code Lookup, Windows Event Lookup
 - Licence Matrix | https://m365admintools.com/license-matrix | Compare plans and pricing. | Web | No access or data needed
@@ -92,6 +98,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - M365 Toolbelt | https://github.com/thesamuelgabor/M365Toolbelt | Launch and update community admin scripts and tools. | Desktop app | Install or run it
 - M365 User Provisioning Portal | https://github.com/eusouzati/m365-user-provisioning-portal | Portal in Portuguese for onboarding and offboarding Microsoft 365 users. | Web | Install or run it | Can change your tenant
 - M365 X-Ray | https://www.m365xray.com/ | Report on people, groups and activity in Microsoft 365 from your own server. | Web | Install or run it
+- m365-copilot-mcp | https://github.com/renepajta/m365-copilot-mcp | Let an AI assistant search SharePoint, email, calendars and Teams meetings through Microsoft 365 Copilot. | AI agent tool | Install or run it
 - m365-mcp | https://github.com/StuMason/m365-mcp | Let an AI assistant read your mail, calendar and Teams. | AI agent tool | Install or run it
 - M365-TenantOps | https://github.com/N7-Technologies/M365-TenantOps | Work in several Microsoft 365 tenants with separate sessions. | PowerShell | Install or run it | Can change your tenant
 - M365.AppContainers | https://github.com/jaloplo/m365.appcontainers | Manage the SharePoint storage behind Loop and Designer. | PowerShell | Install or run it | Can change your tenant
@@ -101,6 +108,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - M365PSProfile | https://www.powershellgallery.com/packages/M365PSProfile/0.5.0 | PowerShell module that keeps your Microsoft 365 modules up to date. | PowerShell | Install or run it
 - M365Triage | https://github.com/marichu-kt/M365Triage | Investigate exported Microsoft 365 logs without a connection. | Command line | Install or run it
 - Maester | https://github.com/maester365/maester | Run automated security tests on your tenant. | PowerShell | Install or run it
+- Maester and UTCM Dashboard | https://github.com/fortytwoservices/kickstarter-maester-and-utcm | Run Maester tests on a schedule and watch Microsoft 365 settings for changes. | Web | Install or run it
 - MarkItDown | https://github.com/microsoft/markitdown | Convert Office files, PDFs and more to Markdown. | Command line | Install or run it
 - MCD | https://mcd.msnugget.com/ | Roadmap dashboard with product timelines. | Web | No access or data needed
 - MCP servers for Office | https://github.com/dosev-ai/mcp-office | Let an AI assistant work with Office files on your computer. | AI agent tool | Install or run it
@@ -117,6 +125,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 Apps packager for Intune | https://github.com/aaronparker/m365apps | Package Microsoft 365 Apps for Intune with your settings. | PowerShell | Install or run it | Can change your tenant
 - Microsoft 365 Assessment tool | https://github.com/pnp/pnpassessment | Find SharePoint features in use that Microsoft is retiring. | Command line | Install or run it
 - Microsoft 365 Compliance for Powerpipe | https://github.com/turbot/steampipe-mod-microsoft365-compliance | Check Microsoft 365 against the CIS benchmark. | Command line | Install or run it
+- Microsoft 365 Copilot Evaluations | https://github.com/microsoft/m365-copilot-eval | Test how well your Microsoft 365 Copilot agents answer. | Command line | Install or run it
 - Microsoft 365 Copilot MCP Server | https://github.com/chenxizhang/m365copilot-mcp | Use Microsoft 365 Copilot search and chat from another AI assistant. | AI agent tool | Install or run it
 - Microsoft 365 Custom CSS Designer | https://ms365-css-designer.vercel.app | Design custom CSS for Microsoft 365 branding. | Web | No access or data needed
 - Microsoft 365 Maps | https://m365maps.com/ | Licensing diagrams and feature comparisons. | Web | No access or data needed
@@ -125,6 +134,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 provider (TerraProvider) | https://github.com/terraprovider/terraform-provider-microsoft365wp | Manage Intune and Entra settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft 365 Visual Roadmap | https://m365vr.gorzelany.net/ | The Microsoft 365 roadmap shown visually. | Web | No access or data needed
 - Microsoft Cloud Logos | http://www.mscloudlogos.com/ | Current and past logos for Microsoft cloud products. | Web | No access or data needed
+- Microsoft Copilot Insights | https://github.com/loryanstrant/MicrosoftCopilot-Insights | Report on who uses Microsoft 365 Copilot and what it costs. | Web | Install or run it
 - Microsoft Docs X-Ray | https://microsoftx.com/ | See what changed on a Microsoft Learn page. | Web | No access or data needed
 - Microsoft Graph Agent Skill | https://graph.pm/ | Gives AI agents searchable knowledge of Microsoft Graph, and can call it. | AI agent tool | Install or run it | Can change your tenant
 - Microsoft Graph Console GUI Search | https://github.com/jorgeasaurus/MgConsoleGuiGraphSearch | Search Microsoft 365 with Graph from the terminal. | PowerShell | Install or run it
@@ -181,6 +191,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Prowler | https://github.com/prowler-cloud/prowler | Check Azure, Microsoft 365 and other clouds against security standards. | Command line | Install or run it | Free tier: The self-hosted version is free; Prowler Cloud is a separate hosted service
 - PSGraphToolbox | https://github.com/alflokken/PSGraphToolbox | Batch, sync and report on Microsoft Graph data from PowerShell. | PowerShell | Install or run it
 - PSWriteOffice | https://www.powershellgallery.com/packages/PSWriteOffice | Create Word, Excel and PowerPoint files without Office. | PowerShell | Install or run it
+- Push to PoSh | https://chromewebstore.google.com/detail/pojgaofodfgdfmjbhiiebcocnncmbmjb | Turns what you do in the Microsoft 365 and Azure admin centers into a PowerShell script. | Browser extension | Install or run it
 - QuickLook Office Viewer | https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer | Preview Word, Excel and PowerPoint files in QuickLook without Office. | Desktop app | Install or run it
 - RVA Tech Visions IT Tools Center | https://tools.rvatechvisions.com/ | Load an export from your tenant or servers and get a health or security report. | Web | Paste or type: not tested | Includes: Account lockout troubleshooter, Active Directory health check, Active Directory hygiene check, AD and Exchange retirement planner, App registrations and consent, Azure cost and right-sizing check, Certificate expiry check, Conditional Access assessment, Copilot readiness and oversharing, DHCP scope utilization check, DNS server health check, Email domain security check, Email gateway to Defender migration, Enterprise app clean-up, Entra and Exchange group clean-up, Entra Connect Sync health check, Exchange dependency analyzer, Exchange Online mail flow review, Exchange transport health check, External sharing exposure, File share permission and data audit, Group Policy health check, Group Policy to Intune planner, Hyper-V capacity check, Intune device health check, Kerberos RC4 readiness check, LAPS and BitLocker key coverage, Mail forwarding and Inbox rule check, Mailbox storage and archive check, MFA coverage gap report, Microsoft 365 backup readiness, Microsoft 365 feature adoption check, Microsoft Secure Score review, Microsoft Sentinel cost estimator, NTLM and LDAP signing readiness, Policy coverage check, Print server audit, Privileged role check, Public DNS and domain health check, Purview data protection readiness, Secure Boot certificate check, Service account audit, SharePoint and OneDrive storage check, SQL Server health check, Stale user and guest accounts, Teams and Groups sprawl check, Virtual infrastructure map, Windows Server end-of-life check, Windows version and update check
 - ScanRelay | https://scanrelay.infinihash.com/ | Keep scan-to-email working without basic authentication. | Command line | Install or run it
@@ -195,7 +206,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SMB Best Practice Tool | https://github.com/amirjafarian/SMBBestPracticeTool | Set up a small business Microsoft 365 tenant to Microsoft's recommended baselines. | PowerShell | Install or run it | Can change your tenant
 - SMTP OAuth Relay | https://justiniven.github.io/smtp-oauth-relay/ | Let printers and older apps send mail through Microsoft 365 without basic authentication. | Command line | Install or run it
 - SMTP2Graph | https://www.smtp2graph.com/ | Relay mail from printers and older apps through Microsoft 365. | Desktop app | Install or run it
+- Syskit Agent Registry | https://agent365registry.syskit.com | List the Copilot agents in your tenant, with their owners and risks. | Web | Needs a sign-in | Can change your tenant
+- Syskit M365 Risk Assessment | https://assess.syskit.com | Scan your tenant for risky sharing, ownerless teams, admin roles and unused licences. | Web | Needs a sign-in
 - Tenant Availability Check | https://o365.rocks | Check whether a tenant name is available. | Web | Paste or type: sends to its server
+- Tenant Banner for Microsoft 365 | https://chromewebstore.google.com/detail/dopnoeibgjdmeklgimjagjhhaocoodgk | Shows a banner in the Microsoft 365 admin portals so you know which tenant you're in. | Browser extension | Install or run it | Free tier: Free for up to 5 tenants.
 - Tenant Management Framework | https://github.com/ATVWGS/tenant-management-framework | Manage Entra and Microsoft 365 settings as configuration files. | PowerShell | Install or run it | Can change your tenant
 - TenantBaseline | https://www.tenantbaseline.com/ | Watch tenant settings and report when they drift from your baseline. | PowerShell | Install or run it | Can change your tenant
 - TenantLens | https://github.com/xGreeny/tenant-lens | Document a tenant and see what has changed since last time, read-only. | PowerShell | Install or run it

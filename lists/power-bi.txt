@@ -1,6 +1,6 @@
 # Power BI tools
 
-99 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+103 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -29,6 +29,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Fabric Data Engineering for VS Code | https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse | Edit and run Microsoft Fabric notebooks and Spark jobs. | Editor extension | Install or run it | Can change your tenant
 - Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
 - Fabric Data Warehouse MCP Server | https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server | Let an AI assistant run T-SQL against a Fabric warehouse. | AI agent tool | Needs a sign-in | Can change your tenant
+- Fabric Governance Hub | https://github.com/misantibanez/fabric-governance-hub | Set up, govern and map Microsoft Fabric workspaces. | Web | Install or run it | Can change your tenant
 - Fabric IQ MCP Server | https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp | Let an AI assistant answer questions from Power BI reports and models. | AI agent tool | Needs a sign-in
 - Fabric Lakehouse Developer | https://marketplace.visualstudio.com/items?itemName=ShasVaddi.fabric-lakehouse-developer | Build Fabric lakehouses, pipelines and models in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Fabric MCP Server (local) | https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/pro-dev-local/overview-local-mcp-server | Let an AI assistant use Fabric API guidance and OneLake files. | AI agent tool | Install or run it | Can change your tenant
@@ -71,6 +72,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PBIP Impact Analyzer | https://jonathanjihwankim.github.io/pbip-impact-analyzer/ | See what breaks before you rename things in a Power BI model. | Web | Paste or type: not tested
 - PBIP Lineage Explorer | https://jonathanjihwankim.github.io/pbip-lineage-explorer/ | Trace where Power BI measures get their data. | Web | Paste or type: not tested
 - PBIP Studio | https://github.com/mohammedadnant/pbip-studio | Edit and check Power BI projects and move their data sources. | Desktop app | Install or run it
+- PBIR Design Analyzer | https://github.com/bulova23/pbir-design-analyzer | Review the design of Power BI reports in VS Code. | Editor extension | Install or run it
 - pbir-utils | https://github.com/akhilannan/pbir-utils | Automate repeated clean-up jobs in Power BI report files. | Command line | Install or run it
 - PBIX Analyzer | https://github.com/diegomb86/pbix-analyzer | See how the measures in a Power BI file depend on each other. | Web | Install or run it
 - pbix-mcp | https://github.com/d0nk3yhm/pbix-mcp | Let an AI assistant read and edit Power BI files without Power BI Desktop. | AI agent tool | Install or run it
@@ -80,8 +82,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Power BI management cmdlets | https://www.powershellgallery.com/packages/MicrosoftPowerBIMgmt | Manage Power BI workspaces, reports and capacities. | PowerShell | Install or run it | Can change your tenant
 - Power BI MCP Server | https://github.com/sulaiman013/powerbi-mcp | Query and change Power BI models from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Power BI Metrics Book | https://github.com/enum-studio/powerbi-metrics-book | Keep a catalogue of your team's Power BI metrics. | Web | Install or run it
+- Power BI Model Catalog | https://github.com/datadinnerparty/pbimodelcatalog | Document a Power BI model for the people who use it. | Desktop app | Install or run it
 - Power BI PBIP tools | https://github.com/CSalcedoDataBI/powerbi-pbip-tools | Automate changes to Power BI project files. | PowerShell | Install or run it
 - Power BI Report Builder | https://learn.microsoft.com/en-us/power-bi/paginated-reports/report-builder-power-bi | Design printable, page-perfect Power BI reports. | Desktop app | Install or run it
+- Power BI Report Server Monitoring | https://github.com/MostafaTabiefar/Report-Server-Monitoring | See who uses your Power BI Report Server and which refreshes fail. | Desktop app | Install or run it
 - Power BI Studio | https://github.com/gbrueckl/PowerBI-VSCode | Manage Power BI workspaces and models from VS Code. | Editor extension | Install or run it | Can change your tenant
 - Power BI Visual Tools | https://github.com/microsoft/PowerBI-visuals-tools | Create and package your own Power BI visuals. | Command line | Install or run it
 - Power BI VS Code Extension Pack | https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode-extensionpack | Installs a set of Power BI extensions for VS Code. | Editor extension | Install or run it

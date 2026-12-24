@@ -1,12 +1,13 @@
 # Exchange tools
 
-55 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+62 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - Adjutant | https://github.com/MarimerLLC/adjutant | Give an AI assistant mail, calendars and contacts from several accounts. | AI agent tool | Needs a sign-in
 - AdminToolbox | https://www.powershellgallery.com/packages/AdminToolbox | A set of everyday admin commands. | PowerShell | Install or run it | Can change your tenant
 - CalCheck | https://www.microsoft.com/en-us/download/details.aspx?id=28786 | Check an Outlook calendar for damaged items and other problems. | Command line | Install or run it
+- CleanHeader | https://chromewebstore.google.com/detail/pohhaojbkjkidgkckimnllekcdegejpo | Read email headers and see why a message failed or was delayed. | Browser extension | Install or run it
 - CodeTwo free tools | https://www.codetwo.com/freeware/ | Back up Microsoft 365 data and bulk load staff photos. | Desktop app | Install or run it | Can change your tenant | Includes: Active Directory Photos, Backup for Office 365, User Photos for Office 365
 - Connect-Office365Services | https://github.com/michelderooij/Connect-Office365Services | Connect to Microsoft 365 services and keep their modules up to date. | PowerShell | Install or run it
 - ContinuMail Converter | https://www.continumail.com/ | Turn mbox mail archives and Thunderbird profiles into Outlook PST files. | Desktop app | Install or run it
@@ -21,6 +22,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Email OAuth 2.0 Proxy | https://github.com/simonrob/email-oauth2-proxy | Let older mail apps sign in to Microsoft 365 with modern authentication. | Desktop app | Install or run it
 - Error Code Lookup | https://www.cloudekhosting.com/tools/microsoft-error-code-explainer.html | Explain delivery, sign-in and Windows error codes. | Web | Paste or type: not tested
 - EWS AppID Lookup | https://ewsappid.com/ | Find which app is behind an ID in the Exchange Web Services usage report. | Web | Paste or type: nothing sent in our test | Free tier: Extra reporting is paid, from $49 per tenant
+- Exchange Certificate Swap | https://github.com/LoneRiderOH/exchange-cert-swap | Replace the public certificate on Exchange Server 2016, 2019 and SE. | PowerShell | Install or run it
 - Exchange Mailbox SOA Manager | https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager | See and switch where each hybrid mailbox is managed. | PowerShell | Install or run it | Can change your tenant
 - Exchange Online PowerShell | https://learn.microsoft.com/en-us/powershell/exchange/exchange-online-powershell-v2 | Manage Exchange Online, and connect to Purview, from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - Exchange Reporter | https://github.com/FrankysWeb/Exchange-Reporter | Email yourself regular statistics about Exchange Server. | PowerShell | Install or run it
@@ -45,6 +47,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - O365Synchronizer | https://github.com/EvotecIT/O365Synchronizer | Copy staff and guest contacts into people's mailboxes. | PowerShell | Install or run it | Can change your tenant
 - Office Inspectors for Fiddler | https://github.com/OfficeDev/Office-Inspectors-for-Fiddler | Read Outlook, Exchange and Office traffic in Fiddler. | Desktop app | Install or run it
 - ORCA | https://github.com/cammurray/orca | Compare Defender for Office 365 settings with recommended practice. | PowerShell | Install or run it
+- OST/PST Studio | https://github.com/wildbondinteractive/OST-PST-Studio | Open, convert, repair and export Outlook OST and PST files. | Desktop app | Install or run it
 - Outlook Assistant | https://github.com/littlebearapps/outlook-assistant | Manage Outlook mail, calendar and contacts from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Outlook Classic MCP | https://github.com/anasahmed07/Outlook-Classic-MCP | Let an AI assistant use classic Outlook on your computer. | AI agent tool | Install or run it
 - Outlook Local MCP | https://github.com/desek/outlook-local-mcp | Let an AI assistant use Outlook mail and calendars. | AI agent tool | Needs a sign-in
@@ -52,6 +55,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Outlook to Azure DevOps | https://github.com/amd989/OutlookADOIntegration | Attach emails to Azure DevOps work items. | Editor extension | Install or run it | Can change your tenant
 - PS.MTA-STS | https://www.powershellgallery.com/packages/PS.MTA-STS | Set up MTA-STS email security for Exchange Online. | PowerShell | Install or run it | Can change your tenant
 - PSBlackListChecker | https://github.com/EvotecIT/PSBlackListChecker | Check whether an IP address is on email blocklists. | PowerShell | Install or run it
+- PST to EML Converter | https://github.com/kgounaris/pst-to-eml-converter | Convert Outlook PST files to EML files, keeping the folders. | Desktop app | Install or run it
+- PST to mbox Converter | https://github.com/Jerome2606/PstMboxConverter | Convert Outlook PST files to mbox files. | Command line | Install or run it
+- PST Viewer | https://github.com/mariokernich/pst-viewer | Open and search Outlook data files without changing them. | Desktop app | Install or run it
+- pstfree | https://github.com/sp00nznet/pstfree | Read, export and repair Outlook PST and OST files. | Desktop app | Install or run it
 - RVA Tech Visions IT Tools Center | https://tools.rvatechvisions.com/ | Load an export from your tenant or servers and get a health or security report. | Web | Paste or type: not tested | Includes: Account lockout troubleshooter, Active Directory health check, Active Directory hygiene check, AD and Exchange retirement planner, App registrations and consent, Azure cost and right-sizing check, Certificate expiry check, Conditional Access assessment, Copilot readiness and oversharing, DHCP scope utilization check, DNS server health check, Email domain security check, Email gateway to Defender migration, Enterprise app clean-up, Entra and Exchange group clean-up, Entra Connect Sync health check, Exchange dependency analyzer, Exchange Online mail flow review, Exchange transport health check, External sharing exposure, File share permission and data audit, Group Policy health check, Group Policy to Intune planner, Hyper-V capacity check, Intune device health check, Kerberos RC4 readiness check, LAPS and BitLocker key coverage, Mail forwarding and Inbox rule check, Mailbox storage and archive check, MFA coverage gap report, Microsoft 365 backup readiness, Microsoft 365 feature adoption check, Microsoft Secure Score review, Microsoft Sentinel cost estimator, NTLM and LDAP signing readiness, Policy coverage check, Print server audit, Privileged role check, Public DNS and domain health check, Purview data protection readiness, Secure Boot certificate check, Service account audit, SharePoint and OneDrive storage check, SQL Server health check, Stale user and guest accounts, Teams and Groups sprawl check, Virtual infrastructure map, Windows Server end-of-life check, Windows version and update check
 - ScanRelay | https://scanrelay.infinihash.com/ | Keep scan-to-email working without basic authentication. | Command line | Install or run it
 - SeanShares Microsoft 365 tools | https://seanshares.com/microsoft-365-tools/ | Check tenant names, decode licence SKUs, read email headers and look up sign-in errors. | Web | Paste or type: not tested | Includes: AADSTS Error Code Lookup, M365 Graph Permissions Lookup, M365 License SKU Lookup, Microsoft 365 Email Header Analyzer, Microsoft 365 Tenant Name Check

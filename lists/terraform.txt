@@ -1,12 +1,13 @@
 # Terraform tools
 
-42 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+44 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - ARM to Terraform | https://jsontotable.org/arm-to-terraform | A first draft of Terraform from an ARM template. | Web | Paste or type: not tested
 - Atlantis | https://github.com/runatlantis/atlantis | Run Terraform from pull requests, self-hosted. | Command line | Install or run it | Can change your tenant
 - AzAPI provider | https://registry.terraform.io/providers/Azure/azapi/latest | Use any Azure API from Terraform, including new features. | Terraform provider | Install or run it | Can change your tenant
+- aztfmigrate | https://github.com/Azure/aztfmigrate | Move Terraform resources between the AzAPI and AzureRM providers. | Command line | Install or run it
 - aztfmove | https://github.com/aristosvo/aztfmove | Move Azure resources and keep Terraform state in step. | Command line | Install or run it | Can change your tenant
 - aztft | https://github.com/magodo/aztft | Find the Terraform resource type for an Azure resource ID. | Command line | Install or run it
 - Azure DevOps provider | https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs | Manage Azure DevOps projects, repositories and pipelines with Terraform. | Terraform provider | Install or run it | Can change your tenant
@@ -45,4 +46,5 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - tfplan2md | https://github.com/oocx/tfplan2md | Turn Terraform plans into readable Markdown for pull requests. | Command line | Install or run it
 - tfupdate | https://github.com/minamijoyo/tfupdate | Update version constraints. | Command line | Install or run it
 - Trivy | https://github.com/aquasecurity/trivy | Scan infrastructure code for security problems. | Command line | Install or run it
+- WinDNS provider | https://github.com/nrkno/terraform-provider-windns | Manage Windows DNS server records with Terraform. | Terraform provider | Install or run it
 - Zactra Terraform Plan Viewer | https://tools.zactra.com/terraform-plan-viewer | View a plan in a structured layout. | Web | Paste or type: not tested

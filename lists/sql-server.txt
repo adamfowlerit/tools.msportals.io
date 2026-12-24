@@ -1,15 +1,18 @@
 # SQL Server tools
 
-130 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+149 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - AI SQL Refactoring Tool | https://github.com/Savelor/AISQL_Refactoring_Tool | Improve T-SQL code with AI. | Desktop app | Install or run it
+- AI SQL Tuner Index Tuner | https://github.com/AI-SQL-Tuner/aisqltuner-index-tuner | Get AI index suggestions from a stored procedure in SQL Server. | Command line | Install or run it
 - Analysis Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftAnalysisServicesModelingProjects2022 | Design Analysis Services models in Visual Studio. | Editor extension | Install or run it
 - Axial SQL Tools | https://github.com/Axial-SQL/AxialSqlTools | Add productivity features to SQL Server Management Studio. | Editor extension | Install or run it
+- Azure SQL Connectivity Checker | https://github.com/Azure/SQL-Connectivity-Checker | Find out why a machine can't connect to Azure SQL. | PowerShell | Install or run it
 - Azure SQL Deploy | https://github.com/Azure/sql-action | Deploy database changes from GitHub. | Command line | Install or run it | Can change your tenant
 - BarSQL | https://github.com/Bare7a/BarSQL | Query and browse SQL Server and other databases. | Desktop app | Install or run it
 - Beekeeper Studio | https://www.beekeeperstudio.io | Query and edit SQL Server and other databases. | Desktop app | Install or run it | Free tier: Community edition. Some features and databases need a paid plan
+- CodeDB Lens | https://github.com/codedb-io/codedb-lens | Check the health of a SQL Server or PostgreSQL database without changing it. | Command line | Install or run it
 - Cube Explorer for Excel | https://github.com/danaenayati/excel-ssas-mac | Connect Excel for Mac to Analysis Services cubes. | Desktop app | Install or run it
 - Culprit SQL Studio | https://github.com/culpritsql/culprit-sql-studio | Find what is slowing down SQL Server and other databases. | Desktop app | Install or run it
 - D365FO Database Sync Tool | https://github.com/TrudAX/D365FO-DB-Sync | Copy Finance and Operations data to a local test database. | Desktop app | Install or run it
@@ -23,6 +26,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DBA database | https://github.com/amtwo/dba-database | Helper procedures and community tools for running SQL Server. | Command line | Install or run it
 - DBA MultiTool | https://github.com/lowlydba/dba-multitool | Document and tune SQL Server databases. | Command line | Install or run it
 - dbachecks | https://www.powershellgallery.com/packages/dbachecks | Check that SQL Server follows good practice. | PowerShell | Install or run it
+- DbaClientX | https://github.com/EvotecIT/DbaClientX | Run SQL Server queries from PowerShell. | PowerShell | Install or run it
 - dbaclone | https://github.com/dataplat/dbaclone | Make small, quick copies of SQL Server databases for testing. | PowerShell | Install or run it
 - dbatools | https://dbatools.io/ | Migrate, back up, test and manage SQL Server from PowerShell. | PowerShell | Install or run it
 - DBCode | https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode | Browse, query and edit SQL Server and other databases in VS Code. | Editor extension | Install or run it | Free tier: Core features are free, including for commercial use. Paid plans add more
@@ -48,6 +52,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Light Query Profiler for VS Code | https://marketplace.visualstudio.com/items?itemName=brandochn.light-query-profiler | Watch queries on SQL Server and Azure SQL Database. | Editor extension | Install or run it
 - Locus | https://github.com/sao-coding/locus | Work with databases in a fast Windows app. | Desktop app | Install or run it
 - MCP SQL Server | https://github.com/bilims/mcp-sqlserver | Read-only SQL Server queries from an AI assistant. | AI agent tool | Install or run it
+- Microsoft SQL agent skills | https://github.com/microsoft/microsoft-sql | Help an AI assistant run and develop for SQL Server and Azure SQL. | AI agent tool | Install or run it
 - Mostly On | https://github.com/strdco/mostly-on | Back up SQL Server and ship logs without SQL Server Agent. | Desktop app | Install or run it
 - MS SQL Manager | https://github.com/jakubkozera/vsc-ms-sql-manager | Manage SQL Server databases in VS Code. | Editor extension | Install or run it
 - MSSQL for VS Code | https://github.com/microsoft/vscode-mssql | Query and manage SQL Server and Azure SQL in VS Code. | Editor extension | Install or run it | Can change your tenant
@@ -57,17 +62,22 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - mssql.nvim | https://github.com/Kurren123/mssql.nvim | Query SQL Server from Neovim. | Editor extension | Install or run it
 - mssqlsuite | https://github.com/potatoqualitee/mssqlsuite | Install SQL Server and its tools in a GitHub workflow. | Command line | Install or run it
 - OpenDBDiff | https://github.com/OpenDBDiff/OpenDBDiff | Compare two SQL Server databases and script the differences. | Desktop app | Install or run it
+- Opserver | https://github.com/opserver/Opserver | Monitor SQL Server, Redis and more from one dashboard. | Web | Install or run it
+- Planizer | https://github.com/mustafaabasaran/planizer | Check T-SQL changes for locks and other risks before you run them. | Command line | Install or run it
 - PlatypusDB | https://github.com/platypus-labs/platypus-db | A lightweight client for SQL Server and other databases. | Desktop app | Install or run it
 - Poor Man's T-SQL Formatter for VS Code | https://marketplace.visualstudio.com/items?itemName=WiiMusic.poor-mans-t-sql-formatter-vscode-wiimusic | Format T-SQL code in VS Code. | Editor extension | Install or run it
+- Power BI Report Server Monitoring | https://github.com/MostafaTabiefar/Report-Server-Monitoring | See who uses your Power BI Report Server and which refreshes fail. | Desktop app | Install or run it
 - Project Nami | https://github.com/ProjectNami/projectnami | Run WordPress on SQL Server or Azure SQL. | Web | Install or run it
 - PSBlitz | https://github.com/VladDBA/PSBlitz | Check SQL Server health and performance in one report. | PowerShell | Install or run it
 - PsDac | https://www.powershellgallery.com/packages/PsDac | Deploy and export SQL Server databases as packages. | PowerShell | Install or run it
 - PsSmo | https://www.powershellgallery.com/packages/PsSmo | Manage SQL Server objects from PowerShell. | PowerShell | Install or run it
 - PsSqlClient | https://www.powershellgallery.com/packages/PsSqlClient | Query SQL Server from PowerShell. | PowerShell | Install or run it
+- QPI | https://github.com/JocaPC/qpi | Scripts installed in a database that show waits, queries and I/O performance. | Command line | Install or run it
 - RDLC Report Designer | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftRdlcReportDesignerforVisualStudio2022 | Design RDLC reports for .NET apps in Visual Studio. | Editor extension | Install or run it
 - Reporting Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftReportProjectsforVisualStudio2022 | Design SQL Server Reporting Services reports in Visual Studio. | Editor extension | Install or run it
 - ReportingServicesTools | https://www.powershellgallery.com/packages/ReportingServicesTools | Manage SQL Server Reporting Services in bulk. | PowerShell | Install or run it
 - RestDb | https://github.com/jchristn/RestDb | Put a web API in front of SQL Server tables. | Web | Install or run it
+- Rivet | https://github.com/webmd-health-services/Rivet | Manage SQL Server schema changes with PowerShell migrations. | PowerShell | Install or run it
 - SCD Merge Wizard | https://github.com/azure-player/SCD-Merge-Wizard | Create T-SQL merge statements between two tables. | Desktop app | Install or run it
 - Schema Zen | https://github.com/sethreno/schemazen | Script a SQL Server database to files and create it again. | Command line | Install or run it
 - Schema3D | https://schema3d.com | Explore a database schema in 3D from pasted T-SQL. | Web | Paste or type: not tested
@@ -75,6 +85,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Setup SSIS DevOps Tools action | https://github.com/jonlabelle/setup-ssis-devops-tools | Install Microsoft's SSIS DevOps Tools in GitHub Actions. | Command line | Install or run it
 - SolarWinds free tools | https://www.solarwinds.com/free-tools | Small tools for networks, Active Directory, Windows event logs and SQL Server. | Desktop app | Install or run it | Includes: Access Rights Auditor, Admin Bundle for Active Directory, Advanced Subnet Calculator, DBA xPress, Event Log Forwarder for Windows, Flow Tool Bundle, FTP Voyager, GNS3 Network Emulator, Kiwi Syslog Server Free Edition, NetFlow Configurator, Permissions Analyzer for Active Directory, Plan Explorer, SFTP/SCP Server, Solar-PuTTY, TFTP Server, Traceroute NG
 - sp_WhoIsActive | https://github.com/amachanic/sp_whoisactive | See what is running on a SQL Server right now. | Command line | Install or run it
+- SQL Build Manager | https://github.com/mmckechney/SqlBuildManager | Package database changes and deploy them to many SQL Server databases at once. | Desktop app | Install or run it
 - SQL Database Projects for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-database-projects-vscode | Build and publish SQL Server database schemas as projects. | Editor extension | Install or run it
 - SQL Format | https://github.com/benlaan/sqlformat | Tidy up T-SQL code. | Command line | Install or run it
 - SQL Index Manager | https://github.com/sergiisyrovatchenko/SQLIndexManager | Find and fix fragmented indexes in SQL Server and Azure SQL. | Desktop app | Install or run it
@@ -84,9 +95,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Nexus | https://github.com/microsoft/SqlNexus | Analyse SQL Server performance data to find the cause of slowness. | Desktop app | Install or run it
 - SQL Project Power Tools | https://github.com/ErikEJ/SqlProjectPowerTools | Add helpful features to SQL database projects in Visual Studio. | Editor extension | Install or run it
 - SQL Prompt for VS Code | https://marketplace.visualstudio.com/items?itemName=borile91.vscode-sqlprompt | T-SQL completion based on your database's own tables. | Editor extension | Install or run it
+- SQL Query Stress | https://github.com/ErikEJ/SqlQueryStress | Load test a SQL Server query. | Desktop app | Install or run it
 - SQL Schema Compare | https://github.com/TiCodeX/SQLSchemaCompare | Compare two databases and script the differences. | Desktop app | Install or run it
+- SQL Script Toolkit | https://github.com/jsantos1402/sql-script-toolkit | Browse, script and compare SQL Server databases in VS Code. | Editor extension | Install or run it
 - SQL Scripts Manager | https://www.red-gate.com/products/free-tools/ | Run ready-made SQL Server scripts written by experts. | Desktop app | Install or run it
 - SQL Search | https://marketplace.visualstudio.com/items?itemName=vs-publisher-306627.RedgateSQLSearch | Find SQL Server objects by text in Visual Studio and SSMS. | Editor extension | Install or run it
+- SQL Sentinel | https://github.com/tkmawarire/sql-sentinel | Let an AI assistant monitor and diagnose SQL Server. | AI agent tool | Install or run it
 - SQL Server AG Monitor | https://github.com/HannahVernon/SqlServerAgMonitor | Monitor SQL Server availability groups live. | Desktop app | Install or run it
 - SQL Server Agent for VS Code | https://marketplace.visualstudio.com/items?itemName=pmandosi.sqlserver-agent | Manage SQL Server Agent jobs, alerts and schedules. | Editor extension | Install or run it
 - SQL Server First Responder Kit | https://github.com/BrentOzarULTD/SQL-Server-First-Responder-Kit | Health and performance checks for SQL Server. | Command line | Install or run it | Includes: sp_Blitz, sp_BlitzCache, sp_BlitzFirst, sp_BlitzIndex, sp_BlitzLock, sp_BlitzWho
@@ -102,12 +116,15 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Server Performance Monitor | https://github.com/erikdarlingdata/PerformanceMonitor | Monitor SQL Server performance, with alerts and query plans. | Desktop app | Install or run it
 - SQL Server PowerShell | https://learn.microsoft.com/en-us/powershell/sql-server/sql-server-powershell | Manage SQL Server from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - SQL Server Profiler Tool | https://marketplace.visualstudio.com/items?itemName=epolicardo.sql-server-profiler-tool | Capture SQL Server queries live using Extended Events. | Editor extension | Install or run it
+- SQL Server skills | https://github.com/vince-winkintel/sql-server-skills | Help an AI assistant diagnose SQL Server performance. | AI agent tool | Install or run it
 - SQL Studio | https://github.com/frectonz/sql-studio | Browse SQL Server and other databases from one small program. | Web | Install or run it
 - SQL Workload Engineering | https://github.com/microsoft/sqlsimtools | Load test SQL Server and Azure SQL. | Command line | Install or run it
 - sql-formatter-plus | https://marketplace.visualstudio.com/items?itemName=MuhammadBadar.sql-formatter-plus | Format T-SQL files or selections. | Editor extension | Install or run it
+- SqlAugur | https://github.com/mbentham/SqlAugur | Give an AI assistant read-only access to SQL Server. | AI agent tool | Install or run it
 - SQLBI Whiteboard | https://whiteboard.sqlbi.com/ | Whiteboard for teaching DAX, SQL and data modelling. | Desktop app | Install or run it
 - sqlcmd | https://github.com/microsoft/go-sqlcmd | Run SQL Server queries and start test databases from a terminal. | Command line | Install or run it | Can change your tenant
 - SqlDatabase | https://www.powershellgallery.com/packages/SqlDatabase | Create and upgrade databases with scripts. | PowerShell | Install or run it
+- SqlDbAid | https://github.com/flashmood69/SqlDbAid | Compare schemas, script objects and check performance in SQL Server. | Desktop app | Install or run it
 - sqldef | https://github.com/sqldef/sqldef | Keep a database's structure in step with a SQL file. | Command line | Install or run it
 - SQLExtended | https://github.com/jamtheradar/SQLExtended | Add search, formatting and more to SSMS. | Editor extension | Install or run it
 - SQLite and SQL Server Compact Toolbox | https://github.com/ErikEJ/SqlCeToolbox | Work with SQLite and SQL Server Compact databases in Visual Studio and SSMS. | Editor extension | Install or run it
@@ -115,6 +132,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SqlServer-Version-Management | https://www.powershellgallery.com/packages/SqlServer-Version-Management | Install and manage different SQL Server versions. | PowerShell | Install or run it
 - SqlServerDsc | https://github.com/dsccommunity/SqlServerDsc | Install and configure SQL Server with DSC. | PowerShell | Install or run it
 - SQLTools | https://github.com/mtxr/vscode-sqltools | Query SQL Server and other databases in VS Code. | Editor extension | Install or run it
+- SQLTriage | https://github.com/SQLAdrian/SQLTriage | Check SQL Server against more than 500 security and compliance checks. | Desktop app | Install or run it
 - sqmSQLTool | https://www.powershellgallery.com/packages/sqmSQLTool | Manage SQL Server day to day. | PowerShell | Install or run it
 - SSIS Multiple Hash | https://github.com/keif888/SSISMHash | Create hash values in Integration Services packages. | Editor extension | Install or run it
 - SSMS Executor | https://github.com/devvcat/ssms-executor | Run just the SQL statement under your cursor in SSMS. | Editor extension | Install or run it
@@ -124,6 +142,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SSMS Tools for SQL Server | https://marketplace.visualstudio.com/items?itemName=dcac.vscode-ssms | Add SQL Server Agent and server management views to VS Code. | Editor extension | Install or run it
 - Statistics Parser | http://statisticsparser.com | Make SQL Server statistics output easy to read. | Web | Access not checked
 - SyncChanges | https://github.com/mganss/SyncChanges | Copy SQL Server changes to other databases. | Command line | Install or run it
+- SyncForge | https://github.com/nanablast/syncforge | Compare and sync database schemas and data, including SQL Server. | Desktop app | Install or run it
 - T-SQL Analyzer | https://marketplace.visualstudio.com/items?itemName=ErikEJ.TSqlAnalyzer | Check T-SQL scripts for design, naming and performance problems. | Editor extension | Install or run it
 - T-SQL Fabric Debugger | https://marketplace.visualstudio.com/items?itemName=redrex-tech.tsql-fabric-debugger-vscode | Step through stored procedures on Microsoft Fabric Warehouse. | Editor extension | Install or run it
 - T-SQL Step Debugger | https://marketplace.visualstudio.com/items?itemName=ibaxo.tsql-step-debugger | Step through T-SQL scripts and stored procedures. | Editor extension | Install or run it

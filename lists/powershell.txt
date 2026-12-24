@@ -1,6 +1,6 @@
 # PowerShell tools
 
-489 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+508 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -25,6 +25,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AdminImagenOffline | https://github.com/SOFTMAXTER/AdminImagenOffline | Edit Windows images from a menu. | PowerShell | Install or run it
 - AdminToolbox | https://www.powershellgallery.com/packages/AdminToolbox | A set of everyday admin commands. | PowerShell | Install or run it | Can change your tenant
 - ADO Work Items to GitHub Issues | https://github.com/joshjohanning/ado_workitems_to_github_issues | Move Azure DevOps work items to GitHub. | PowerShell | Install or run it | Can change your tenant
+- ADObjectOwner | https://github.com/tomstryhn/ADObjectOwner | Find and fix the owners of Active Directory objects. | PowerShell | Install or run it
 - ADPulse | https://github.com/Naif-Asiri/ADPulse | Check the health and security of Active Directory. | PowerShell | Install or run it
 - ADReportingTools | https://github.com/jdhitsolutions/ADReportingTools | Report on Active Directory users, groups and domains. | PowerShell | Install or run it
 - ADSec | https://www.powershellgallery.com/packages/ADSec | Manage permissions in Active Directory. | PowerShell | Install or run it
@@ -33,12 +34,15 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Agent 365 Bulk Actions | https://github.com/AkramMSFT/Agent365-Bulk-Actions | List, block and retire stale Agent 365 and Copilot agents in bulk. | PowerShell | Install or run it | Can change your tenant
 - AIPService | https://www.powershellgallery.com/packages/AIPService | Manage the Azure Rights Management service behind Purview encryption. | PowerShell | Install or run it | Can change your tenant
 - AOVPNTools | https://github.com/richardhicks/aovpntools | Set up and troubleshoot Always On VPN servers. | PowerShell | Install or run it
+- AppLifecycleAnalyzer | https://github.com/simon-vedder/app-lifecycle-analyzer | Find Entra app registrations with expiring secrets or no recent use. | PowerShell | Install or run it
 - AppxBackup | https://github.com/DeltaGa/AppxBackup.Module | Back up and restore Windows Store apps. | PowerShell | Install or run it
 - Ark Format for PowerShell | https://marketplace.visualstudio.com/items?itemName=Tooark.ark-format-powershell | Format PowerShell scripts and modules. | Editor extension | Install or run it
 - ArkDeploy Toolkit | https://github.com/ArkDeployDev/ArkDeployToolkit | Capture and deploy Windows images from Windows PE. | PowerShell | Install or run it
 - ARM Template Toolkit | https://github.com/Azure/arm-ttk | Test Azure templates against recommended practice. | PowerShell | Install or run it
 - As Built Report for Active Directory | https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD | Document an Active Directory forest as a Word, HTML or text report. | PowerShell | Install or run it
+- AsBuiltReport for SCVMM | https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM | Document System Center Virtual Machine Manager. | PowerShell | Install or run it
 - AsBuiltReport Veeam Backup for Microsoft 365 | https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VB365 | Document how your Veeam backup for Microsoft 365 is set up. | PowerShell | Install or run it
+- ASRRules | https://github.com/p0w3rsh3ll/ASRRules | View and set Defender attack surface reduction rules on a PC. | PowerShell | Install or run it
 - AuditTAP | https://www.powershellgallery.com/packages/ATAPAuditor | Check Windows against security standards. | PowerShell | Install or run it
 - Authentication Assessment Toolkit | https://github.com/Secure-At-Work/saw-authentication-assessment-toolkit | Review a tenant's sign-in method settings. | PowerShell | Install or run it
 - AutoGraphPS | https://github.com/adamedx/autographps | Explore Microsoft Graph from PowerShell as if it were a file system. | PowerShell | Install or run it
@@ -56,11 +60,16 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AzNetworkDiagram | https://github.com/dan-madsen/AzNetworkDiagram | Draw your Azure networks from PowerShell. | PowerShell | Install or run it
 - AzPolicyLens | https://github.com/Azure/AzPolicyLens | Document the Azure Policy setup across your environment. | PowerShell | Install or run it
 - AzPolicyTest | https://github.com/TaoYang-Cloud/AzPolicyTest | Test Azure Policy definitions before deploying them. | PowerShell | Install or run it
+- AzRetirementMonitor | https://github.com/cocallaw/AzRetirementMonitor | List Azure services you use that are being retired, using Azure Advisor. | PowerShell | Install or run it
 - AzSaveMoney | https://github.com/thgossler/AzSaveMoney | Find and tag unused Azure resources for deletion. | PowerShell | Install or run it | Can change your tenant
+- azswap | https://github.com/JoePittsy/azswap | Keep separate Azure CLI sign-ins for each tenant and switch between them. | PowerShell | Install or run it
 - Azure Capacity Toolkit | https://github.com/microsoft/capacity-toolkit | Check Azure capacity, zones and quota before you deploy. | PowerShell | Install or run it
 - Azure DevOps Quick Review | https://github.com/microsoft/adoqr | Check an Azure DevOps organisation against best practice. | PowerShell | Install or run it
+- Azure Estate Report | https://github.com/KutiaIO/azure-estate-report | Create an offline report of your Azure resources, without changing them. | PowerShell | Install or run it
 - Azure Governance Visualizer | https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting | Document Azure management groups, policies and role assignments in one report. | PowerShell | Install or run it
+- Azure Health Check | https://github.com/jpsantoscosta/Azure-HealthCheck | Report on the governance, backup, network and Key Vault health of your subscriptions. | PowerShell | Install or run it
 - Azure Landing Zones Accelerator | https://github.com/Azure/ALZ-PowerShell-Module | Set up Microsoft's recommended Azure foundation with Bicep or Terraform. | PowerShell | Install or run it | Can change your tenant
+- Azure Load Balancer Migration | https://github.com/Azure/AzLoadBalancerMigration | Upgrade Azure Basic load balancers and public IP addresses to Standard. | PowerShell | Install or run it | Can change your tenant
 - Azure PowerShell | https://github.com/Azure/azure-powershell | Microsoft's Az module for managing Azure. | PowerShell | Install or run it | Can change your tenant
 - Azure Resource Inventory | https://github.com/microsoft/ARI | Export everything in your Azure subscriptions to an Excel report. | PowerShell | Install or run it
 - Azure Runbooks Workbench | https://marketplace.visualstudio.com/items?itemName=pdragon.azure-rbs-workbench | Edit, test and publish Azure Automation runbooks. | Editor extension | Install or run it | Can change your tenant
@@ -103,6 +112,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - d365fo.tools | https://github.com/d365collaborative/d365fo.tools | Everyday admin and developer tasks for Dynamics 365 Finance and Operations. | PowerShell | Install or run it | Can change your tenant
 - Dataverse PowerShell module | https://alm4dataverse.github.io/powershell/ | Query and change Dataverse data, solutions and customisations. | PowerShell | Install or run it | Can change your tenant
 - dbachecks | https://www.powershellgallery.com/packages/dbachecks | Check that SQL Server follows good practice. | PowerShell | Install or run it
+- DbaClientX | https://github.com/EvotecIT/DbaClientX | Run SQL Server queries from PowerShell. | PowerShell | Install or run it
 - dbaclone | https://github.com/dataplat/dbaclone | Make small, quick copies of SQL Server databases for testing. | PowerShell | Install or run it
 - dbatools | https://dbatools.io/ | Migrate, back up, test and manage SQL Server from PowerShell. | PowerShell | Install or run it
 - dbops | https://www.powershellgallery.com/packages/dbops | Deploy SQL scripts and track what has been run. | PowerShell | Install or run it
@@ -165,7 +175,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - FixMyADMX | https://github.com/MHimken/FixMyADMX | Fix policy template files so Intune accepts them. | PowerShell | Install or run it
 - fscps.tools | https://www.powershellgallery.com/packages/fscps.tools | Automate Finance and Supply Chain builds and releases. | PowerShell | Install or run it | Can change your tenant
 - FSLogix Doctor | https://github.com/xGreeny/fslogix-doctor | Explain FSLogix errors and how to fix them. | PowerShell | Install or run it
+- FSLogix Health Check | https://github.com/WayneBellows/fslogix-healthcheck | Check FSLogix settings and health on session hosts. | PowerShell | Install or run it
+- FSLogix profile disk conversion | https://github.com/andif888/convert-udp-fslogix | Convert Microsoft user profile disks to FSLogix. | PowerShell | Install or run it
 - G2G | https://github.com/rikardronnkvist/G2G | Keep a history of Group Policy changes in Git. | PowerShell | Install or run it
+- Get-AzVMAvailability | https://github.com/ZacharyLuz/Get-AzVMAvailability | Check virtual machine size restrictions, quota and prices across Azure regions. | PowerShell | Install or run it
 - Get-WindowsAutopilotInfo Community | https://github.com/andrew-s-taylor/WindowsAutopilotInfo | Collect Autopilot hardware hashes and import devices. | PowerShell | Install or run it | Can change your tenant
 - GPOZaurr | https://github.com/EvotecIT/GPOZaurr | Report on Group Policy problems and fix many of them. | PowerShell | Install or run it
 - Graph Permissions Explorer | https://graphpermissions.merill.net/ | Find the least privileged Graph permission for an API or cmdlet. | Web | No access or data needed
@@ -338,10 +351,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PowerPUG! | https://github.com/jakehildreth/PowerPUG | Check admins before adding them to the Protected Users group. | PowerShell | Install or run it
 - PowerShell 7 | https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell | The current version of PowerShell, for Windows, Mac and Linux. | Command line | Install or run it
 - PowerShell Community Extensions | https://github.com/Pscx/Pscx | Extra PowerShell commands for files, archives and Windows. | PowerShell | Install or run it
+- PowerShell Deployment (PSD) | https://github.com/FriendsOfMDT/PSD | Deploy Windows with a PowerShell version of the Microsoft Deployment Toolkit. | PowerShell | Install or run it
 - PowerShell Extension Pack | https://marketplace.visualstudio.com/items?itemName=justin-grote.powershell-extension-pack | Installs a set of VS Code extensions useful for PowerShell work. | Editor extension | Install or run it
 - PowerShell for VS Code | https://github.com/PowerShell/vscode-powershell | Write and debug PowerShell in VS Code. | Editor extension | Install or run it
 - PowerShell Pro Tools for Visual Studio | https://marketplace.visualstudio.com/items?itemName=AdamRDriscoll.PowerShellToolsVS2022 | Write, debug and package PowerShell scripts in Visual Studio. | Editor extension | Install or run it
 - PowerShell Snippets for VS Code | https://marketplace.visualstudio.com/items?itemName=emanuelebartolesi.powershell-snippets-vscode | Snippets for PowerShell functions, pipelines and Pester tests. | Editor extension | Install or run it
+- PowerShellKusto | https://github.com/santisq/PowerShellKusto | Query, load and manage Azure Data Explorer from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - PowerShellPerfect | https://github.com/26zl/PowerShellPerfect | Set up a better PowerShell prompt and commands. | PowerShell | Install or run it
 - PowerShellProtect | https://www.powershellgallery.com/packages/PowerShellProtect | Audit and block PowerShell scripts. | PowerShell | Install or run it
 - PS Module Manager | https://github.com/karanikn/PSModuleManager | Install, update and remove PowerShell modules from a window. | PowerShell | Install or run it
@@ -397,6 +412,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PSWriteOffice | https://www.powershellgallery.com/packages/PSWriteOffice | Create Word, Excel and PowerPoint files without Office. | PowerShell | Install or run it
 - PurviewInternals | https://github.com/MSCloudInternals/PurviewInternals | Query the Purview portal from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - PurviewPS | https://github.com/ittytheitstar/PurviewPS | Work with Purview's data governance from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Push to PoSh | https://chromewebstore.google.com/detail/pojgaofodfgdfmjbhiiebcocnncmbmjb | Turns what you do in the Microsoft 365 and Azure admin centers into a PowerShell script. | Browser extension | Install or run it
 - Quorum | https://github.com/Abbasi26/endpoint-quorum | Compare device records across Intune, Entra and Defender. | PowerShell | Install or run it
 - RC4-ADAssessment | https://github.com/BetaHydri/RC4-ADAssessment | Find accounts and systems in Active Directory that still rely on RC4 or DES. | PowerShell | Install or run it
 - RCT for Updates | https://github.com/sekorotkov/RCT | Right-click tools for software updates in Configuration Manager. | PowerShell | Install or run it | Can change your tenant
@@ -408,6 +424,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Resolve Intune Policy Conflicts | https://github.com/wbaeck/Resolve-IntunePolicyConflicts | Find and fix clashing Intune settings. | PowerShell | Install or run it | Can change your tenant
 - RestSetAcls | https://www.powershellgallery.com/packages/RestSetAcls | Set file permissions on Azure Files quickly. | PowerShell | Install or run it | Can change your tenant
 - ReverseDSC | https://www.powershellgallery.com/packages/ReverseDSC | Turn a server's current setup into a DSC configuration. | PowerShell | Install or run it
+- Rivet | https://github.com/webmd-health-services/Rivet | Manage SQL Server schema changes with PowerShell migrations. | PowerShell | Install or run it
 - Run in PowerShell | https://github.com/tobysmith568/run-in-powershell | Run a script in a separate window from VS Code. | Editor extension | Install or run it
 - S.DS.P | https://github.com/jformacek/S.DS.P | Work with Active Directory and other LDAP directories quickly. | PowerShell | Install or run it
 - Sampler | https://www.powershellgallery.com/packages/Sampler | Start and build PowerShell module projects. | PowerShell | Install or run it
@@ -439,8 +456,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - sqmSQLTool | https://www.powershellgallery.com/packages/sqmSQLTool | Manage SQL Server day to day. | PowerShell | Install or run it
 - Subnet | https://github.com/markwragg/PowerShell-Subnet | Work out network subnets in PowerShell. | PowerShell | Install or run it
 - SvRooij.ContentPrep.Cmdlet | https://www.powershellgallery.com/packages/SvRooij.ContentPrep.Cmdlet | Create and unpack .intunewin files. | PowerShell | Install or run it
+- Synapse Connectivity Checker | https://github.com/microsoft/Azure-Synapse-Connectivity-Checker | Test the names, ports and proxy settings that Azure Synapse and Fabric need. | PowerShell | Install or run it
 - Teams Policy Export | https://github.com/disintegr8te/teams-policy-export | Export and document every Teams policy. | PowerShell | Install or run it
 - Tenant Management Framework | https://github.com/ATVWGS/tenant-management-framework | Manage Entra and Microsoft 365 settings as configuration files. | PowerShell | Install or run it | Can change your tenant
+- Tenant Quota Finder | https://github.com/danielfears/TenantVMQuotaViewer | Report virtual machine and App Service quota use across every subscription. | PowerShell | Install or run it
 - TenantBaseline | https://www.tenantbaseline.com/ | Watch tenant settings and report when they drift from your baseline. | PowerShell | Install or run it | Can change your tenant
 - TenantLens | https://github.com/xGreeny/tenant-lens | Document a tenant and see what has changed since last time, read-only. | PowerShell | Install or run it
 - TenantReports | https://github.com/systommy/TenantReports | Security reports for Microsoft 365 and Azure tenants. | PowerShell | Install or run it

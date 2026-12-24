@@ -1,11 +1,12 @@
 # Community tools for Microsoft admins
 
-1943 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+2122 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - 1PhoneMirror | https://msendpointmgr.com/2026/05/18/1phonemirror-free-screen-mirroring-tool-for-intune-admin/ | Mirror a phone screen to your Windows PC. | Desktop app | Install or run it
 - 1Remote | https://1remote.github.io/ | Launch and organise RDP, SSH and other remote sessions. | Desktop app | Install or run it
+- 2LCS | https://github.com/microsoft/2LCS | Manage Dynamics 365 finance and operations environments held in Lifecycle Services. | Desktop app | Install or run it | Can change your tenant
 - 365AutomatedLab | https://www.powershellgallery.com/packages/365AutomatedLab | Fill a Microsoft 365 test tenant with users and groups. | PowerShell | Install or run it | Can change your tenant
 - 365Inspect | https://github.com/soteria-security/365Inspect | Check a Microsoft 365 tenant's security and get a report. | PowerShell | Install or run it
 - 7Zip4Powershell | https://www.powershellgallery.com/packages/7Zip4Powershell | Create and open 7-Zip archives in PowerShell. | PowerShell | Install or run it
@@ -13,8 +14,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AADInternals OSINT | https://osint.aadinternals.com/ | Public information about a tenant, looked up from its domain. | Web | Needs a sign-in
 - AADSTS Errors | https://entraerrors.aboutcloud.io/ | Search sign-in error codes. | Web | No access or data needed
 - AaronLocker V2 | https://github.com/AaronMargosis/AaronLockerV2 | Allow only trusted programs to run, using AppLocker. | PowerShell | Install or run it
+- Access Package Builder | https://github.com/nicowyss/accesspackagebuilder | Design and view Entra access packages, and manage them. | Web | Install or run it | Can change your tenant
 - Account Lockout and Management Tools | https://www.microsoft.com/en-us/download/details.aspx?id=18465 | Find out why Active Directory accounts get locked out. | Desktop app | Install or run it
 - ACME-ADCS Server | https://github.com/glatzert/ACME-Server-ADCS | Issue certificates automatically from your own Windows certificate authority. | Desktop app | Install or run it
+- acme-dns-azure | https://github.com/ZEISS/acme-dns-azure | Renew certificates automatically using Azure DNS and Key Vault. | Command line | Install or run it | Can change your tenant
 - Acmebot | https://acmebot.dev/ | Issue and renew TLS certificates automatically into Azure Key Vault. | Web | Install or run it | Can change your tenant
 - ACR-SyncTool | https://github.com/IvanJosipovic/ACR-SyncTool | Copy public container images to Azure Container Registry. | Command line | Install or run it | Can change your tenant
 - Action1 | https://www.action1.com/free-edition/ | Patch and manage Windows computers from the cloud. | Web | Install or run it | Free tier: Free for the first 200 endpoints
@@ -31,11 +34,13 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AD Privileged Audit | https://github.com/ziesemer/ad-privileged-audit | Quick read-only security reports on Active Directory. | PowerShell | Install or run it
 - AD Time Converter | https://lodit.net/en/tools/ad-time | Convert Active Directory time values to dates. | Web | Paste or type: not tested
 - AD Tools | https://github.com/chrisdfennell/ad-tools | Manage Active Directory from a web page. | Web | Install or run it
+- AD-Passreset-Portal | https://github.com/phibu/AD-Passreset-Portal | Let people change their own Active Directory password in a browser. | Web | Install or run it
 - AD_MNG | https://github.com/DarienRahl/AD_MNG | Modern replacement for Active Directory Users and Computers, with bulk editing. | Desktop app | Install or run it
 - Adaptive Cards MCP | https://github.com/VikrantSingh01/adaptive-cards-mcp | Help AI assistants build valid Adaptive Cards for Teams and Outlook. | AI agent tool | Install or run it
 - ADAtlas | https://github.com/SanthoshSivarajan/ADAtlas | Draw an interactive map of an Active Directory forest. | PowerShell | Install or run it
 - ADAudit | https://www.powershellgallery.com/packages/ADAudit | Record and test the state of Active Directory. | PowerShell | Install or run it
 - ADCanvas | https://github.com/SanthoshSivarajan/ADCanvas | Create an HTML report on a whole Active Directory forest. | PowerShell | Install or run it
+- ADComputerHealth | https://github.com/VindexUltra/ADComputerHealth | Report on the health of computers in Active Directory, without changing them. | PowerShell | Install or run it
 - ADCSTools | https://github.com/richardhicks/adcstools | Manage Active Directory Certificate Services. | PowerShell | Install or run it
 - Add PS1 to Launch Configuration | https://marketplace.visualstudio.com/items?itemName=Arxareon.add-ps1-to-launch-config | Add a PowerShell script to VS Code's debug list from the right-click menu. | Editor extension | Install or run it
 - ADDS Tool | https://github.com/DavidGeeraerts/ADDS_Tool | Search and report on Active Directory from a simple menu. | Command line | Install or run it
@@ -43,12 +48,16 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ADEssentials | https://github.com/EvotecIT/ADEssentials | Everyday Active Directory commands and reports, such as replication and stale computers. | PowerShell | Install or run it
 - ADFS Diagnostic Tracing | https://github.com/CSS-Identity/ADFS-Diag | Collect the logs Microsoft support needs for AD FS problems. | PowerShell | Install or run it
 - ADGraph | https://www.powershellgallery.com/packages/ADGraph | Draw a map of Active Directory group membership. | PowerShell | Install or run it
+- ADHardened | https://github.com/GuyGuy-59/ADHardener | Set up tiered administration and security policies in Active Directory. | PowerShell | Install or run it
 - ADHunt | https://github.com/cisagov/ADHunt | Find weak spots and misconfigurations in Active Directory. | Command line | Install or run it
 - Adjutant | https://github.com/MarimerLLC/adjutant | Give an AI assistant mail, calendars and contacts from several accounts. | AI agent tool | Needs a sign-in
 - ADM Scope | https://admscope.com/ | Browse Group Policy templates and compare GPO backups. | Web | Paste or type: nothing sent in our test
 - ADMC | https://github.com/altlinux/admc | Manage Active Directory users, computers and policies from Linux. | Desktop app | Install or run it
+- Admin Lens | https://chromewebstore.google.com/detail/imkpffplflgalipafdbccdligcgmlmed | Explains Entra, Intune and Windows error codes, IDs and permissions on the page you have open. | Browser extension | Install or run it
 - Admin Roles Builder | https://www.tiagoscarvalho.com/security-compliance/microsoft-365-admin-roles-builder-2026 | Design a least privilege admin role model. | Web | No access or data needed
 - Admin Template Converter | https://admintemplate.intunestuff.com/ | Convert Administrative Template policies to Settings Catalog. | Web | Needs a sign-in
+- Admin Toolbox for Business Central | https://github.com/wbrakowski/Admin-Toolbox-OnPrem | Delete records and manage licences in on-premises Business Central. | Desktop app | Install or run it
+- AdminDroid AI Assistant | https://admindroid.com/admindroid-ai-assistant-m365 | Ask questions about Microsoft 365 and run admin tasks in plain English. | AI agent tool | Install or run it | Can change your tenant
 - AdminDroid Free Edition | https://admindroid.com/pricing | Entra reports and user management for Microsoft 365 admins. | Desktop app | Install or run it | Can change your tenant | Free tier: The free plan has 140+ Entra reports and 60 management actions
 - AdminDroid Graph Explorer | https://admindroid.com/admindroid-graph-explorer-m365 | Run Microsoft Graph queries and see the results as tables. | Web | Access not checked
 - AdminImagenOffline | https://github.com/SOFTMAXTER/AdminImagenOffline | Edit Windows images from a menu. | PowerShell | Install or run it
@@ -56,10 +65,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AdminToolbox | https://www.powershellgallery.com/packages/AdminToolbox | A set of everyday admin commands. | PowerShell | Install or run it | Can change your tenant
 - ADMX Viewer | https://gpedit.tplant.com.au/ | Browse Group Policy ADMX settings. | Web | No access or data needed
 - ADO History Diff | https://github.com/Sedeniono/ADO-History-Diff | See exactly what changed in Azure DevOps work items. | Browser extension | Install or run it
+- ADO Permissions Output | https://github.com/sckissel/ADO-Permissions-Output | Report who has which security permissions in Azure DevOps. | PowerShell | Install or run it
 - ADO Pipeline Navigator | https://marketplace.visualstudio.com/items?itemName=RenyPaul.ado-pipeline-navigator | Jump between Azure Pipelines template files. | Editor extension | Install or run it
 - ADO Work Items to GitHub Issues | https://github.com/joshjohanning/ado_workitems_to_github_issues | Move Azure DevOps work items to GitHub. | PowerShell | Install or run it | Can change your tenant
 - ado-axi | https://github.com/jeffreyhaen/ado-axi | Give AI agents a compact command line for Azure DevOps. | Command line | Install or run it | Can change your tenant
 - ado-npm-auth | https://github.com/microsoft/ado-npm-auth | Sign in to Azure DevOps npm feeds. | Command line | Install or run it | Can change your tenant
+- ADObjectOwner | https://github.com/tomstryhn/ADObjectOwner | Find and fix the owners of Active Directory objects. | PowerShell | Install or run it
 - ADPulse | https://github.com/Naif-Asiri/ADPulse | Check the health and security of Active Directory. | PowerShell | Install or run it
 - ADRAPI | https://github.com/ffquintella/adrapi | Manage Active Directory through a web API. | Web | Install or run it
 - ADReportingTools | https://github.com/jdhitsolutions/ADReportingTools | Report on Active Directory users, groups and domains. | PowerShell | Install or run it
@@ -70,19 +81,24 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Agent 365 Admin MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connect-agent-365-admin-mcp-server | Let an AI assistant list, review and govern the AI agents in your tenant. | AI agent tool | Needs a sign-in | Can change your tenant
 - Agent 365 Bulk Actions | https://github.com/AkramMSFT/Agent365-Bulk-Actions | List, block and retire stale Agent 365 and Copilot agents in bulk. | PowerShell | Install or run it | Can change your tenant
 - Agent 365 Business Analytics MCP Server | https://learn.microsoft.com/en-us/microsoft-agent-365/business-analytics/advanced/cowork-plugin | Ask an AI assistant about Copilot and agent use, adoption and cost. | AI agent tool | Needs a sign-in
+- Agent 365 DevTools CLI | https://github.com/microsoft/Agent365-devTools | Set up and publish agents for Microsoft Agent 365. | Command line | Install or run it | Can change your tenant
 - AI Readiness Score for Power BI | https://github.com/fowzanmohamed/ai-readiness-score | Check whether Power BI models are ready for Fabric IQ. | Command line | Needs a sign-in
 - AI SQL Refactoring Tool | https://github.com/Savelor/AISQL_Refactoring_Tool | Improve T-SQL code with AI. | Desktop app | Install or run it
+- AI SQL Tuner Index Tuner | https://github.com/AI-SQL-Tuner/aisqltuner-index-tuner | Get AI index suggestions from a stored procedure in SQL Server. | Command line | Install or run it
 - AI-in-One Dashboard | https://github.com/microsoft/AI-in-One-Dashboard | Power BI report on Microsoft 365 Copilot, Copilot Chat and agent use. | Desktop app | Install or run it
 - AIPService | https://www.powershellgallery.com/packages/AIPService | Manage the Azure Rights Management service behind Purview encryption. | PowerShell | Install or run it | Can change your tenant
 - AKS desktop | https://github.com/Azure/aks-desktop | Deploy and manage apps on Azure Kubernetes Service. | Desktop app | Install or run it | Can change your tenant
 - AKS extension for VS Code | https://github.com/Azure/vscode-aks-tools | Manage and troubleshoot AKS clusters in VS Code. | Editor extension | Install or run it | Can change your tenant
 - AKS MCP server | https://github.com/Azure/aks-mcp | Let an AI assistant work with your AKS clusters. | AI agent tool | Install or run it | Can change your tenant
+- aks-canipull | https://github.com/Azure/aks-canipull | Check why an AKS cluster can't pull container images. | Command line | Install or run it
 - akv-tui | https://github.com/jkoessle/akv-tui-rs | Manage Azure Key Vault secrets in a terminal. | Command line | Install or run it | Can change your tenant
 - AL Company Data Import / Export | https://github.com/MaximeCaty/AL-Company-Data-Import-Export | Copy a company between Business Central environments. | Desktop app | Install or run it | Can change your tenant
+- AL Copilot Skills | https://github.com/fernandoartalf/AL-Copilot-Skills-Collection | Help an AI assistant write better Business Central code. | AI agent tool | Install or run it
 - AL Development Collection | https://github.com/javiarmesto/ALDC-AL-Development-Collection | Agents and skills that help AI assistants write Business Central extensions. | AI agent tool | Install or run it
 - AL Interpreter | https://github.com/MaximeCaty/AL-Interpreter | Run AL code directly in Business Central. | Web | Install or run it | Can change your tenant
 - AL Language for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al | Build apps for Dynamics 365 Business Central. | Editor extension | Install or run it | Can change your tenant
 - AL Navigator | https://marketplace.visualstudio.com/items?itemName=wbrakowski.al-navigator | Create variables, search objects and manage translations in Business Central AL code. | Editor extension | Install or run it
+- AL Object Designer | https://github.com/martonsagi/al-object-designer | Browse and run Business Central objects in VS Code. | Editor extension | Install or run it
 - AL Object ID Ninja | https://marketplace.visualstudio.com/items?itemName=vjeko.vjeko-al-objid | Hand out Business Central object IDs without clashes across a team. | Editor extension | Install or run it
 - AL Object Relations Visualizer | https://marketplace.visualstudio.com/items?itemName=MarkoSaric.al-object-relations-visualizer | Draw how Business Central AL objects relate to each other. | Editor extension | Install or run it
 - AL Runner | https://github.com/aldevtools/BusinessCentral.AL.Runner | Run Business Central AL tests without a server or Docker. | Command line | Install or run it
@@ -95,9 +111,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ALCops | https://github.com/ALCops/Analyzers | Extra code checks for Business Central AL development. | Editor extension | Install or run it
 - ALM4Dataverse | https://github.com/ALM4Dataverse/ALM4Dataverse | Keep Dataverse solutions in source control and deploy them automatically. | Command line | Install or run it | Can change your tenant
 - almops | https://github.com/devpro/almops | Work with Azure DevOps builds and projects from the command line. | Command line | Install or run it | Can change your tenant
+- ALOps | https://github.com/HodorNV/ALOps | Build and release Business Central apps with Azure DevOps. | Azure DevOps extension | Install or run it
 - AlpineWSL | https://github.com/yuk7/AlpineWSL | Run Alpine Linux on WSL. | Command line | Install or run it
 - Anabolic | https://github.com/RaptorTwentyOne/Anabolic | A Task Manager that keeps working when the PC is overloaded. | Desktop app | Install or run it
 - Analysis Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftAnalysisServicesModelingProjects2022 | Design Analysis Services models in Visual Studio. | Editor extension | Install or run it
+- ANF Capacity Manager | https://github.com/ANFTechTeam/ANFCapacityManager | Grow Azure NetApp Files volumes before they fill up. | Web | Install or run it | Can change your tenant
 - AnyConvertVM | https://github.com/maringantis/AnyConvertVM | Convert virtual machine disks for Hyper-V and others. | Desktop app | Install or run it
 - AOT Browser | https://github.com/arganollc/aotbrowser | Browse table data and code objects in Dynamics 365 Finance and Operations. | Web | Install or run it
 - AOVPNTools | https://github.com/richardhicks/aovpntools | Set up and troubleshoot Always On VPN servers. | PowerShell | Install or run it
@@ -106,7 +124,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - App Control Policy Wizard | https://github.com/MicrosoftDocs/WDAC-Toolkit | Build Windows application control policies without editing XML. | Desktop app | Install or run it
 - App Packager Desktop | https://github.com/jasonulbright/app-packager-desktop | Package common apps for Configuration Manager, Intune and WSUS. | Desktop app | Install or run it | Can change your tenant
 - AppGeek | https://github.com/techygeekshome/AppGeek | Update every app on your PC in one go. | Desktop app | Install or run it
+- AppLifecycleAnalyzer | https://github.com/simon-vedder/app-lifecycle-analyzer | Find Entra app registrations with expiring secrets or no recent use. | PowerShell | Install or run it
 - AppPruner | https://github.com/almenscorner/AppPruner | Remove macOS apps and their leftover files. | Command line | Install or run it | Can change your tenant
+- AppSettings Studio | https://github.com/smourier/AppSettingsStudio | Manage appsettings.json files for .NET apps in one place. | Desktop app | Install or run it
 - AppxBackup | https://github.com/DeltaGa/AppxBackup.Module | Back up and restore Windows Store apps. | PowerShell | Install or run it
 - Arch WSL | https://github.com/VSWSL/Arch-WSL | Install Arch Linux on WSL from the Microsoft Store. | Command line | Install or run it
 - ArchWSL | https://github.com/yuk7/ArchWSL | Run Arch Linux on WSL. | Command line | Install or run it
@@ -119,8 +139,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ARM to Terraform | https://jsontotable.org/arm-to-terraform | A first draft of Terraform from an ARM template. | Web | Paste or type: not tested
 - Armite | https://armite.cloud/ | Run a local copy of Azure with working identity and permissions for testing. | Command line | Install or run it
 - As Built Report for Active Directory | https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD | Document an Active Directory forest as a Word, HTML or text report. | PowerShell | Install or run it
+- AsBuiltReport for SCVMM | https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM | Document System Center Virtual Machine Manager. | PowerShell | Install or run it
 - AsBuiltReport Veeam Backup for Microsoft 365 | https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VB365 | Document how your Veeam backup for Microsoft 365 is set up. | PowerShell | Install or run it
 - ask-marcel-office | https://github.com/ask-marcel/ask-marcel-office-cli | Read-only command line that lets AI assistants read your Microsoft 365 mail and files. | AI agent tool | Install or run it
+- ASRRules | https://github.com/p0w3rsh3ll/ASRRules | View and set Defender attack surface reduction rules on a PC. | PowerShell | Install or run it
 - Atlantis | https://github.com/runatlantis/atlantis | Run Terraform from pull requests, self-hosted. | Command line | Install or run it | Can change your tenant
 - Attack Surface Analyzer | https://github.com/microsoft/AttackSurfaceAnalyzer | See what an installer changed that could affect security. | Command line | Install or run it
 - AuditTAP | https://www.powershellgallery.com/packages/ATAPAuditor | Check Windows against security standards. | PowerShell | Install or run it
@@ -131,6 +153,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AutoGraphPS | https://github.com/adamedx/autographps | Explore Microsoft Graph from PowerShell as if it were a file system. | PowerShell | Install or run it
 - AutoHotkey | https://github.com/AutoHotkey/AutoHotkey | Automate Windows with hotkeys and simple scripts. | Desktop app | Install or run it
 - AutomatedLab | https://github.com/AutomatedLab/AutomatedLab | Build whole test labs on Hyper-V or Azure from a short script. | PowerShell | Install or run it
+- AutoOffice365 | https://github.com/jmclaren7/auto-office-365 | Install Microsoft 365 apps without editing the Office Deployment Tool's file. | Desktop app | Install or run it
 - Autopilot Assistant | https://github.com/mabdulkadr/Autopilot-Assistant | Collect and upload Windows Autopilot hardware details. | Desktop app | Install or run it | Can change your tenant
 - Autopilot Branding | https://github.com/mtniehaus/AutopilotBranding | Customise Windows during Autopilot setup, from wallpaper to removed apps. | PowerShell | Install or run it
 - Autopilot Cleanup | https://github.com/markorr321/Autopilot-Cleanup | Remove devices from Autopilot, Intune and Entra together. | PowerShell | Install or run it | Can change your tenant
@@ -143,6 +166,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AutopilotQR | https://autopilotqr.app | Scan the setup screen QR code to pre-associate a device. | Web | Needs a sign-in | Can change your tenant
 - AutopilotSnap | https://autopilotsnap.msnugget.com/ | Turn an Autopilot QR code into a CSV. | Web | Paste or type: not tested
 - AutoRuns PowerShell module | https://www.powershellgallery.com/packages/AutoRuns | List everything that starts with Windows. | PowerShell | Install or run it
+- AVD Enhancer | https://chromewebstore.google.com/detail/pjfnicplgngkmhkhkenohahoapoimopg | See Azure Virtual Desktop host pools, session hosts, power state and sessions in one panel. | Browser extension | Install or run it
 - AVD Feed + Connect | https://github.com/shakeelosmani/avd_feed_connect | Connect to Azure Virtual Desktop and Windows 365 from Linux. | Desktop app | Install or run it
 - AVD Monitoring Baseline | https://github.com/durrante/AVDMonitoringBaseline | Set up standard alerts for Azure Virtual Desktop. | Command line | Install or run it | Can change your tenant
 - Awesome Entra | https://github.com/merill/awesome-entra | A list of Entra tools and reading. | Web | No access or data needed
@@ -150,6 +174,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Awesome Intune | https://www.awesomeintune.com/ | A catalogue of community Intune tools. | Web | No access or data needed
 - aws-azure-login | https://github.com/aws-azure-login/aws-azure-login | Sign in to the AWS command line with your Entra account. | Command line | Install or run it
 - Axial SQL Tools | https://github.com/Axial-SQL/AxialSqlTools | Add productivity features to SQL Server Management Studio. | Editor extension | Install or run it
+- AZ AL Dev Tools | https://github.com/anzwdev/al-code-outline | Code outline and code tools for Business Central in VS Code. | Editor extension | Install or run it
 - AZ Tools | https://az.nitor.app/ | Naming and tagging helpers for Azure. | Web | No access or data needed | Includes: Locations, Resources, Tagging
 - az2aws | https://github.com/kuma0128/az2aws | Sign in to the AWS command line with your Entra account. | Command line | Install or run it
 - AzADServicePrincipalInsights | https://github.com/JulianHayward/AzAdServicePrincipalInsights | Report on app registrations and service principals. | PowerShell | Install or run it
@@ -168,18 +193,24 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AZDOPS | https://github.com/AZDOPS/AZDOPS | Set up and manage Azure DevOps from PowerShell without access tokens. | PowerShell | Install or run it | Can change your tenant
 - azdoutil | https://github.com/benday-inc/azdoutil | Run common Azure DevOps admin jobs from a terminal. | Command line | Install or run it | Can change your tenant
 - AzLogDcrIngestPS | https://github.com/KnudsenMorten/AzLogDcrIngestPS | Send your own data to Azure Log Analytics. | PowerShell | Install or run it | Can change your tenant
+- AzNetSim | https://github.com/erjosito/vwan-visual-topology | Design Azure networks, including Virtual WAN and hub and spoke, and see how traffic would be routed. | Web | No access or data needed
 - AzNetworkDiagram | https://github.com/dan-madsen/AzNetworkDiagram | Draw your Azure networks from PowerShell. | PowerShell | Install or run it
 - AzPolicyFactory | https://github.com/Azure/AzPolicyFactory | Manage Azure Policy as code with Bicep and pipelines. | Command line | Install or run it | Can change your tenant
 - AzPolicyLens | https://github.com/Azure/AzPolicyLens | Document the Azure Policy setup across your environment. | PowerShell | Install or run it
 - AzPolicyTest | https://github.com/TaoYang-Cloud/AzPolicyTest | Test Azure Policy definitions before deploying them. | PowerShell | Install or run it
+- AzRetirementMonitor | https://github.com/cocallaw/AzRetirementMonitor | List Azure services you use that are being retired, using Azure Advisor. | PowerShell | Install or run it
 - AzSaveMoney | https://github.com/thgossler/AzSaveMoney | Find and tag unused Azure resources for deletion. | PowerShell | Install or run it | Can change your tenant
 - azskufinder | https://github.com/mike-guy/azskufinder | Find Azure virtual machine sizes you can really deploy. | Command line | Install or run it
+- azswap | https://github.com/JoePittsy/azswap | Keep separate Azure CLI sign-ins for each tenant and switch between them. | PowerShell | Install or run it
+- aztfmigrate | https://github.com/Azure/aztfmigrate | Move Terraform resources between the AzAPI and AzureRM providers. | Command line | Install or run it
 - aztfmove | https://github.com/aristosvo/aztfmove | Move Azure resources and keep Terraform state in step. | Command line | Install or run it | Can change your tenant
 - aztft | https://github.com/magodo/aztft | Find the Terraform resource type for an Azure resource ID. | Command line | Install or run it
+- Azure Activity Log Detections | https://github.com/turbot/tailpipe-mod-azure-activity-log-detections | Search Azure activity logs for risky changes, with ready-made dashboards. | Command line | Install or run it
 - Azure AI Speech Toolkit | https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit | Try and build apps that use Azure Speech. | Editor extension | Install or run it | Can change your tenant
 - Azure Amortized Cost Management | https://github.com/gitpavleenbali/azure-amortized-cost-management | Get budget alerts that spread reservation costs properly. | Web | Install or run it | Can change your tenant
 - Azure API Center for VS Code | https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center | Find, register and use APIs from Azure API Center. | Editor extension | Install or run it | Can change your tenant
 - Azure API Center MCP Server | https://learn.microsoft.com/en-us/azure/api-center/discover-catalog-mcp-server | Let an AI assistant search your organisation's catalogue of APIs and AI tools. | AI agent tool | Needs a sign-in
+- Azure API for FHIR Migration Tool | https://github.com/Azure/apiforfhir-migration-tool | Move data from Azure API for FHIR to Azure Health Data Services. | Command line | Install or run it | Can change your tenant
 - Azure API Management for VS Code | https://github.com/microsoft/vscode-apimanagement | Manage Azure APIs in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Azure API Management Policy Toolkit | https://github.com/Azure/azure-api-management-policy-toolkit | Write and test API Management policies in C#. | Command line | Install or run it
 - Azure API MCP | https://github.com/Azure/azure-api-mcp | Let an AI assistant run Azure CLI commands, with a read-only mode. | AI agent tool | Install or run it | Can change your tenant
@@ -196,6 +227,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Cosmos DB Emulator | https://learn.microsoft.com/en-us/azure/cosmos-db/emulator | Run Cosmos DB on your own computer for testing. | Desktop app | Install or run it
 - Azure Cosmos DB for VS Code | https://github.com/microsoft/vscode-cosmosdb | Browse, edit and query Cosmos DB in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Azure Cosmos DB MCP Toolkit | https://github.com/AzureCosmosDB/MCPToolKit | Let AI agents search and query Cosmos DB. | AI agent tool | Install or run it
+- Azure Cosmos DB Table Backup | https://github.com/smereczynski/CosmosDB-Table-Backup | Back up Azure Cosmos DB for Table to a separate subscription, and test restoring it. | Command line | Install or run it | Can change your tenant
 - Azure Cost CLI | https://github.com/mivano/azure-cost-cli | See what an Azure subscription costs, broken down by resource, service or day. | Command line | Install or run it
 - Azure Cost Exporter | https://github.com/electrolux-oss/azure-cost-exporter | Send Azure costs to Prometheus. | Command line | Install or run it
 - Azure Data Explorer data source for Grafana | https://github.com/grafana/azure-data-explorer-datasource | Show Azure Data Explorer queries on Grafana dashboards. | Web | Install or run it
@@ -218,6 +250,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure DevOps Migration Tools | https://devopsmigration.io/ | Move work items, test plans and pipelines between Azure DevOps projects. | Command line | Install or run it | Can change your tenant
 - Azure DevOps Open in Excel | https://marketplace.visualstudio.com/items?itemName=blueprint.vsts-open-work-items-in-excel | Open work items and query results in Excel. | Azure DevOps extension | Install or run it | Can change your tenant
 - Azure DevOps Overview | https://marketplace.visualstudio.com/items?itemName=LemurDaniel.devopsscripts | Browse Azure DevOps projects, pipelines and repositories. | Editor extension | Install or run it | Can change your tenant
+- Azure DevOps Policy Configurator | https://github.com/bbtsoftware/AzureDevOpsPolicyConfigurator | Read and set branch policies across Azure DevOps projects from one file. | Command line | Install or run it | Can change your tenant
 - Azure DevOps PR Viewer | https://marketplace.visualstudio.com/items?itemName=JohnCWaters.azdopr | List pull requests across a whole Azure DevOps organisation. | Editor extension | Install or run it
 - Azure DevOps provider | https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs | Manage Azure DevOps projects, repositories and pipelines with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Azure DevOps Pull Request Stats | https://github.com/jeffpriz/devops-pr-stats | Statistics on pull requests and reviewers. | Browser extension | Install or run it
@@ -229,6 +262,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Diagram MCP | https://github.com/dminkovski/azure-diagram-mcp | Describe an Azure design and get a diagram back. | AI agent tool | Install or run it
 - Azure Diagrams | https://azurediagrams.com/ | Draw Azure architecture diagrams. | Web | Sign-in optional
 - Azure Diagrams Skill | https://github.com/cmb211087/azure-diagrams-skill | Teach an AI assistant to draw Azure diagrams. | AI agent tool | Install or run it
+- Azure DocumentDB Migration Tool | https://github.com/AzureCosmosDB/MongoMigrationWebBasedUtility | Move MongoDB databases to Azure DocumentDB, offline or while they're in use. | Web | Install or run it | Can change your tenant
+- Azure Estate Report | https://github.com/KutiaIO/azure-estate-report | Create an offline report of your Azure resources, without changing them. | PowerShell | Install or run it
 - Azure Estate Viewer | https://github.com/cloudwithusamah/AEV | See Microsoft 365, Entra, Intune and Azure in one window. | Desktop app | Install or run it
 - Azure Export for Terraform | https://github.com/Azure/aztfexport | Bring existing Azure resources under Terraform. | Command line | Install or run it
 - Azure FinOps Portal | https://github.com/nicolaibaralmueller/azure-finops-portal | See Azure costs, changes and savings across a tenant. | Web | Install or run it
@@ -236,16 +271,22 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Functions for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions | Create, debug and deploy Azure Functions. | Editor extension | Install or run it | Can change your tenant
 - Azure Functions Skills | https://github.com/Azure/azure-functions-skills | Teach AI coding agents how to build and deploy Azure Functions. | AI agent tool | Install or run it
 - Azure Governance Visualizer | https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting | Document Azure management groups, policies and role assignments in one report. | PowerShell | Install or run it
+- Azure Health Check | https://github.com/jpsantoscosta/Azure-HealthCheck | Report on the governance, backup, network and Key Vault health of your subscriptions. | PowerShell | Install or run it
 - Azure Hub & Spoke Lab Builder | https://github.com/PieterbasNagengast/Azure-HubSpoke-LabBuilder | Deploy a test network in Azure with a hub and spokes. | Command line | Install or run it | Can change your tenant
+- Azure Hub Subnet Calculator | https://azurehub.org/tools/subnet-calculator/ | Plan an Azure virtual network and split it into subnets. | Web | No access or data needed
 - Azure Hub Tenant Lookup | https://azurehub.org/tools/tenant-lookup/ | Find a tenant ID from a domain. | Web | Paste or type: not tested
 - Azure icons for draw.io | https://github.com/dwarfered/azure-architecture-icons-for-drawio | Azure and Microsoft 365 icon libraries that load straight into draw.io. | Web | No access or data needed
+- Azure Insights Mod for Powerpipe | https://github.com/turbot/steampipe-mod-azure-insights | Dashboards and reports across all your Azure subscriptions. | Command line | Install or run it
+- Azure Inventory Workbook | https://github.com/scautomation/Azure-Inventory-Workbook | See everything in your Azure subscriptions in one Azure Monitor workbook. | Web | Install or run it
 - Azure IoT Hub for VS Code | https://github.com/microsoft/vscode-azure-iot-toolkit | Manage Azure IoT devices in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Azure IP Lookup | https://azurehub.org/tools/ip-lookup/ | Check whether an IP address belongs to Azure. | Web | Paste or type: not tested
 - Azure IPAM | https://azure.github.io/ipam/ | Self-hosted tool for planning and tracking Azure IP address space. | Web | Install or run it
 - Azure Key Vault Emulator | https://github.com/james-gould/azure-keyvault-emulator | Run a stand-in for Azure Key Vault on your own computer for testing. | Desktop app | Install or run it
 - Azure Key Vault Exporter | https://github.com/webdevops/azure-keyvault-exporter | Track when Key Vault secrets and certificates expire in Prometheus. | Command line | Install or run it
 - Azure Key Vault plugin for Jenkins | https://github.com/jenkinsci/azure-keyvault-plugin | Use Azure Key Vault secrets in Jenkins builds. | Command line | Install or run it
+- Azure Kubernetes Credential Loader | https://github.com/conradj3/azure-kubernetes-credential-loader | Find all your AKS clusters and fetch their kubectl sign-in details. | Command line | Install or run it
 - Azure Landing Zones Accelerator | https://github.com/Azure/ALZ-PowerShell-Module | Set up Microsoft's recommended Azure foundation with Bicep or Terraform. | PowerShell | Install or run it | Can change your tenant
+- Azure Load Balancer Migration | https://github.com/Azure/AzLoadBalancerMigration | Upgrade Azure Basic load balancers and public IP addresses to Standard. | PowerShell | Install or run it | Can change your tenant
 - Azure Load Testing for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=AzloadTest.AzloadTesting | Run Azure Load Testing from a pipeline. | Azure DevOps extension | Install or run it
 - Azure Local Draftsman | https://azurelocal.cloud/azurelocal-draftsman/ | Draw Azure Local network diagrams. | Web | Access not checked
 - Azure Local LENS | https://github.com/Azure/AzureLocal-LENS-Workbook | Azure workbook showing the health and updates of Azure Local. | Web | Install or run it
@@ -266,6 +307,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Policy Aliases | https://policyalias.mats.codes/ | Search every supported Azure Policy alias, refreshed daily. | Web | No access or data needed
 - Azure Policy for VS Code | https://marketplace.visualstudio.com/items?itemName=AzurePolicy.azurepolicyextension | Look up Azure Policy definitions, aliases and resources. | Editor extension | Install or run it
 - Azure Policy Linter | https://github.com/Azure/azure-policy-linter | Check Azure Policy definitions for known problems. | Command line | Install or run it
+- Azure Portal Tenant Banner | https://chromewebstore.google.com/detail/clmgfmijlpccnehlhniccegfoccafbli | Shows a coloured banner in the Azure portal so you know which tenant you're in. | Browser extension | Install or run it
 - Azure PowerShell | https://github.com/Azure/azure-powershell | Microsoft's Az module for managing Azure. | PowerShell | Install or run it | Can change your tenant
 - Azure Pricing MCP Server | https://github.com/msftnadavbh/AzurePricingMCP | Ask an AI assistant what Azure services cost. | AI agent tool | Install or run it
 - Azure Quick Review | https://azure.github.io/azqr/ | Check Azure resources against Microsoft's best practices and export a report. | Command line | Install or run it
@@ -274,14 +316,18 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Repos for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-repos | Browse and edit an Azure Repos repository without cloning it. | Editor extension | Install or run it | Can change your tenant
 - Azure Resource Inventory | https://github.com/microsoft/ARI | Export everything in your Azure subscriptions to an Excel report. | PowerShell | Install or run it
 - Azure Resource Manager MCP Server | https://github.com/Azure/Azure-Resource-Manager-MCP | Let an AI assistant query Azure resources and deploy templates. | AI agent tool | Needs a sign-in | Can change your tenant
+- Azure ResourceGraph exporter | https://github.com/webdevops/azure-resourcegraph-exporter | Send Azure Resource Graph query results to Prometheus. | Command line | Install or run it
 - Azure Resources for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups | View and manage Azure resources from the editor. | Editor extension | Install or run it | Can change your tenant
 - Azure Retirements | https://cloudchangelog.com/retirements/azure | Azure retirement dates, with a feed. | Web | No access or data needed
 - Azure Review Checklists | https://github.com/Azure/review-checklists | Checklists for reviewing an Azure design against recommended practice. | Web | Install or run it
 - Azure Runbooks Workbench | https://marketplace.visualstudio.com/items?itemName=pdragon.azure-rbs-workbench | Edit, test and publish Azure Automation runbooks. | Editor extension | Install or run it | Can change your tenant
 - Azure Savings Plan Insights | https://github.com/DirkBrinkmann/azure-savingsplan-insights | Export and compare Azure savings plan recommendations. | PowerShell | Needs a sign-in
+- Azure Scout | https://github.com/az-scout/az-scout | Compare Azure regions for virtual machine availability, zones, prices and quota. | Web | Install or run it
 - Azure Service Operator | https://github.com/Azure/azure-service-operator | Create and manage Azure resources from Kubernetes. | Command line | Install or run it | Can change your tenant
+- Azure Service Tags | https://github.com/jelledruyts/AzureServiceTags | Look up which Azure service tag an IP address belongs to, and browse each tag's ranges. | Web | No access or data needed
 - Azure Skills | https://github.com/microsoft/azure-skills | Teach AI coding agents how to plan and run Azure work. | AI agent tool | Install or run it
 - Azure Speed Test | https://www.azurespeed.com/ | Measure latency from your browser to Azure regions. | Web | No access or data needed
+- Azure SQL Connectivity Checker | https://github.com/Azure/SQL-Connectivity-Checker | Find out why a machine can't connect to Azure SQL. | PowerShell | Install or run it
 - Azure SQL Deploy | https://github.com/Azure/sql-action | Deploy database changes from GitHub. | Command line | Install or run it | Can change your tenant
 - Azure Static Web Apps for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps | Create and deploy static web apps on Azure. | Editor extension | Install or run it | Can change your tenant
 - Azure Storage Explorer | https://azure.microsoft.com/en-us/products/storage/storage-explorer | Browse and manage Azure Storage. | Desktop app | Install or run it | Can change your tenant
@@ -289,12 +335,16 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Storage Web Explorer | https://github.com/sebagomez/azurestorageexplorer | Manage Azure Storage in a browser from your own server. | Web | Install or run it | Can change your tenant
 - Azure Stream Analytics Tools | https://marketplace.visualstudio.com/items?itemName=ms-bigdatatools.vscode-asa | Write, test and submit Stream Analytics jobs. | Editor extension | Install or run it | Can change your tenant
 - Azure Support Agent | https://github.com/zmustafa/AzureSupportAgent | Ask AI agents to investigate and explain your Azure tenant. | Web | Install or run it | Can change your tenant
+- Azure Table Storage driver for LINQPad | https://github.com/madd0/AzureStorageDriver | Query Azure Table Storage from LINQPad. | Desktop app | Install or run it
+- Azure Tags Mod for Powerpipe | https://github.com/turbot/steampipe-mod-azure-tags | Find Azure resources with missing or wrong tags. | Command line | Install or run it
 - Azure Templates Navigator | https://marketplace.visualstudio.com/items?itemName=bogdanbujor.azure-templates-navigator | Check and complete Azure Pipelines templates, including ones in other repositories. | Editor extension | Install or run it
 - Azure Thrifty for Powerpipe | https://github.com/turbot/steampipe-mod-azure-thrifty | Find unused and oversized Azure resources. | Command line | Install or run it
 - Azure Tools for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack | A pack that installs Microsoft's main Azure extensions together. | Editor extension | Install or run it | Can change your tenant
 - Azure Virtual Desktop Accelerator | https://github.com/Azure/avdaccelerator | Deploy Azure Virtual Desktop using Microsoft's reference setup. | Command line | Install or run it | Can change your tenant
 - Azure Virtual Machines for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurevirtualmachines | Create, start, stop and connect to Azure virtual machines. | Editor extension | Install or run it | Can change your tenant
 - Azure Virtual Network Simulator | https://azure-vnet.nguyenviettung.id.vn/ | Try out and visualise virtual network layouts. | Web | Sign-in optional
+- Azure VM Lifecycle Workbook | https://github.com/krishna-sunkavalli/vm-retirement-workbook | Find virtual machines on sizes that Azure is retiring, with suggested replacements. | Web | Install or run it
+- Azure VM Pricing | https://github.com/gabrielweyer/azure-vm-pricing | Price a long list of servers as Azure virtual machines, for planning a move. | Command line | Install or run it
 - Azure VM Scheduler | https://github.com/zmustafa/AzureVMScheduler | Start and stop Azure virtual machines on a schedule. | Web | Install or run it | Can change your tenant
 - azure-devops-npm-auth | https://github.com/workleap/azure-devops-npm-auth | Sign in to private Azure DevOps npm feeds. | Command line | Install or run it | Can change your tenant
 - Azure.Admin.Console | https://github.com/ChendrayanV/Azure.Admin.Console | Assess and report on Azure, Microsoft 365 and Azure DevOps. | PowerShell | Install or run it
@@ -311,6 +361,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AzureRM provider | https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs | The main Terraform provider for managing Azure. | Terraform provider | Install or run it | Can change your tenant
 - AzureSignTool | https://github.com/vcsjones/AzureSignTool | Sign Windows files with a certificate held in Azure Key Vault. | Command line | Install or run it
 - Azurite | https://github.com/Azure/Azurite | Run a local copy of Azure Storage for testing. | Command line | Install or run it
+- B2C to External ID Migration Kit | https://github.com/microsoft/b2c-to-meeid-migration-tool | Move users from Azure AD B2C to Entra External ID. | Command line | Install or run it | Can change your tenant
+- Balsoft Data Refresh | https://github.com/balsoft-gmbh/d365fo-database-refresh | Set up a finance and operations test environment again after a database copy. | Desktop app | Install or run it | Can change your tenant
 - Banner Settings | https://github.com/microsoft/banner-settings-ado-extension | Show a notice to everyone in an Azure DevOps organisation. | Browser extension | Install or run it | Can change your tenant
 - Barkeep | https://github.com/BenStreet365/barkeep | Keep supported apps updated on managed Macs. | Desktop app | Install or run it | Can change your tenant
 - Barretta | https://marketplace.visualstudio.com/items?itemName=Mikoshiba-Kyu.vscode-barretta | Write Excel VBA in VS Code and sync it with a workbook. | Editor extension | Install or run it
@@ -321,10 +373,13 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Baulk | https://github.com/baulk/baulk | A small portable package manager for Windows. | Command line | Install or run it
 - BC Code Intelligence | https://github.com/JeremyVyska/bc-code-intelligence-mcp | Give your AI assistant Business Central development know-how. | AI agent tool | Install or run it
 - BC Docker Manager | https://github.com/jeffreybulanadi/bc-docker-manager | Manage Business Central containers in VS Code. | Editor extension | Install or run it
+- BC Mission Control | https://github.com/thatnavguy/BC-Mission-Control | Manage Business Central cloud tenants and local containers from one page. | Web | Install or run it | Can change your tenant
+- BC Performance Tool | https://github.com/waldo1001/waldo.BCPerfTool | Test how fast Business Central code runs. | Desktop app | Install or run it
 - BC Telemetry Buddy | https://marketplace.visualstudio.com/items?itemName=waldoBC.bc-telemetry-buddy | Ask questions about Business Central telemetry in plain language. | Editor extension | Install or run it
 - bc2adls | https://github.com/Bertverbeek4PS/bc2adls | Export Business Central data to Azure Data Lake or a Fabric lakehouse. | Desktop app | Install or run it
 - BcContainerHelper | https://github.com/microsoft/navcontainerhelper | Run Business Central in Docker containers. | PowerShell | Install or run it
 - BCD-SYS | https://github.com/jpz4085/BCD-SYS | Repair Windows startup files from Linux or macOS. | Command line | Install or run it
+- BCQuality | https://github.com/microsoft/BCQuality | Help an AI assistant review Business Central code against Microsoft's guidance. | AI agent tool | Install or run it
 - Beekeeper Studio | https://www.beekeeperstudio.io | Query and edit SQL Server and other databases. | Desktop app | Install or run it | Free tier: Community edition. Some features and databases need a paid plan
 - BenchPress.Azure | https://www.powershellgallery.com/packages/BenchPress.Azure | Test that Azure resources were deployed correctly. | PowerShell | Install or run it
 - Better Windows Services | https://github.com/donislawdev/BetterWindowsServices | Replacement for the Services console with search, previews and a record of what changed. | Desktop app | Install or run it
@@ -345,6 +400,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Blobify | https://github.com/devlead/Blobify | Move files from a local folder to Azure Blob Storage. | Command line | Install or run it | Can change your tenant
 - BlobLens | https://github.com/haseeb-140/bloblens | Search inside documents kept in Azure Blob Storage. | Web | Install or run it
 - BlueTuxedo | https://github.com/jakehildreth/BlueTuxedo | Find and fix common DNS mistakes in Active Directory. | PowerShell | Install or run it | Can change your tenant
+- BootViewer | https://github.com/TheCruZ/BootViewer | Read and check the Windows measured boot log and TPM. | Desktop app | Install or run it
 - Brainboard | https://www.brainboard.co/ | Design cloud architecture visually and generate code. | Web | Needs a sign-in | Free tier: Free level with paid plans
 - Bravo for Power BI | https://bravo.bi/ | Analyse a Power BI model, tidy its DAX and add date tables. | Desktop app | Install or run it
 - Brotli-IIS | https://github.com/saucecontrol/Brotli-IIS | Add Brotli compression to IIS. | Desktop app | Install or run it
@@ -355,10 +411,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Bulk Solution Exporter | https://github.com/airiclenz/XTB-Bulk-Solution-Exporter | Export and import many Dataverse solutions at once in XrmToolBox. | Desktop app | Needs a sign-in | Can change your tenant
 - Business Central Admin Center MCP Server | https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/administration-center-api-mcp | Let an AI assistant check, copy and update Business Central environments. | AI agent tool | Needs a sign-in | Can change your tenant
 - Business Central Admin MCP | https://github.com/demiliani/D365BCAdminMCP | Let an AI assistant manage Business Central environments. | AI agent tool | Install or run it | Can change your tenant
+- Business Central Enhanced | https://chromewebstore.google.com/detail/dfplbbckjklofcdihmppjlgjnejmpibi | Adds a company switcher, a page opener and page inspection shortcuts to Business Central. | Browser extension | Install or run it
 - Business Central MCP | https://github.com/SShadowS/business-central-mcp | Let an AI assistant open pages and fill in fields in Business Central. | AI agent tool | Install or run it | Can change your tenant
 - Business Central MCP Server | https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/mcp-overview | Let an AI assistant work with Business Central records and processes. | AI agent tool | Needs a sign-in | Can change your tenant
 - Business Central on Linux | https://github.com/aldevtools/MsDyn365Bc.On.Linux | Run the Business Central server on Linux with Docker. | Command line | Install or run it
 - BusinessCentral.LinterCop | https://marketplace.visualstudio.com/items?itemName=StefanMaron.businesscentral-lintercop | Extra code checks for Business Central AL projects. | Editor extension | Install or run it
+- BusinessCentral.Sentinel | https://github.com/StefanMaron/BusinessCentral.Sentinel | Get alerts about problems in a Business Central environment. | Desktop app | Install or run it
 - CA Insight | https://github.com/emiliensocchi/entra-ca-insight | Find gaps in your Conditional Access policies. | Command line | Install or run it
 - CA Policy Reviewer | https://www.cloudekhosting.com/tools/conditional-access-policy-reviewer.html | Find gaps in exported Conditional Access policies. | Web | Paste or type: not tested
 - CA Policy Simulator | https://jasperbernaers.com/conditional-access-policy-simulator/ | Simulate sign-ins against Conditional Access policies. | Web | Paste or type: not tested
@@ -373,6 +431,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Catesta | https://www.powershellgallery.com/packages/Catesta | Create PowerShell module projects with builds and tests ready. | PowerShell | Install or run it
 - Cayosoft Guardian Protector | https://www.cayosoft.com/products/guardian/guardian-protector/ | Watch Active Directory, Entra and Microsoft 365 for risky changes and threats. | Desktop app | Install or run it | Free tier: Monitoring and alerts are free. Undoing changes needs a paid product
 - CBSEnum | https://github.com/himselfv/CBSEnum | View and remove Windows component packages. | Desktop app | Install or run it
+- CCMS | https://github.com/directions4partners/CCMS | Manage your customers' Business Central tenants from one place. | Desktop app | Install or run it | Can change your tenant
 - cert-manager Key Vault Sync | https://github.com/rdvansloten/cert-manager-key-vault-sync | Copy Kubernetes certificates to Azure Key Vault. | Command line | Install or run it | Can change your tenant
 - CertAdmin | https://www.powershellgallery.com/packages/CertAdmin | Manage server certificates and who can use them. | PowerShell | Install or run it
 - ceterion Packaging Framework | https://github.com/ceterion/PackagingFramework | Standard way to script Windows app packages. | PowerShell | Install or run it
@@ -389,7 +448,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Ciellos D365FFO Dev Tools | https://marketplace.visualstudio.com/items?itemName=Ciellos.CiellosD365FFOTools2022 | Shortcuts for X++ development in Finance and Operations. | Editor extension | Install or run it
 - CIPP | https://cipp.app/ | Manage many Microsoft 365 tenants from one place. | Web | Install or run it | Can change your tenant | Free tier: Free if you host it yourself
 - CIPP API module | https://github.com/BNWEIN/CIPPAPIModule | Automate CIPP from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- CIPP MCP server | https://github.com/WYRE-AI/cipp-mcp | Let an AI assistant work with your customers' tenants through CIPP. | AI agent tool | Install or run it | Can change your tenant
 - Claude Code for Visual Studio | https://github.com/firish/claude_code_vs | Use Claude Code inside Visual Studio. | Editor extension | Install or run it
+- CleanHeader | https://chromewebstore.google.com/detail/pohhaojbkjkidgkckimnllekcdegejpo | Read email headers and see why a message failed or was delayed. | Browser extension | Install or run it
 - CleanupMonster | https://github.com/EvotecIT/CleanupMonster | Find, disable and remove stale computers in Active Directory. | PowerShell | Install or run it
 - CLI for Microsoft 365 | https://pnp.github.io/cli-microsoft365/ | Manage a Microsoft 365 tenant from Windows, macOS or Linux. | Command line | Install or run it | Can change your tenant
 - CLI for Microsoft 365 for VS Code | https://github.com/pnp/vscode-cli-microsoft365 | Write CLI for Microsoft 365 scripts faster in VS Code. | Editor extension | Install or run it
@@ -398,6 +459,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Client Center for Configuration Manager | https://github.com/rzander/sccmclictr | Troubleshoot the Configuration Manager client on remote PCs. | Desktop app | Install or run it
 - ClientInspector | https://github.com/KnudsenMorten/ClientInspectorV2 | Collect Windows client health and security data into Log Analytics. | PowerShell | Install or run it | Can change your tenant
 - Cloud Custodian | https://github.com/cloud-custodian/cloud-custodian | Write rules that find and fix risky or wasteful cloud resources. | Command line | Install or run it | Can change your tenant
+- Cloud PC Image Updater | https://github.com/VaishnavKuruvaikandy/W365ImageUpdater | Change the image on a Windows 365 policy and reprovision its Cloud PCs. | Desktop app | Install or run it | Can change your tenant
 - Cloud Policy Preferences | https://www.cloudpolicypreferences.com/ | Group Policy Preferences-style drives, printers and registry settings. | Web | Needs a sign-in
 - cloud-cost-cli | https://github.com/vuhp/cloud-cost-cli | Find savings in your cloud bill. | Command line | Install or run it
 - cloudcost | https://github.com/Simplifi-ED/cloudcost | Compare Azure prices from a terminal. | Command line | Install or run it
@@ -413,6 +475,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - CMTrace Open | https://github.com/adamgell/cmtraceopen | Read Intune and Configuration Manager logs. | Desktop app | Install or run it
 - CMTrace.dev | https://cmtrace.dev/ | Read SCCM and Intune log files in the browser. | Web | Paste or type: nothing sent in our test
 - Code Search | https://marketplace.visualstudio.com/items?itemName=ms.vss-code-search | Search code across all your Azure DevOps repositories. | Azure DevOps extension | Install or run it
+- CodeDB Lens | https://github.com/codedb-io/codedb-lens | Check the health of a SQL Server or PostgreSQL database without changing it. | Command line | Install or run it
 - CodeNav | https://github.com/sboulema/CodeNav | See the outline of a code file in Visual Studio. | Editor extension | Install or run it
 - CodeTwo free tools | https://www.codetwo.com/freeware/ | Back up Microsoft 365 data and bulk load staff photos. | Desktop app | Install or run it | Can change your tenant | Includes: Active Directory Photos, Backup for Office 365, User Photos for Office 365
 - Codist | https://github.com/wmjordan/Codist | Improve highlighting and navigation in Visual Studio. | Editor extension | Install or run it
@@ -444,6 +507,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Convert-Etl2Pcapng | https://www.powershellgallery.com/packages/Convert-Etl2Pcapng | Turn Windows network traces into files Wireshark can open. | PowerShell | Install or run it
 - Copilot Adoption Bot | https://github.com/pnp/copilot-adoption-bot | Send staff helpful Copilot tips in Teams. | Web | Install or run it | Can change your tenant
 - Copilot Agent Kit | https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit | Test, govern and measure Copilot Studio agents. | Web | Install or run it | Can change your tenant
+- Copilot AI Governance pack for Maester | https://github.com/chadmcox/maester-ai-governance-pack | Check Copilot, Copilot Studio and Agent 365 settings with Maester. | PowerShell | Install or run it
 - Copilot Studio Agent Analyser | https://github.com/Roelzz/mcs-agent-analyser | See what a Copilot Studio agent did from its export or transcript. | Web | Install or run it
 - Copilot Studio for VS Code | https://github.com/microsoft/vscode-copilotstudio | Edit Copilot Studio agents in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Copilot Studio MCP | https://marketplace.visualstudio.com/items?itemName=GijsTromp.copilot-studio-mcp | Build Copilot Studio agents from files with an AI assistant. | Editor extension | Install or run it | Can change your tenant
@@ -465,6 +529,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Customize Visual Studio Window Title | https://github.com/mayerwin/vs-customize-window-title | Tell Visual Studio windows apart by their titles. | Editor extension | Install or run it
 - D365 Environment Comparison | https://github.com/abhishek-t-67/D365EnvironmentComparison | Compare two Dataverse environments in XrmToolBox. | Desktop app | Needs a sign-in
 - D365 F&O MCP Server | https://github.com/dynamics365ninja/d365fo-mcp-server | Give an AI assistant your finance and operations classes, tables and forms. | AI agent tool | Install or run it
+- D365 F&O NuGet Sync | https://github.com/vjanardhana12/d365fo-nuget-sync | Copy finance and operations packages from Lifecycle Services to Azure Artifacts. | Desktop app | Install or run it | Can change your tenant
 - D365 Finance and Operations MCP | https://github.com/zhound420/D365FO-claude-connector | Let an AI assistant query Finance and Operations data. | AI agent tool | Install or run it
 - D365 FO Configuration Comparator | https://github.com/prashantdce21MSFT/d365-fo-configuration-comparator | Compare Finance and Operations settings between environments. | Editor extension | Install or run it
 - D365 Publisher | https://marketplace.visualstudio.com/items?itemName=TomaszPychynski.D365Publisher64 | Publish Dynamics 365 web resources and plugins from Visual Studio. | Editor extension | Install or run it | Can change your tenant
@@ -483,10 +548,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Data Lineage for SQL Server | https://github.com/ChrisDevRepo/vscode_data_lineage | See how SQL Server tables, views and procedures connect. | Editor extension | Install or run it
 - Database Manager | https://github.com/victor-wiki/DatabaseManager | Manage and convert between several database types. | Desktop app | Install or run it
 - DataHub App for Copilot | https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots | Explore how your organisation uses Microsoft 365 Copilot and agents. | Desktop app | Install or run it
+- Dataverse Configuration Migration Tool | https://github.com/dotnetprog/dataverse-configuration-migration-tool | Export and import configuration data between Dataverse environments. | Command line | Install or run it | Can change your tenant
 - Dataverse DevTools | https://github.com/Power-Maverick/DataverseDevTools-VSCode | Browse Dataverse tables and generate code from VS Code. | Editor extension | Install or run it
 - Dataverse MCP Server | https://github.com/rededis/dataverse-mcp-server | Read and update Dataverse records from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Dataverse PowerShell module | https://alm4dataverse.github.io/powershell/ | Query and change Dataverse data, solutions and customisations. | PowerShell | Install or run it | Can change your tenant
 - Dataverse PowerTools | https://marketplace.visualstudio.com/items?itemName=dataversepowertools.dataverse-powertools | Build and deploy Dataverse plugins, web resources and solutions. | Editor extension | Install or run it | Can change your tenant
+- Dataverse REST Builder | https://github.com/GuidoPreite/DRB | Build and test Dataverse Web API requests. | Browser extension | Install or run it | Can change your tenant
 - Dataverse Row Counter | https://www.ashishvishwakarma.com/DataverseRowCounter/ | Count the records in Dataverse tables from a browser. | Web | Needs a sign-in
 - Dataverse to Power BI | https://github.com/mscottsewell/DataverseToPowerBI | Build a Power BI model from Dataverse tables. | Desktop app | Install or run it
 - Dataverse Tools for VS Code | https://marketplace.visualstudio.com/items?itemName=gdhillon.dataverse-environments | Connect to Dataverse, build FetchXML queries and read plugin code. | Editor extension | Install or run it | Can change your tenant
@@ -502,6 +569,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DBA database | https://github.com/amtwo/dba-database | Helper procedures and community tools for running SQL Server. | Command line | Install or run it
 - DBA MultiTool | https://github.com/lowlydba/dba-multitool | Document and tune SQL Server databases. | Command line | Install or run it
 - dbachecks | https://www.powershellgallery.com/packages/dbachecks | Check that SQL Server follows good practice. | PowerShell | Install or run it
+- DbaClientX | https://github.com/EvotecIT/DbaClientX | Run SQL Server queries from PowerShell. | PowerShell | Install or run it
 - dbaclone | https://github.com/dataplat/dbaclone | Make small, quick copies of SQL Server databases for testing. | PowerShell | Install or run it
 - dbatools | https://dbatools.io/ | Migrate, back up, test and manage SQL Server from PowerShell. | PowerShell | Install or run it
 - DBCode | https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode | Browse, query and edit SQL Server and other databases in VS Code. | Editor extension | Install or run it | Free tier: Core features are free, including for commercial use. Paid plans add more
@@ -541,6 +609,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DFIR Hub | https://dfirhub.com | Look up Windows forensic evidence and how to collect it. | Web | Access not checked
 - DFIR ORC | https://github.com/DFIR-ORC/dfir-orc | Collect forensic evidence from Windows at scale. | Command line | Install or run it
 - DFIRWS | https://github.com/reuteras/dfirws | Investigate suspicious files inside Windows Sandbox. | PowerShell | Install or run it
+- DHNET Cloud Toolkit | https://dharper.co.uk/cloud-toolkit | Azure calculators and planners for cost, networking, identity, governance and backup. | Web | No access or data needed | Includes: AVD Session Host Sizer, Azure Firewall vs FortiGate, Azure Hybrid Benefit, Azure Role Finder, Backup Retention Calculator, Composite SLA Calculator, Conditional Access Planner, Cost Calculator, Entra ID Licence Finder, Is This an Azure IP?, Migration Calculator, Naming Generator & Checker, NSG Rule Builder, Private Endpoint DNS, Region Pairs & Zones, Reserved Instances, Storage Redundancy & Tier Picker, Tag Policy Builder, VM Comparison, VM Size Calculator, VNet & Subnet Planner, VPN & ExpressRoute Gateway
 - DiskSpd | https://github.com/microsoft/diskspd | Measure disk and storage performance. | Command line | Install or run it
 - DISMTools | https://github.com/CodingWonders/DISMTools | A graphical front end for DISM to service Windows images. | Desktop app | Install or run it
 - Ditto | https://github.com/sabrogden/Ditto | Keep and search a history of everything you copy. | Desktop app | Install or run it
@@ -555,6 +624,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DocumentDB MCP Server | https://github.com/microsoft/documentdb-mcp | Let an AI assistant work with Azure DocumentDB databases. | AI agent tool | Install or run it | Can change your tenant
 - Docusaurus.Powershell | https://github.com/alt3/Docusaurus.Powershell | Turn PowerShell module help into a documentation website. | PowerShell | Install or run it
 - dotnet-appsettings | https://github.com/NetLah/dotnet-appsettings | Turn appsettings.json files into Azure App Service settings. | Command line | Install or run it
+- dotnet-eventgrid | https://github.com/devlooped/dotnet-eventgrid | Watch Azure Event Grid events live from the terminal. | Command line | Install or run it
 - dotnet-sqltest | https://github.com/cagrin/dotnet-sqltest | Run tSQLt database tests in a temporary SQL Server container. | Command line | Install or run it
 - DPI | https://github.com/devlead/DPI | List a project's dependencies and send them to Azure Monitor. | Command line | Install or run it | Can change your tenant
 - Dredge | https://github.com/mthalman/dredge | Inspect container images and registries, including Azure Container Registry. | Command line | Install or run it
@@ -569,6 +639,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DUDE Manager | https://github.com/danielpetri666/DUDE-Manager | Set up, deploy and monitor device update enforcement. | Desktop app | Install or run it | Can change your tenant
 - Durable Functions Monitor | https://github.com/microsoft/DurableFunctionsMonitor | Watch and debug Azure Durable Functions. | Web | Install or run it | Can change your tenant
 - DV Quick Run | https://marketplace.visualstudio.com/items?itemName=dv-forgelab.dv-quick-run | Investigate Dataverse data and metadata from VS Code. | Editor extension | Install or run it | Free tier: The basic version is free. Pro plans add more
+- DynaAppX | https://github.com/iamhoho/DynaAppX | Tools for Power Apps and Dynamics 365 power users, installed as a solution. | Desktop app | Install or run it | Can change your tenant
 - Dynamics 365 Commerce MCP Server | https://learn.microsoft.com/en-us/dynamics365/commerce/commerce-mcp | Let an AI assistant help shoppers find products, check out and track orders. | AI agent tool | Needs a sign-in | Can change your tenant
 - Dynamics 365 Customer Insights MCP Server | https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/mcp-server-tools | Give an AI assistant customer profiles, segments and predictions, and let it create journeys. | AI agent tool | Needs a sign-in | Can change your tenant
 - Dynamics 365 Customer Service MCP Server | https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/connect-agent-model-context-protocol | Let an AI assistant find, update and close customer service cases. | AI agent tool | Needs a sign-in | Can change your tenant
@@ -595,11 +666,13 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - EMOS | https://github.com/kayasax/EMOS | Find Entra groups and policies that use the retired MemberOf rule. | PowerShell | Needs a sign-in
 - Endpoint Registry Studio | https://registry.modernendpoint.de/ | Build registry script packages for Intune. | Web | No access or data needed
 - Endpoint Toolbelt | https://github.com/soulbit-nl/endpoint-toolbelt | Lets staff fix common app install and Windows problems on Intune devices themselves. | Desktop app | Install or run it
+- Enrollment Bundle Studio | https://github.com/CMYK4NO/Enrollment-Bundle-Intune | Design a macOS enrolment screen and package it for Intune. | Desktop app | Install or run it
 - Enterprise Azure Policy as Code | https://azure.github.io/enterprise-azure-policy-as-code/ | Manage Azure Policy at scale from a Git repository. | PowerShell | Install or run it | Can change your tenant
 - Enterprise Zapp | https://github.com/scottalt/Enterprise-Zapp | Find unused or risky enterprise apps in Entra. | Command line | Install or run it
 - Entra App Auditor | https://github.com/pryrotech/entra-app-auditor | Find apps that users have approved themselves. | PowerShell | Install or run it
 - Entra App Exposure | https://github.com/0xDarknightHacks/EntraAppExposure | Find Entra apps whose permissions, owners or secrets need review. | PowerShell | Needs a sign-in
 - Entra App Registration Expiry Check | https://github.com/Vostrugin/entra-app-registration-expiry-check | Find app secrets and certificates that have expired or soon will. | PowerShell | Needs a sign-in
+- Entra Auth Tracer | https://github.com/darrenjrobinson/EntraAuthTracer | See the tokens and requests behind an Entra sign-in. | Browser extension | Install or run it
 - Entra Change Tracker | https://entratracker.aboutcloud.io/ | Track Entra retirements and breaking changes. | Web | No access or data needed
 - Entra Connect for Samba | https://github.com/tranquilit/AzureADConnect_Samba4 | Sync a Samba Active Directory to Entra. | Command line | Install or run it | Can change your tenant
 - Entra Diff | https://entradiff.merill.net/ | A daily log of changes in Entra. | Web | No access or data needed
@@ -638,6 +711,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Estimate | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.estimate | Planning poker for Azure Boards work items. | Azure DevOps extension | Install or run it | Can change your tenant
 - EthicalInsight | https://github.com/AlchemiistCreative/EthicalInsight | Collect audit events from several domain controllers in one place. | Web | Install or run it
 - ETWAnalyzer | https://github.com/Siemens-Healthineers/ETWAnalyzer | Analyse many Windows performance traces at once. | Command line | Install or run it
+- ETWLocksmith | https://github.com/olafhartong/ETWLocksmith | See who can read which Windows event tracing providers. | Command line | Install or run it
 - etwprof | https://github.com/Donpedro13/etwprof | Profile native Windows apps. | Command line | Install or run it
 - EtwSuite | https://github.com/Idov31/EtwSuite | Browse and record Windows event tracing data. | Desktop app | Install or run it
 - EV Business Central Dev Tool | https://marketplace.visualstudio.com/items?itemName=ElbekVejrup.ev-business-central-dev-tool | Manage Business Central containers, environments and dependencies. | Editor extension | Install or run it | Can change your tenant
@@ -655,6 +729,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - excel-vba-sync | https://marketplace.visualstudio.com/items?itemName=9kv8xiyi.excel-vba-sync | Move VBA modules between Excel and VS Code. | Editor extension | Install or run it
 - ExcelFast | https://github.com/JustinGrote/ExcelFast | Read and write large Excel files quickly in PowerShell. | PowerShell | Install or run it
 - ExcelMcp | https://excelmcpserver.dev/ | Let AI assistants work in the real Excel app, including Power Query and PivotTables. | AI agent tool | Install or run it
+- Exchange Certificate Swap | https://github.com/LoneRiderOH/exchange-cert-swap | Replace the public certificate on Exchange Server 2016, 2019 and SE. | PowerShell | Install or run it
 - Exchange Mailbox SOA Manager | https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager | See and switch where each hybrid mailbox is managed. | PowerShell | Install or run it | Can change your tenant
 - Exchange Online PowerShell | https://learn.microsoft.com/en-us/powershell/exchange/exchange-online-powershell-v2 | Manage Exchange Online, and connect to Purview, from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - Exchange Reporter | https://github.com/FrankysWeb/Exchange-Reporter | Email yourself regular statistics about Exchange Server. | PowerShell | Install or run it
@@ -675,6 +750,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Fabric Data Engineering for VS Code | https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse | Edit and run Microsoft Fabric notebooks and Spark jobs. | Editor extension | Install or run it | Can change your tenant
 - Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
 - Fabric Data Warehouse MCP Server | https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server | Let an AI assistant run T-SQL against a Fabric warehouse. | AI agent tool | Needs a sign-in | Can change your tenant
+- Fabric Governance Hub | https://github.com/misantibanez/fabric-governance-hub | Set up, govern and map Microsoft Fabric workspaces. | Web | Install or run it | Can change your tenant
 - Fabric IQ MCP Server | https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp | Let an AI assistant answer questions from Power BI reports and models. | AI agent tool | Needs a sign-in
 - Fabric Lakehouse Developer | https://marketplace.visualstudio.com/items?itemName=ShasVaddi.fabric-lakehouse-developer | Build Fabric lakehouses, pipelines and models in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Fabric MCP Server (local) | https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/pro-dev-local/overview-local-mcp-server | Let an AI assistant use Fabric API guidance and OneLake files. | AI agent tool | Install or run it | Can change your tenant
@@ -707,8 +783,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - File Explorer (omeryanar) | https://github.com/omeryanar/FileExplorer | A tabbed alternative to Windows File Explorer. | Desktop app | Install or run it
 - File2Startup | https://github.com/ElektroStudios/File2Startup | Make a program start with Windows. | Desktop app | Install or run it
 - Files | https://files.community | Use a modern replacement for File Explorer. | Desktop app | Install or run it
+- Find Next CIDR Range | https://github.com/libre-devops/FindNextCIDRRange | Find the next free address range in an Azure virtual network. | Web | Install or run it
 - Find-OpenFile | https://github.com/ironmansoftware/findopenfiles | Find which process has a file open. | PowerShell | Install or run it
 - FinOps toolkit | https://microsoft.github.io/finops-toolkit/ | Reports, workbooks and automation for understanding and cutting Azure costs. | PowerShell | Install or run it
+- FirewallRuleCreator | https://github.com/b0rx/FirewallRuleCreator | Create Windows firewall rules in bulk and clean up old ones. | Desktop app | Install or run it
 - fivenumber tools | https://tools.fivenumber.com/ | URL and claims decoders, file name checker and agent manifest builder. | Web | Paste or type: nothing sent in our test | Includes: Adaptive Card Validator, CAML Query Builder, Column Formatting Builder, Copilot Agent Manifest Builder, File Name & Path Validator, Graph Connector Schema Builder, Graph OData Query Builder, JWT & Access Token Decoder, KQL Search Query Builder, M365 Metrics Monitor, Microsoft Search Query Tool, Parse JSON Schema Generator, PnP PowerShell Command Generator, SharePoint & OneDrive URL Decoder, SharePoint Claims Decoder, SharePoint REST Query Builder, Sharing Link Auditor, SPFx Package Inspector, SPStorageTree, User Access Explorer, View Formatting Builder
 - Fix-OneDrive-Zip | https://github.com/pmqs/Fix-OneDrive-Zip | Repair large zip files from OneDrive that won't open. | Command line | Install or run it
 - FixMyADMX | https://github.com/MHimken/FixMyADMX | Fix policy template files so Intune accepts them. | PowerShell | Install or run it
@@ -719,6 +797,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Fluent Store | https://github.com/yoshiask/FluentStore | Search the Microsoft Store, WinGet and more together. | Desktop app | Install or run it
 - FluentTaskScheduler | https://github.com/TRGamer-tech/FluentTaskScheduler | A modern view of Windows Task Scheduler. | Desktop app | Install or run it
 - Flux for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=allensandiego.as-azure-devops | Work with Azure DevOps items from VS Code. | Editor extension | Install or run it | Can change your tenant
+- FolderNTFS-Tool | https://github.com/karanikn/FolderNTFS-Tool | Export, import and restore NTFS folder permissions. | PowerShell | Install or run it
 - Foundry IQ MCP endpoint | https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-retrieve | Let an AI assistant query a Foundry IQ (Azure AI Search) knowledge base. | AI agent tool | Needs a sign-in
 - Foundry MCP Server | https://learn.microsoft.com/en-us/azure/foundry/mcp/get-started | Let an AI assistant work with your Microsoft Foundry models and agents. | AI agent tool | Needs a sign-in | Can change your tenant
 - Foundry OSD | https://github.com/foundry-osd/foundry | Build USB, ISO or network boot media that installs Windows 11, with a guided screen for technicians. | Desktop app | Install or run it
@@ -727,11 +806,15 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - FreePartition | https://github.com/rfiori/FreePartition | Manage disk partitions and recover deleted files. | Desktop app | Install or run it
 - fscps.tools | https://www.powershellgallery.com/packages/fscps.tools | Automate Finance and Supply Chain builds and releases. | PowerShell | Install or run it | Can change your tenant
 - FSLogix Doctor | https://github.com/xGreeny/fslogix-doctor | Explain FSLogix errors and how to fix them. | PowerShell | Install or run it
+- FSLogix Health Check | https://github.com/WayneBellows/fslogix-healthcheck | Check FSLogix settings and health on session hosts. | PowerShell | Install or run it
+- FSLogix profile disk conversion | https://github.com/andif888/convert-udp-fslogix | Convert Microsoft user profile disks to FSLogix. | PowerShell | Install or run it
 - G2G | https://github.com/rikardronnkvist/G2G | Keep a history of Group Policy changes in Git. | PowerShell | Install or run it
 - Generate Release Notes | https://marketplace.visualstudio.com/items?itemName=richardfennellBM.BM-VSTS-XplatGenerateReleaseNotes | Create a release notes file from a pipeline's commits and work items. | Azure DevOps extension | Install or run it
+- Get-AzVMAvailability | https://github.com/ZacharyLuz/Get-AzVMAvailability | Check virtual machine size restrictions, quota and prices across Azure regions. | PowerShell | Install or run it
 - Get-WindowsAutopilotInfo Community | https://github.com/andrew-s-taylor/WindowsAutopilotInfo | Collect Autopilot hardware hashes and import devices. | PowerShell | Install or run it | Can change your tenant
 - GetCert2 | https://github.com/GeorgeSchiro/GetCert2 | Get and renew website certificates automatically on Windows. | Desktop app | Install or run it
 - GetCurrent | https://updates.getcurrent.cloud | Dashboard of Message Center changes and updates. | Web | Sign-in optional | Free tier: Has paid tiers
+- GetIntuneAssignments | https://github.com/sibranda/GetIntuneAssignments | See what is assigned to whom in Intune. | Desktop app | Install or run it
 - GetStoreApp | https://github.com/Gaoyifei1011/GetStoreApp | Download Microsoft Store apps for offline install. | Desktop app | Install or run it
 - Git Credential Manager | https://github.com/git-ecosystem/git-credential-manager | Sign in to Azure Repos and GitHub from Git safely. | Command line | Install or run it
 - Git Diff Margin | https://github.com/laurentkempe/GitDiffMargin | See Git changes beside your code in Visual Studio. | Editor extension | Install or run it
@@ -743,6 +826,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - GitTools for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=gittools.gittools | Work out version numbers and create release notes in pipelines. | Azure DevOps extension | Install or run it
 - godap | https://github.com/Macmod/godap | Browse and edit Active Directory in a terminal. | Command line | Install or run it | Can change your tenant
 - GoInterruptPolicy | https://github.com/spddl/GoInterruptPolicy | View and change how Windows devices share processor interrupts. | Desktop app | Install or run it
+- goldboot | https://github.com/cilki/goldboot | Build ready-to-deploy Windows and Linux machine images. | Command line | Install or run it
 - GoXDR | https://goxdr.fyi/ | Search a library of KQL detections. | Web | No access or data needed
 - GPORais | https://gporais.com/ | Search Group Policy settings and registry keys. | Web | No access or data needed
 - GPOZaurr | https://github.com/EvotecIT/GPOZaurr | Report on Group Policy problems and fix many of them. | PowerShell | Install or run it
@@ -753,6 +837,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Graph.EasyPIM | https://github.com/rakheshster/PowerShell-GraphEasyPIM | Activate your own Entra admin roles from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - graph2otel | https://github.com/rknightion/graph2otel | Send Microsoft 365 metrics and logs to your monitoring system. | Command line | Install or run it
 - GraphLens | https://graphlens.rksolutions.nl | Explore Microsoft Graph permissions, roles and endpoints. | Web | Paste or type: not tested
+- GraphMind | https://github.com/askaresh/graphmind | Give an AI assistant up-to-date knowledge of Microsoft Graph. | AI agent tool | Install or run it
 - GraphTools | https://github.com/MARCO-K/GraphTools | Entra security checks, incident response and reports. | PowerShell | Install or run it | Can change your tenant
 - Greenshot | https://github.com/greenshot/greenshot | Take, mark up and share screenshots. | Desktop app | Install or run it
 - Greybeard | https://github.com/OpenAdminOS/greybeard | Skills that give your AI assistant Microsoft 365, Intune and Entra admin knowledge. | AI agent tool | Install or run it
@@ -769,6 +854,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - HardeningAuditor | https://github.com/cottinghamd/HardeningAuditor | Compare Windows and Office with Australian Cyber Security Centre hardening guides. | PowerShell | Install or run it
 - HardeningKitty | https://github.com/scipag/HardeningKitty | Compare a Windows setup with a hardening checklist, and apply the settings if you choose. | PowerShell | Install or run it
 - HardenSysvol | https://www.powershellgallery.com/packages/HardenSysvol | Scan the SYSVOL folder for passwords and risky files. | PowerShell | Install or run it
+- Hardentools | https://github.com/hardentools/hardentools | Turn off risky Windows and Office features on a PC. | Desktop app | Install or run it
 - Harlequin | https://github.com/tconbeer/harlequin | Write and run SQL in a terminal. | Command line | Install or run it
 - HashCopy | https://github.com/markwragg/PowerShell-HashCopy | Copy only files that have really changed. | PowerShell | Install or run it
 - Hawk | https://github.com/T0pCyber/hawk | Collect Microsoft 365 log evidence when you suspect an account is compromised. | PowerShell | Install or run it
@@ -803,6 +889,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - IIS Administration API | https://github.com/microsoft/IIS.Administration | Manage IIS web servers through a web API. | Web | Install or run it
 - IIS Compression | https://github.com/microsoft/IIS.Compression | Add Brotli and faster gzip compression to IIS. | Desktop app | Install or run it
 - IIS Web App Deployment Using WinRM | https://marketplace.visualstudio.com/items?itemName=ms-vscs-rm.iiswebapp | Deploy websites to IIS and databases to SQL Server from a pipeline. | Azure DevOps extension | Install or run it
+- IIS Web Manager | https://github.com/microsoft/IIS.WebManager | Manage IIS web servers from a browser or Windows Admin Center. | Web | Install or run it
 - iisexpress-proxy | https://github.com/icflorescu/iisexpress-proxy | Test IIS Express sites from phones and other devices. | Command line | Install or run it
 - IISParser | https://www.powershellgallery.com/packages/IISParser | Read IIS log files. | PowerShell | Install or run it
 - ILSpy | https://github.com/icsharpcode/ILSpy | Read the code inside .NET programs. | Desktop app | Install or run it
@@ -840,12 +927,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune Debug Toolkit | https://msendpointmgr.com/intune-debug-toolkit/ | Troubleshoot devices managed by Intune. | Desktop app | Install or run it
 - Intune Deployer | https://jordythery.be/intune-deployer.html | Send Mac and iPhone settings to Intune from files, on a Mac. | Desktop app | Install or run it | Can change your tenant
 - Intune Device Details GUI | https://github.com/petripaavola/IntuneDeviceDetailsGUI | See everything assigned to an Intune device, and why, in one report. | PowerShell | Install or run it
+- Intune Device Migration | https://github.com/stevecapacity/intunemigration-v9 | Move Windows devices from one Intune tenant to another. | PowerShell | Install or run it | Can change your tenant
 - Intune Device Troubleshooter | https://github.com/JayRHa/intune-device-troubleshooter | Diagnose problems on an Intune device from one window. | PowerShell | Install or run it | Can change your tenant
 - Intune Device Workbench | https://github.com/tomkimberlin/intune-device-workbench | Get LAPS passwords and support Intune devices from one window. | PowerShell | Install or run it | Can change your tenant
 - Intune Documentation | https://intunedocumentation.com/ | Generate PDF or Word documentation of your Intune tenant. | Web | Needs a sign-in | Free tier: Web version is free; desktop plans are paid
 - Intune Drive Mapping Generator | https://intunedrivemapping.azurewebsites.net/ | Turn drive mapping Group Policy into a PowerShell script for Intune. | Web | Paste or type: not tested
 - Intune dsregcmd Analyzer | https://www.intunediag.com/ | Paste dsregcmd output to diagnose device registration. | Web | Paste or type: nothing sent in our test
 - Intune EAM App Catalog | https://eam.drung.dev/ | Search the Enterprise App Management catalog. | Web | No access or data needed
+- Intune Enhancer | https://chromewebstore.google.com/detail/geifmacoimaenjdednhfiegamkjkgjjm | See primary users, group sizes and install status in the Intune admin center, and find duplicate or unused policies. | Browser extension | Install or run it
 - Intune Firewall Migration | https://github.com/ennnbeee/IntuneFirewallMigration | Move Windows firewall rules from Group Policy to Intune. | PowerShell | Install or run it | Can change your tenant
 - Intune Guardian | https://intuneguardian.com/ | Browse audit events and admin changes. | Web | Needs a sign-in
 - Intune Housekeeper | https://github.com/kbentis/IntuneHousekeeper | Read-only check that lists Intune policies, apps and devices worth cleaning up. | PowerShell | Install or run it
@@ -872,6 +961,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune-App-Sandbox | https://github.com/UniverseCitiz3n/Intune-App-Sandbox | Test app installers in Windows Sandbox. | PowerShell | Install or run it
 - intune-uploader | https://github.com/almenscorner/intune-uploader | Automate uploading Mac apps to Intune. | Command line | Install or run it | Can change your tenant
 - IntuneAccess | https://controlaltdeletetechbits.co.uk/ | Query who has what access in Intune, read only. | PowerShell | Install or run it
+- IntunEAM Live | https://github.com/app2pack/IntunEAM-Live | See which apps are in the Intune Enterprise App Catalog. | Web | Install or run it
 - IntuneAppBuilder | https://github.com/simeoncloud/IntuneAppBuilder | Package Windows apps for Intune on Windows, Linux or macOS. | Command line | Install or run it | Can change your tenant
 - IntuneAppDoc | https://intuneappdoc.com | Document Win32 app packages from their files. | Web | Paste or type: not tested
 - IntuneBrew | https://www.intunebrew.com/ | Deploy macOS apps to Intune. | Web | Needs a sign-in | Can change your tenant
@@ -914,6 +1004,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - IronDeploy | https://github.com/Syrinoxsis/IronDeploy | Install Windows across a network. | Web | Install or run it
 - isHiddenInViewMode | https://jonathanjihwankim.github.io/isHiddenInViewMode/ | Hide, show and reorder many Power BI filters at once. | Web | Access not checked
 - IsWiX | https://github.com/iswix-llc/IsWiX | Design Windows installers for the WiX toolset. | Desktop app | Install or run it
+- IT Partner licensing calculators | https://o365hq.com/tools | Work out what Microsoft 365, Windows Server, SQL Server, Teams Phone and Dynamics 365 licences would cost. | Web | No access or data needed | Includes: CAL Calculator, Copilot Studio Capacity Estimator, Dynamics 365 Licensing Calculator, E5 vs E3 + Add-ons Calculator, ESU Calculator, Microsoft 365 Cost Calculator, SQL Server Licensing Calculator, Teams Phone Licensing Calculator, Visual Studio Calculator, Windows 365 vs Azure Virtual Desktop, Windows Server Licensing Calculator
 - J365 IntunePSApp | https://github.com/sesantanajr/J365-IntunePSApp | Package, test and publish Windows apps to Intune without scripting. | Desktop app | Install or run it | Can change your tenant
 - Jailer | https://github.com/Wisser/Jailer | Export small, complete samples of a database. | Desktop app | Install or run it
 - Jira to Azure DevOps migrator | https://github.com/solidify/jira-azuredevops-migrator | Move Jira issues to Azure DevOps work items. | Command line | Install or run it | Can change your tenant
@@ -944,6 +1035,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Kusto Explorer for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-kusto.kusto-explorer-vscode | Write, run and chart Kusto queries. | Editor extension | Install or run it
 - Kusto MCP Server | https://github.com/johnib/kusto-mcp | Ask questions of Azure Data Explorer from an AI assistant. | AI agent tool | Install or run it
 - Kusto Notebooks | https://github.com/microsoft/vscode-ext-kusto | Run Azure Data Explorer queries in VS Code notebooks. | Editor extension | Install or run it
+- Kusto Query CLI | https://github.com/ericwastaken/KustoQueryCli | Let an AI assistant query Azure Data Explorer, or run the queries yourself. | AI agent tool | Install or run it
 - Kusto Workbench | https://marketplace.visualstudio.com/items?itemName=angelos-petropoulos.vscode-kusto-workbench | Run KQL in a notebook with charts. | Editor extension | Install or run it
 - kusto-cli | https://github.com/DamianEdwards/kusto-cli | Explore and query Azure Data Explorer from a terminal. | Command line | Install or run it
 - KustoForge | https://github.com/ChrisHuber1/KustoForge | Build KQL queries for Defender and Sentinel from a form. | Desktop app | Install or run it
@@ -957,9 +1049,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - LanguagePackDeployer | https://rksolutions.nl/tools/#languagepack-deployer | Deploy Windows language packs with Intune. | Web | Needs a sign-in | Can change your tenant
 - LAPS4LINUX | https://github.com/schorschii/LAPS4LINUX | Use LAPS from Linux and macOS, and rotate Linux admin passwords. | Desktop app | Install or run it
 - LAPSLens | https://github.com/joshua-d-miller/LAPSLens | Look up LAPS passwords from a Mac. | Desktop app | Install or run it
+- lawless-waf | https://github.com/mortennordbye/lawless-waf | Tune false positives in the Azure web application firewall on Front Door and Application Gateway. | Web | Install or run it
 - Layer8 | https://github.com/JBoogieman/layer8 | Adds right-click checks and fixes to the Configuration Manager console. | Desktop app | Install or run it
 - LazaScope | https://github.com/kimineechan/LazaScope | See and explain what a PC is running and connecting to. | Desktop app | Install or run it
 - Lazvard Message | https://github.com/PejmanNik/lazvard-message | Imitate Azure Service Bus on your computer for testing. | Command line | Install or run it
+- lazyaz | https://github.com/karlssonsimon/lazyaz | Browse Blob Storage, Service Bus, Key Vault and App Configuration from the terminal. | Command line | Install or run it | Can change your tenant
 - LDAP Admin | https://www.ldapadmin.org/ | Browse, search and edit LDAP directories. | Desktop app | Install or run it
 - LDAP-wrapper for Entra ID | https://github.com/ahaenggli/AzureAD-LDAP-wrapper | Let older apps and NAS devices sign in with Entra ID users over LDAP. | Command line | Install or run it
 - LDAPilot | https://github.com/DPicillo/LDAPilot | Browse and edit Active Directory and other LDAP directories. | Desktop app | Install or run it | Can change your tenant
@@ -986,6 +1080,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Log Explorer | https://jasperbernaers.com/log-explorer/ | Read exported sign-in and event logs. | Web | Paste or type: not tested
 - Log Horizon | https://github.com/lnfernux/log-horizon | See which Sentinel logs are worth paying for. | PowerShell | Install or run it
 - LogExpert | https://github.com/LogExperts/LogExpert | Follow and search log files as they grow. | Desktop app | Install or run it
+- Logic Apps MCP server | https://github.com/laveeshb/logicapps-mcp | Let an AI assistant find failed Azure Logic Apps runs and change workflows. | AI agent tool | Install or run it | Can change your tenant
 - Logic Apps Migration Agent | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.logicapps-migration-agent | Move BizTalk and MuleSoft integrations to Azure Logic Apps. | Editor extension | Install or run it | Can change your tenant
 - LogLens | https://zrnge.com/LogLens/ | Explore any log file and query it with KQL. | Web | Paste or type: not tested
 - LogonTracer | https://github.com/JPCERTCC/LogonTracer | Investigate suspicious Windows logons by drawing them as a graph. | Web | Install or run it
@@ -1009,6 +1104,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - M365 Toolbelt | https://github.com/thesamuelgabor/M365Toolbelt | Launch and update community admin scripts and tools. | Desktop app | Install or run it
 - M365 User Provisioning Portal | https://github.com/eusouzati/m365-user-provisioning-portal | Portal in Portuguese for onboarding and offboarding Microsoft 365 users. | Web | Install or run it | Can change your tenant
 - M365 X-Ray | https://www.m365xray.com/ | Report on people, groups and activity in Microsoft 365 from your own server. | Web | Install or run it
+- m365-copilot-mcp | https://github.com/renepajta/m365-copilot-mcp | Let an AI assistant search SharePoint, email, calendars and Teams meetings through Microsoft 365 Copilot. | AI agent tool | Install or run it
 - m365-mcp | https://github.com/StuMason/m365-mcp | Let an AI assistant read your mail, calendar and Teams. | AI agent tool | Install or run it
 - M365-TenantOps | https://github.com/N7-Technologies/M365-TenantOps | Work in several Microsoft 365 tenants with separate sessions. | PowerShell | Install or run it | Can change your tenant
 - M365.AppContainers | https://github.com/jaloplo/m365.appcontainers | Manage the SharePoint storage behind Loop and Designer. | PowerShell | Install or run it | Can change your tenant
@@ -1023,6 +1119,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - macOSLAPS | https://github.com/joshua-d-miller/macOSLAPS | Rotate a Mac's local admin password and store it for IT. | Command line | Install or run it
 - MacPPPC | https://macpppc.com | Create macOS privacy (PPPC) profiles for Intune. | Web | Sign-in optional | Can change your tenant
 - Maester | https://github.com/maester365/maester | Run automated security tests on your tenant. | PowerShell | Install or run it
+- Maester and UTCM Dashboard | https://github.com/fortytwoservices/kickstarter-maester-and-utcm | Run Maester tests on a schedule and watch Microsoft 365 settings for changes. | Web | Install or run it
 - Mail Flow Decision Builder | https://www.tiagoscarvalho.com/exchange-online/mail-flow-decision-builder-2026 | Choose mail flow rules, connectors and sending options. | Web | No access or data needed
 - Mail Header Analyzer | https://github.com/pfstr/MailHeaderAnalyzer | Read email headers offline to trace delays and failed checks. | PowerShell | Install or run it
 - Mailozaurr | https://github.com/EvotecIT/Mailozaurr | Send and read email from PowerShell with SMTP, IMAP or Graph. | PowerShell | Install or run it
@@ -1050,6 +1147,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Mermaid Viewer for Azure DevOps | https://github.com/daniecas/azure-devops-mermaid-viewer | Preview Mermaid diagrams in Azure DevOps repos. | Browser extension | Install or run it
 - MeshalBox | https://github.com/iMeshall/MeshalBox | Install your usual apps quickly on a new PC. | Desktop app | Install or run it
 - MeshCentral | https://github.com/Ylianst/MeshCentral | Manage and remote control Windows PCs and servers from your own server. | Web | Install or run it
+- MeshManager | https://github.com/emaspa/MeshManager | Manage PCs with Intel AMT, even when Windows won't start. | Desktop app | Install or run it
 - Message Center Agent Skill | https://skills.sh/merill/mc/microsoft-365-message-center-archive | Lets an AI agent search Message Center and Roadmap posts. | AI agent tool | Install or run it
 - Message Center Archive | https://mc.merill.net/ | Search past message center posts and roadmap items. | Web | Sign-in optional
 - Message Center Archive (Cengiz Yilmaz) | https://message.cengizyilmaz.net/ | Search an archive of messages and roadmap items. | Web | No access or data needed
@@ -1057,6 +1155,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - MessageX | https://github.com/EvotecIT/PSTeams | Send notifications to Teams, Slack and Discord. Replaces PSTeams. | PowerShell | Install or run it | Can change your tenant
 - Messentra | https://github.com/kamil-czarnecki/Messentra | Explore Azure Service Bus queues and messages. | Desktop app | Install or run it | Can change your tenant
 - MET | https://github.com/pthoor/MET | Check email and Teams security settings. | PowerShell | Install or run it
+- Metadata Explorer & Toolkit for Dataverse | https://chromewebstore.google.com/detail/eokfpcghohmjdiaaliiafiikpboafcim | Browse Dataverse tables, columns, forms and relationships, with one-click tools for model-driven apps. | Browser extension | Install or run it | Can change your tenant
 - MFCMAPI | https://microsoft.github.io/mfcmapi/ | Look inside Outlook and Exchange mailbox data to troubleshoot problems. | Desktop app | Install or run it
 - MgGraphCommunity | https://github.com/ugurkocde/MgGraphCommunity | Community replacement for Connect-MgGraph sign-in. | PowerShell | Install or run it | Can change your tenant
 - Mica Visual Studio | https://github.com/Tech5G5G/Mica-Visual-Studio | Give Visual Studio the Windows 11 look. | Editor extension | Install or run it
@@ -1066,6 +1165,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 Apps packager for Intune | https://github.com/aaronparker/m365apps | Package Microsoft 365 Apps for Intune with your settings. | PowerShell | Install or run it | Can change your tenant
 - Microsoft 365 Assessment tool | https://github.com/pnp/pnpassessment | Find SharePoint features in use that Microsoft is retiring. | Command line | Install or run it
 - Microsoft 365 Compliance for Powerpipe | https://github.com/turbot/steampipe-mod-microsoft365-compliance | Check Microsoft 365 against the CIS benchmark. | Command line | Install or run it
+- Microsoft 365 Copilot Evaluations | https://github.com/microsoft/m365-copilot-eval | Test how well your Microsoft 365 Copilot agents answer. | Command line | Install or run it
 - Microsoft 365 Copilot MCP Server | https://github.com/chenxizhang/m365copilot-mcp | Use Microsoft 365 Copilot search and chat from another AI assistant. | AI agent tool | Install or run it
 - Microsoft 365 Custom CSS Designer | https://ms365-css-designer.vercel.app | Design custom CSS for Microsoft 365 branding. | Web | No access or data needed
 - Microsoft 365 Maps | https://m365maps.com/ | Licensing diagrams and feature comparisons. | Web | No access or data needed
@@ -1076,6 +1176,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Advertising MCP Server | https://learn.microsoft.com/en-us/advertising/guides/mcp-setup | Let an AI assistant query your Microsoft Advertising accounts. | AI agent tool | Needs a sign-in
 - Microsoft Clarity MCP Server | https://github.com/microsoft/clarity-mcp-server | Let an AI assistant read your Clarity website analytics. | AI agent tool | Install or run it
 - Microsoft Cloud Logos | http://www.mscloudlogos.com/ | Current and past logos for Microsoft cloud products. | Web | No access or data needed
+- Microsoft Copilot Insights | https://github.com/loryanstrant/MicrosoftCopilot-Insights | Report on who uses Microsoft 365 Copilot and what it costs. | Web | Install or run it
 - Microsoft Dataverse MCP Server | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp | Let an AI assistant query and change Dataverse tables and records. | AI agent tool | Needs a sign-in | Can change your tenant
 - Microsoft Defender Scout | https://github.com/samikroy/ms-defender-scout | Create and run Defender advanced hunting queries with help from GitHub Copilot. | PowerShell | Install or run it
 - Microsoft Docs X-Ray | https://microsoftx.com/ | See what changed on a Microsoft Learn page. | Web | No access or data needed
@@ -1084,6 +1185,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Fabric for VS Code | https://github.com/microsoft/vscode-fabric | Browse and edit Fabric workspaces in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Microsoft Fabric provider | https://registry.terraform.io/providers/microsoft/fabric | Manage Microsoft Fabric with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft first-party app names | https://aka.ms/AppNames | A daily updated list of Microsoft app names and IDs. | Web | No access or data needed
+- Microsoft Foundry PTU Calculator | https://github.com/ricmmartins/azureptucalc | Compare pay-as-you-go and reserved capacity costs for Azure OpenAI. | Web | No access or data needed
 - Microsoft Graph Agent Skill | https://graph.pm/ | Gives AI agents searchable knowledge of Microsoft Graph, and can call it. | AI agent tool | Install or run it | Can change your tenant
 - Microsoft Graph Console GUI Search | https://github.com/jorgeasaurus/MgConsoleGuiGraphSearch | Search Microsoft 365 with Graph from the terminal. | PowerShell | Install or run it
 - Microsoft Graph Contact Sync | https://github.com/grahamr975/EWS-Office365-Contact-Sync | Put your company directory into everyone's Outlook contacts. | PowerShell | Install or run it | Can change your tenant
@@ -1100,6 +1202,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Security DevOps | https://marketplace.visualstudio.com/items?itemName=ms-securitydevops.microsoft-security-devops-azdevops | Run Microsoft's security scanners in Azure Pipelines. | Azure DevOps extension | Install or run it
 - Microsoft Sentinel for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel | Build notebooks, graphs and connectors for Microsoft Sentinel. | Editor extension | Install or run it | Can change your tenant
 - Microsoft Sentinel MCP Server | https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview | Let an AI assistant hunt through and triage your Sentinel data. | AI agent tool | Needs a sign-in
+- Microsoft SQL agent skills | https://github.com/microsoft/microsoft-sql | Help an AI assistant run and develop for SQL Server and Azure SQL. | AI agent tool | Install or run it
 - Microsoft Store link generator | https://store.rg-adguard.net/ | Get download links for Microsoft Store apps. | Web | Paste or type: sends to its server
 - Microsoft Teams PowerShell | https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-install | Manage Teams, policies and phone settings from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - Microsoft Terraform for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform | Write Terraform for Azure and export existing resources to code. | Editor extension | Install or run it | Can change your tenant
@@ -1158,21 +1261,28 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Multivalue control | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.vsts-extensions-multivalue-control | Pick several values in one work item field. | Azure DevOps extension | Install or run it
 - MustMail | https://github.com/bechoforest/MustMail | Small mail relay that sends messages through Microsoft Graph. | Command line | Install or run it
 - Muty PPT Viewer | https://marketplace.visualstudio.com/items?itemName=mutyai.muty-pptviewer | Preview PowerPoint files in VS Code using LibreOffice. | Editor extension | Install or run it
+- My Azure Portal Extension | https://chromewebstore.google.com/detail/jdaghfledaciocaiddjgcaamlcdhijjh | Hide names and subscription IDs in the Azure portal for screenshots, and spot empty resource groups. | Browser extension | Install or run it
 - NAB AL Tools | https://github.com/jwikman/nab-al-tools | Manage translations and code for Business Central apps in VS Code. | Editor extension | Install or run it
 - NameTune | https://nametune.vercel.app/ | Build consistent policy and group names. | Web | No access or data needed
 - NanaBox | https://github.com/M2Team/NanaBox | A lightweight alternative interface for running Hyper-V virtual machines. | Desktop app | Install or run it
 - NanaZip | https://github.com/M2Team/NanaZip | Open and create archives in a modern 7-Zip. | Desktop app | Install or run it
 - NAPT | https://github.com/RogerCibrian/notapkgtool | Package Windows apps with PSAppDeployToolkit and deploy them to Intune automatically. | Command line | Install or run it | Can change your tenant
 - neo42 PSADT Extensions | https://github.com/neo42-GmbH/PSAppDeployToolKitExtensions | Extra functions for PSAppDeployToolkit packages. | PowerShell | Install or run it
+- netio.patchman | https://github.com/alptekinsunnetci/netio.patchman | Track vulnerabilities and patches on Windows and Linux servers. | Web | Install or run it
+- netscan | https://github.com/karanikn/netscan | Scan a network for devices, open ports and rogue DHCP servers. | PowerShell | Install or run it
+- Network Desk | https://github.com/dmauser/network-desk | AI agents that help design and troubleshoot Azure and other cloud networks. | AI agent tool | Install or run it
+- Network Security Auditor | https://github.com/SysAdminDoc/Network_Security_Auditor | Check a Windows network and Active Directory against security standards. | PowerShell | Install or run it
 - NETworkManager | https://borntoberoot.net/NETworkManager/ | Network scanner, remote connections and troubleshooting in one app. | Desktop app | Install or run it
 - Netwrix Freeware | https://netwrix.com/en/resources/freeware/ | Small tools for Active Directory accounts, permissions and Windows servers. | Desktop app | Install or run it | Includes: Account Lockout Examiner, Auditor Free Community Edition, Bulk Password Reset, Disk Space Monitor, Effective Permissions Reporting Tool, Event Log Manager, Inactive User Tracker, Password Expiration Notifier, Service Monitor
 - Next Active Directory Integration | https://github.com/NeosIT/active-directory-integration2 | Sign in to WordPress with Active Directory accounts. | Web | Install or run it
 - NHICanvas | https://github.com/SanthoshSivarajan/NHICanvas | List service accounts and app identities in Active Directory and Entra. | PowerShell | Install or run it
 - NirSoft utilities | https://www.nirsoft.net/utils/index.html | Hundreds of small portable utilities for looking inside Windows, networks, browsers and Outlook. | Desktop app | Install or run it | Includes: Access PassView, ActiveX Compatibility Manager, ActiveXHelper, AdapterWatch, AddrView, AdvancedRun, AllThreadsView, AlternateStreamView, AltStreamDump, AppAudioConfig, AppCompatibilityView, AppCrashView, AppNetworkCounter, AppReadWriteCounter, AppResourcesUsageView, AsterWin IE, AtNow, BatteryHistoryView, BatteryInfoView, BlueScreenView, BluetoothCL, BluetoothLEView, BluetoothLogView, BluetoothView, BootPerformanceView, BrowserAddonsView, BrowserAutoFillView, BrowserDownloadsView, BrowsingHistoryView, BulkFileChanger, BulletsPassView, ChromeCacheView, ChromeCookiesView, ChromeHistoryView, ChromePass, Clipboardic, Content Advisor Password Remover, ControlMyMonitor, CountryTraceRoute, CredentialsFileView, CredHistView, CSVFileView, CurrPorts (cports), CurrProcess, CustomExplorerToolbar, CustomizeIE, DataProtectionDecryptor, DeviceIOView, DevManView, DHCPLogView, Dialupass, DiskCountersView, DiskSmartView, DLL Export Viewer, DNSDataView, DNSLookupView, DNSQuerySniffer, DomainHostingView, DotNetResourcesExtract, DownTester, DriveLetterView, DriverView, DumpEDID, EdgeCookiesView, EncryptedRegView, Enterprise Manager PassView, ESEDatabaseView, EventLogChannelsView, EventLogSourcesView, ExecutedProgramsList, ExeInfo, ExifDataView, ExtPassword!, FastResolver, FavoritesView, FBCacheView, FileAccessErrorView, FileActivityWatch, FileTypesMan, FirefoxDownloadsView, FirmwareTablesView, FlashCookiesView, FolderChangesView, FoldersReport, FolderTimeUpdate, FreeSpaceLogView, FullEventLogView, FullUpdatesHistoryView, GDIView, GetNir, GUIPropView, HandleCountersView, HashMyFiles, HeapMemView, HostedNetworkStarter, HotKeysList, HTMLAsText, HtmlDocEdit, HTTPNetworkSniffer, IconsExtract, IE PassView, IECacheView, IECompo, IECookiesView, IEDesignMode, IEHistoryView, ImageCacheViewer, InjectedDLL, InsideClipboard, InstalledAppView, InstalledCodec, InstalledDriversList, InstalledPackagesView, IPInfoOffline, IPNeighborsView, IPNetInfo, IPPathTableView, JavaScript Animator Express, JumpListsView, KeyboardStateView, LANIPScanner, LastActivityView, LiveContactsView, LiveTcpUdpWatch, LoadedDllsView, LostMyPassword, LSASecretsDump, LSASecretsView, MACAddressView, MadPassExt, Mail PassView, ManageWirelessNetworks, mDNSView, MessenPass, MetarWeather, MIMEView, MMCSnapInsView, MobileFileSearch, MonitorInfoView, MUICacheView, MultiMonitorTool, MyEventViewer, MyLastSearch, MZCacheView, MZCookiesView, MZHistoryView, NetBScanner, NetConnectChoose, NetResView, NetRouteView, Network Password Recovery, NetworkConnectLog, NetworkCountersWatch, NetworkInterfacesView, NetworkLatencyView, NetworkOpenedFiles, NetworkTrafficView, NetworkUsageView, NirCmd, NirExt, NK2Edit, NTFSLinksView, OfficeIns, OfflineRegistryFinder, OfflineRegistryView, OpenedFilesView, OpenSaveFilesView, OpenWithView, OperaCacheView, OperaPassView, OutlookAccountsView, OutlookAddressBookView, OutlookAttachView, OutlookStatView, Password Security Scanner, PasswordFox, pcANYWHERE Hosts Scanner, PCAnywhere PassView, PingInfoView, PreviousFilesRecovery, ProcessActivityView, ProcessTCPSummary, ProcessThreadsView, Product Key Scanner, ProduKey, PropertySystemView, PstPassword, QuickSetDNS, RecentFilesView, RegDllView, RegFileExport, RegFromApp, RegistryChangesView, RegScanner, Remote Desktop PassView, ResourcesExtract, RouterPassView, RTMPDumpHelper, RunAsDate, RunFromProcess, RuntimeClassesView, SafariCacheView, SafariHistoryView, SearchFilterView, SearchMyFiles, SecurityQuestionsView, SecuritySoftView, SeqDownload, ServiWin, ShadowCopyView, ShellBagsView, ShellExView, ShellMenuNew, ShellMenuView, ShortcutsMan, ShutdownPerformanceView, SimpleCodeGenerator, SimpleProgramDebugger, SimpleWMIView, SiteShoter, SkypeContactsView, SkypeLogView, SmartSniff, SniffPass, SocketSniff, SoundVolumeCommandLine, SoundVolumeView, SpecialFoldersView, StartBlueScreen, SysExporter, TableTextCompare, TagsReport, TaskSchedulerView, TCPConnectProblemView, TcpLogView, TimeZonesView, TurnedOnTimesView, TurnFlash, UninstallView, URLProtocolView, URLStringGrabber, USBDeview, USBDriveLog, USBLogView, UserAssistView, UserProfilesView, VaultPasswordView, VideoCacheView, VNCPassView, Volumouse, WakeMeOnLan, WebBrowserBookmarksView, WebBrowserPassView, WebCacheImageInfo, WebCamImageSave, WebCookiesSniffer, WebSiteSniffer, WebVideoCap, WhatInStartup, WhatIsHang, WhoisCL, WhoIsConnectedSniffer, WhoisThisDomain, WhosIP, WifiChannelMonitor, WifiDiagnosticsView, WifiHistoryView, WifiInfoView, Win9x PassView, WinCrashReport, WinDefLogView, WinDefThreatsView, WinExplorer, WinFontsView, WinLister, WinLogOnView, WinMailPassRec, WinPrefetchView, WinsockServicesView, WinUpdatesList, WinUpdatesView, Wireless Network Watcher, WirelessConnectionInfo, WirelessKeyView, WirelessNetConsole, WirelessNetView, ZipInstaller
 - NixOS-WSL | https://github.com/nix-community/NixOS-WSL | Run NixOS in WSL. | Command line | Install or run it
+- No Cert Left Behind | https://github.com/SamErde/No-Cert-Left-Behind | Report certificates that will expire soon on your certificate authorities. | PowerShell | Install or run it
 - NoID Privacy | https://github.com/NexusOne23/noid-privacy | Apply security and privacy hardening to Windows 11. | PowerShell | Install or run it
 - Notepad++ | https://github.com/notepad-plus-plus/notepad-plus-plus | Text and code editor for Windows. | Desktop app | Install or run it
 - NovaPoint | https://github.com/Barbarur/NovaPoint | Ready-made reports and bulk jobs for SharePoint Online admins. | Desktop app | Install or run it | Can change your tenant
+- Npackd | https://github.com/npackd/npackd-cpp | Find, install and update Windows software. | Desktop app | Install or run it
 - NSIS | https://nsis.sourceforge.io/ | Build small Windows installers with scripts. | Desktop app | Install or run it
 - NTFS Permissions Reporter | https://www.cjwdev.com/Software/NtfsReports/Info.html | Report who has access to which folders. | Desktop app | Install or run it | Free tier: The Free Edition has fewer features than the paid Standard Edition
 - NuGet MCP Server | https://learn.microsoft.com/en-us/nuget/concepts/nuget-mcp-server | Let an AI assistant update .NET packages and fix vulnerable ones. | AI agent tool | Install or run it
@@ -1216,20 +1326,24 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - OpenNetLimit | https://github.com/SysAdminDoc/OpenNetLimit | Limit how much internet each app uses. | Desktop app | Install or run it
 - OpenP2S | https://github.com/wyruweso/openp2s | Connect to an Azure VPN from Linux with an Entra sign-in. | Command line | Install or run it
 - OpenRSAT | https://github.com/tranquilit/OpenRSAT | Manage Active Directory users, DNS and sites from Windows, macOS or Linux. | Desktop app | Install or run it
+- Opserver | https://github.com/opserver/Opserver | Monitor SQL Server, Redis and more from one dashboard. | Web | Install or run it
 - ORCA | https://github.com/cammurray/orca | Compare Defender for Office 365 settings with recommended practice. | PowerShell | Install or run it
 - Orca MSI editor | https://learn.microsoft.com/en-us/windows/win32/msi/orca-exe | View and edit the tables inside MSI installer files. | Desktop app | Install or run it
 - OSD and OSDCloud | https://github.com/OSDeploy/OSD | Deploy Windows over the internet from a WinPE boot disk. | PowerShell | Install or run it
 - OSD Background | https://github.com/AutoItConsulting/osd-background | Show custom branding and progress while Windows deploys. | Desktop app | Install or run it
 - OSD.Workspace | https://github.com/OSDeploy/OSD.Workspace | Build Windows recovery and deployment boot media. | PowerShell | Install or run it
+- OST/PST Studio | https://github.com/wildbondinteractive/OST-PST-Studio | Open, convert, repair and export Outlook OST and PST files. | Desktop app | Install or run it
 - Outlook Assistant | https://github.com/littlebearapps/outlook-assistant | Manage Outlook mail, calendar and contacts from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Outlook Classic MCP | https://github.com/anasahmed07/Outlook-Classic-MCP | Let an AI assistant use classic Outlook on your computer. | AI agent tool | Install or run it
 - Outlook Local MCP | https://github.com/desek/outlook-local-mcp | Let an AI assistant use Outlook mail and calendars. | AI agent tool | Needs a sign-in
 - Outlook MCP for personal accounts | https://github.com/mpalermiti/outlook-mcp | Use an Outlook.com or Hotmail mailbox from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Outlook to Azure DevOps | https://github.com/amd989/OutlookADOIntegration | Attach emails to Azure DevOps work items. | Editor extension | Install or run it | Can change your tenant
+- Package & Push | https://github.com/pathaksomesh06/Package-and-Push | Build macOS packages from Homebrew and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
 - Package Support Framework | https://github.com/microsoft/MSIX-PackageSupportFramework | Fix compatibility problems in apps packaged as MSIX. | Desktop app | Install or run it
 - Packman | https://rsx7dev.github.io/Packman/ | Package apps with PSAppDeployToolkit and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
 - PACX | https://github.com/neronotte/Greg.Xrm.Command | Extra Dataverse commands that Microsoft's own tool doesn't have. | Command line | Install or run it | Can change your tenant
 - Paqvilo | https://paqvilo.dev/ | Build and preview Power Pages sites on your own computer. | Editor extension | Install or run it
+- PartitionPilot | https://github.com/SysAdminDoc/PartitionPilot | Check disks and plan partition changes before making them. | Desktop app | Install or run it
 - PassFiltEx | https://github.com/ryanries/PassFiltEx | Block bad passwords in Active Directory using your own word list. | Desktop app | Install or run it
 - Passkey AAGUIDs | https://aaguid.nicolasuter.ch/ | List passkey device identifiers, with queries. | Web | No access or data needed
 - PasswordSolution | https://www.powershellgallery.com/packages/PasswordSolution | Email people before their passwords expire. | PowerShell | Install or run it | Can change your tenant
@@ -1249,16 +1363,19 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PBIP Impact Analyzer | https://jonathanjihwankim.github.io/pbip-impact-analyzer/ | See what breaks before you rename things in a Power BI model. | Web | Paste or type: not tested
 - PBIP Lineage Explorer | https://jonathanjihwankim.github.io/pbip-lineage-explorer/ | Trace where Power BI measures get their data. | Web | Paste or type: not tested
 - PBIP Studio | https://github.com/mohammedadnant/pbip-studio | Edit and check Power BI projects and move their data sources. | Desktop app | Install or run it
+- PBIR Design Analyzer | https://github.com/bulova23/pbir-design-analyzer | Review the design of Power BI reports in VS Code. | Editor extension | Install or run it
 - pbir-utils | https://github.com/akhilannan/pbir-utils | Automate repeated clean-up jobs in Power BI report files. | Command line | Install or run it
 - PBIX Analyzer | https://github.com/diegomb86/pbix-analyzer | See how the measures in a Power BI file depend on each other. | Web | Install or run it
 - pbix-mcp | https://github.com/d0nk3yhm/pbix-mcp | Let an AI assistant read and edit Power BI files without Power BI Desktop. | AI agent tool | Install or run it
 - Peek (process and lock viewer) | https://github.com/Harukafly/Peek | Find which program is locking a file. | Desktop app | Install or run it
 - Performance Toolkit for Business Central | https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt | Run performance tests against Business Central. | Editor extension | Install or run it | Can change your tenant
 - Permissions Helper | https://permissions.factorlabs.pl/ | Find Entra ID and Azure RBAC permissions. | Web | No access or data needed
+- PermissionScope | https://github.com/MukaSanches/PermissionScope | See who can open a Windows folder, and why. | Desktop app | Install or run it
 - Pester | https://pester.dev/ | Write tests for PowerShell scripts and systems. | PowerShell | Install or run it
 - Pester Tests for VS Code | https://github.com/pester/vscode-adapter | Run PowerShell tests in VS Code. | Editor extension | Install or run it
 - PhoenixPE | https://github.com/PhoenixPE/PhoenixPE | Build a Windows rescue disc or USB. | Desktop app | Install or run it
 - PIM Dashboard | https://github.com/jackozi45/PIM-Dashboard | Report on eligible and active Entra role assignments. | PowerShell | Needs a sign-in
+- PIM Manager (0125joel) | https://github.com/0125joel/PIM-Manager | See who can hold which admin role in Entra and Azure, and change it. | Web | Install or run it | Can change your tenant
 - PIM Portal | https://pimportal.cloud | Activate several privileged roles at once. | Web | Needs a sign-in | Can change your tenant
 - PIM Tray | https://github.com/ThomasMarcussen/PIMTray | Activate your Entra admin roles from the Windows taskbar. | Desktop app | Install or run it | Can change your tenant
 - PIMActivation | https://www.powershellgallery.com/packages/PIMActivation | Activate your PIM roles from a window. | PowerShell | Install or run it | Can change your tenant
@@ -1267,6 +1384,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Ping Castle | https://github.com/netwrix/pingcastle | Assess the security of Active Directory. | PowerShell | Install or run it | Free tier: Free for your own use; some uses need a paid licence
 - Pinget | https://github.com/Devolutions/pinget | WinGet-compatible package tool that also runs outside Windows. | Command line | Install or run it
 - PkgMngr | https://github.com/SailHighSea/PkgMngr | Manage WinGet, Scoop and Chocolatey apps in one place. | Desktop app | Install or run it
+- PKI Trust Manager | https://github.com/securetron-gh/PKI-Trust-Manager | Manage certificates and their expiry across Microsoft certificate authorities. | Web | Install or run it
+- Planizer | https://github.com/mustafaabasaran/planizer | Check T-SQL changes for locks and other risks before you run them. | Command line | Install or run it
 - Planner Export and Import | https://github.com/walleralexander/planner-export-import | Export and import Planner plans. | PowerShell | Install or run it | Can change your tenant
 - Plaster | https://github.com/PowerShellOrg/Plaster | Start new PowerShell modules from a template. | PowerShell | Install or run it
 - PlatyPS | https://learn.microsoft.com/en-us/powershell/utility-modules/platyps/overview | Write PowerShell help pages in Markdown. | PowerShell | Install or run it
@@ -1290,6 +1409,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PostgreSQL MCP Server (Microsoft) | https://github.com/microsoft/postgres-mcp | Let an AI assistant query and tune PostgreSQL, including on Azure. | AI agent tool | Install or run it | Can change your tenant
 - Power Apps Canvas Authoring MCP Server | https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-canvas-external-tools | Let an AI assistant build and edit canvas apps open in Power Apps Studio. | AI agent tool | Install or run it | Can change your tenant
 - Power Apps Fusion Studio | https://marketplace.visualstudio.com/items?itemName=VladimiroLuis.powerapps-fusion-studio | Edit Power Apps source files in VS Code. | Editor extension | Install or run it | Can change your tenant
+- Power Automate Actions | https://github.com/mkm17/powerautomate-actions-extension | Record what you do in SharePoint and other sites, and turn it into Power Automate actions. | Browser extension | Install or run it | Can change your tenant
 - Power Automate Desktop MCP | https://github.com/ttiaMa/pad-mcp | Let an AI assistant write Power Automate Desktop flows. | AI agent tool | Install or run it
 - Power Automate Expressions for VS Code | https://github.com/gncnpk/power-automate-expressions | Write Power Automate expressions with completion and checking. | Editor extension | Install or run it
 - Power Automate Flow Visualizer | https://marketplace.visualstudio.com/items?itemName=kapsharma.power-automate-flow-visualizer | Draw Power Automate and Logic Apps definitions as flow charts. | Editor extension | Install or run it
@@ -1301,8 +1421,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Power BI management cmdlets | https://www.powershellgallery.com/packages/MicrosoftPowerBIMgmt | Manage Power BI workspaces, reports and capacities. | PowerShell | Install or run it | Can change your tenant
 - Power BI MCP Server | https://github.com/sulaiman013/powerbi-mcp | Query and change Power BI models from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Power BI Metrics Book | https://github.com/enum-studio/powerbi-metrics-book | Keep a catalogue of your team's Power BI metrics. | Web | Install or run it
+- Power BI Model Catalog | https://github.com/datadinnerparty/pbimodelcatalog | Document a Power BI model for the people who use it. | Desktop app | Install or run it
 - Power BI PBIP tools | https://github.com/CSalcedoDataBI/powerbi-pbip-tools | Automate changes to Power BI project files. | PowerShell | Install or run it
 - Power BI Report Builder | https://learn.microsoft.com/en-us/power-bi/paginated-reports/report-builder-power-bi | Design printable, page-perfect Power BI reports. | Desktop app | Install or run it
+- Power BI Report Server Monitoring | https://github.com/MostafaTabiefar/Report-Server-Monitoring | See who uses your Power BI Report Server and which refreshes fail. | Desktop app | Install or run it
 - Power BI Studio | https://github.com/gbrueckl/PowerBI-VSCode | Manage Power BI workspaces and models from VS Code. | Editor extension | Install or run it | Can change your tenant
 - Power BI Visual Tools | https://github.com/microsoft/PowerBI-visuals-tools | Create and package your own Power BI visuals. | Command line | Install or run it
 - Power BI VS Code Extension Pack | https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode-extensionpack | Installs a set of Power BI extensions for VS Code. | Editor extension | Install or run it
@@ -1316,6 +1438,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Power Platform Deprecation Tracker | https://github.com/tcorcor1/power-platform-deprecation-tracker | Follow changes to Microsoft's Power Platform deprecation pages. | Web | No access or data needed
 - Power Platform Developer Suite | https://marketplace.visualstudio.com/items?itemName=JoshSmithXRM.power-platform-developer-suite | Query Dataverse and inspect plugin errors in VS Code. | Editor extension | Install or run it
 - Power Platform DevOps toolset | https://www.powershellgallery.com/packages/Microsoft.PowerPlatform.DevOps | Set up Power Platform projects for automated deployment. | PowerShell | Install or run it | Can change your tenant
+- Power Platform Inventory Dashboard | https://github.com/vinitnair/pp-inventory-dashboard | Create a report of every environment, app, flow and agent in your tenant. | PowerShell | Install or run it
 - Power Platform Open-Source Hub | https://rpothin.github.io/PowerPlatform-OpenSource-Hub/ | Search open source projects for Power Platform. | Web | No access or data needed
 - Power Platform Skills | https://github.com/microsoft/power-platform-skills | Teach AI coding assistants to build on Power Platform. | AI agent tool | Install or run it | Can change your tenant
 - Power Platform Terraform provider | https://github.com/microsoft/terraform-provider-power-platform | Manage Power Platform environments and settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
@@ -1333,13 +1456,16 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PowerPlatformTip tools | https://www.powerplatformtip.com/tools/ | Helpers for apps and flows. | Web | Paste or type: not tested | Includes: HTML Editor, HTTP Request Builder, JSON & Flow Debugger, Power FX Translator, Smart Flow Renamer, Solution Manager, SVG & Icon Helper, Trigger Condition Builder
 - PowerPoint MCP server | https://github.com/ykuwai/ppt-mcp | Let an AI assistant build slides in PowerPoint. | AI agent tool | Install or run it
 - PowerPointMcp | https://powerpointmcpserver.dev/ | Let AI assistants build and edit slides in the real PowerPoint app. | AI agent tool | Install or run it
+- PowerProxy for Azure OpenAI | https://github.com/timoklimmer/powerproxy-aoai | Share Azure OpenAI between teams, with load balancing, usage limits and usage logs. | Web | Install or run it
 - PowerPUG! | https://github.com/jakehildreth/PowerPUG | Check admins before adding them to the Protected Users group. | PowerShell | Install or run it
 - PowerShell 7 | https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell | The current version of PowerShell, for Windows, Mac and Linux. | Command line | Install or run it
 - PowerShell Community Extensions | https://github.com/Pscx/Pscx | Extra PowerShell commands for files, archives and Windows. | PowerShell | Install or run it
+- PowerShell Deployment (PSD) | https://github.com/FriendsOfMDT/PSD | Deploy Windows with a PowerShell version of the Microsoft Deployment Toolkit. | PowerShell | Install or run it
 - PowerShell Extension Pack | https://marketplace.visualstudio.com/items?itemName=justin-grote.powershell-extension-pack | Installs a set of VS Code extensions useful for PowerShell work. | Editor extension | Install or run it
 - PowerShell for VS Code | https://github.com/PowerShell/vscode-powershell | Write and debug PowerShell in VS Code. | Editor extension | Install or run it
 - PowerShell Pro Tools for Visual Studio | https://marketplace.visualstudio.com/items?itemName=AdamRDriscoll.PowerShellToolsVS2022 | Write, debug and package PowerShell scripts in Visual Studio. | Editor extension | Install or run it
 - PowerShell Snippets for VS Code | https://marketplace.visualstudio.com/items?itemName=emanuelebartolesi.powershell-snippets-vscode | Snippets for PowerShell functions, pipelines and Pester tests. | Editor extension | Install or run it
+- PowerShellKusto | https://github.com/santisq/PowerShellKusto | Query, load and manage Azure Data Explorer from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - PowerShellPerfect | https://github.com/26zl/PowerShellPerfect | Set up a better PowerShell prompt and commands. | PowerShell | Install or run it
 - PowerShellProtect | https://www.powershellgallery.com/packages/PowerShellProtect | Audit and block PowerShell scripts. | PowerShell | Install or run it
 - PowerSkills | https://github.com/aloth/PowerSkills | Let AI agents use Outlook, Edge and Windows apps. | AI agent tool | Install or run it | Can change your tenant
@@ -1354,10 +1480,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Private DNS Zones | https://azurehub.org/tools/private-dns-zones/ | Zone names for private endpoints. | Web | No access or data needed
 - Process Governor | https://github.com/lowleveldesign/process-governor | Limit the memory and CPU a Windows process can use. | Command line | Install or run it
 - Profile Explorer | https://github.com/microsoft/profile-explorer | Find what slows a Windows program down. | Desktop app | Install or run it
+- Profile Monitor for FSLogix | https://github.com/DrazenNikolic/FSLogix-Profile-Status | See whether an FSLogix profile is attached. | Desktop app | Install or run it
 - Project Nami | https://github.com/ProjectNami/projectnami | Run WordPress on SQL Server or Azure SQL. | Web | Install or run it
 - Promitor | https://github.com/tomkerkhove/promitor | Send Azure Monitor metrics to Prometheus and others. | Command line | Install or run it
 - Provision Assist | https://github.com/pnp/provision-assist-m365 | Let staff request Teams, groups and sites, with approval. | Web | Install or run it | Can change your tenant
 - Prowler | https://github.com/prowler-cloud/prowler | Check Azure, Microsoft 365 and other clouds against security standards. | Command line | Install or run it | Free tier: The self-hosted version is free; Prowler Cloud is a separate hosted service
+- PrtEasyServer | https://github.com/Terence0816/Windows-PrtEasyServer | Share a printer connected to a Windows PC over the network. | Desktop app | Install or run it
 - PS Module Manager | https://github.com/karanikn/PSModuleManager | Install, update and remove PowerShell modules from a window. | PowerShell | Install or run it
 - PS.MTA-STS | https://www.powershellgallery.com/packages/PS.MTA-STS | Set up MTA-STS email security for Exchange Online. | PowerShell | Install or run it | Can change your tenant
 - ps12exe | https://github.com/steve02081504/ps12exe | Turn a PowerShell script into a Windows program. | PowerShell | Install or run it
@@ -1404,6 +1532,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PSScriptTools | https://www.powershellgallery.com/packages/PSScriptTools | A collection of commands for writing better scripts. | PowerShell | Install or run it
 - PsSmo | https://www.powershellgallery.com/packages/PsSmo | Manage SQL Server objects from PowerShell. | PowerShell | Install or run it
 - PsSqlClient | https://www.powershellgallery.com/packages/PsSqlClient | Query SQL Server from PowerShell. | PowerShell | Install or run it
+- PST to EML Converter | https://github.com/kgounaris/pst-to-eml-converter | Convert Outlook PST files to EML files, keeping the folders. | Desktop app | Install or run it
+- PST to mbox Converter | https://github.com/Jerome2606/PstMboxConverter | Convert Outlook PST files to mbox files. | Command line | Install or run it
+- PST Viewer | https://github.com/mariokernich/pst-viewer | Open and search Outlook data files without changing them. | Desktop app | Install or run it
+- pstfree | https://github.com/sp00nznet/pstfree | Read, export and repair Outlook PST and OST files. | Desktop app | Install or run it
 - pstop | https://github.com/psmux/pstop | Monitor Windows programs in a terminal. | Command line | Install or run it
 - PSTree | https://www.powershellgallery.com/packages/PSTree | Show folder sizes and registry keys as a tree. | PowerShell | Install or run it
 - PSWindowsUpdate | https://github.com/mgajda83/PSWindowsUpdate | Find, install and remove Windows updates from PowerShell. | PowerShell | Install or run it
@@ -1418,17 +1550,23 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Purviewer | https://purviewer.dannystewart.com | Analyse Purview audit logs. | Command line | Install or run it
 - PurviewInternals | https://github.com/MSCloudInternals/PurviewInternals | Query the Purview portal from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - PurviewPS | https://github.com/ittytheitstar/PurviewPS | Work with Purview's data governance from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Push to PoSh | https://chromewebstore.google.com/detail/pojgaofodfgdfmjbhiiebcocnncmbmjb | Turns what you do in the Microsoft 365 and Azure admin centers into a PowerShell script. | Browser extension | Install or run it
 - PuTTY CAC | https://github.com/NoMoreFood/putty-cac | Sign in to SSH servers with smart cards and Windows certificates. | Desktop app | Install or run it
 - Pynsist | https://github.com/takluyver/pynsist | Build Windows installers for Python programs. | Command line | Install or run it
+- PyPass | https://github.com/ZioGuillo/PYPASS | Let people reset their own Active Directory password. | Web | Install or run it
+- QAZPT | https://github.com/quarkslab/QAZPT | Work out who really has which permissions in Azure and Entra. | Command line | Install or run it
+- QPI | https://github.com/JocaPC/qpi | Scripts installed in a database that show waits, queries and I/O performance. | Command line | Install or run it
 - Query Based Boards | https://marketplace.visualstudio.com/items?itemName=realdolmen.EdTro-AzureDevOps-Extensions-QueryBasedBoards-Public | Show the results of a work item query as a board. | Azure DevOps extension | Install or run it | Can change your tenant
 - Quetty | https://github.com/dawidpereira/quetty | Manage Azure Service Bus messages and failed queues in a terminal. | Command line | Install or run it | Can change your tenant
 - QuickLook | https://github.com/QL-Win/QuickLook | Preview a file by pressing the space bar. | Desktop app | Install or run it
 - QuickLook Office Viewer | https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer | Preview Word, Excel and PowerPoint files in QuickLook without Office. | Desktop app | Install or run it
+- QuickPIM++ | https://github.com/RobinMJD/QuickPIM-PlusPlus | Activate several PIM roles at once from your browser. | Browser extension | Install or run it | Can change your tenant
 - Quorum | https://github.com/Abbasi26/endpoint-quorum | Compare device records across Intune, Entra and Defender. | PowerShell | Install or run it
 - Raml KQL | https://kql.raml.ch/ | Run one KQL query across many Log Analytics workspaces and tenants. | Desktop app | Install or run it
 - RBAC Calculator | https://azurehub.org/tools/azure-rbac-calculator/ | Find the least privileged Azure roles. | Web | No access or data needed
 - RC4-ADAssessment | https://github.com/BetaHydri/RC4-ADAssessment | Find accounts and systems in Active Directory that still rely on RC4 or DES. | PowerShell | Install or run it
 - RCT for Updates | https://github.com/sekorotkov/RCT | Right-click tools for software updates in Configuration Manager. | PowerShell | Install or run it | Can change your tenant
+- RCTab | https://github.com/alan-turing-institute/RCTab | Approve, track and cap spending across many Azure subscriptions. | Web | Install or run it | Can change your tenant
 - RDLC Report Designer | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftRdlcReportDesignerforVisualStudio2022 | Design RDLC reports for .NET apps in Visual Studio. | Editor extension | Install or run it
 - RDP Portal | https://github.com/louislam/rdp-portal | Simple manager for your Remote Desktop connections. | Desktop app | Install or run it
 - RDP Tweaks | https://github.com/fstanis/RDP-Tweaks | Make Remote Desktop smoother and sharper. | PowerShell | Install or run it
@@ -1438,6 +1576,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Real-Time Data Simulator | https://github.com/Azure-Player/Real-Time-Data-Simulator | Send made-up streaming data to Event Hubs and Fabric. | Desktop app | Install or run it
 - Rebuild-WinREPartition | https://github.com/5a9awneh/Rebuild-WinREPartition | Rebuild a missing Windows recovery partition through Intune. | PowerShell | Install or run it
 - RECmd | https://github.com/EricZimmerman/RECmd | Search and export registry files from the command line. | Command line | Install or run it
+- Record Deletion Tool | https://github.com/wbrakowski/Record-Deletion-Tool | Remove test transactions from a Business Central company. | Desktop app | Install or run it | Can change your tenant
+- Refined AzDO | https://github.com/cmglezpdev/refined-azdo | Improves pull requests in Azure DevOps, with comments by author and whole-repo search. | Browser extension | Install or run it
 - Refined Microsoft Learn | https://github.com/merill/refined-microsoft-learn | Removes distractions from Microsoft Learn pages. | Browser extension | Install or run it
 - REG2PS | https://reg2ps.azurewebsites.net/ | Convert registry files to PowerShell. | Web | Paste or type: sends to its server
 - Release Management Utility tasks | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.utilitytasks | Zip files, replace tokens, run shell scripts and more in pipelines. | Azure DevOps extension | Install or run it
@@ -1465,6 +1605,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Right Click Windows Magic | https://github.com/GChuf/RCWM | Add admin and copy tools to the Windows right-click menu. | Desktop app | Install or run it
 - RightClickTools | https://github.com/LesFerch/RightClickTools | Add admin tools and shortcuts to the File Explorer right-click menu. | Desktop app | Install or run it
 - ripbi | https://github.com/bgarcevic/ripbi | Find unused objects and broken references in Power BI models. | Command line | Install or run it
+- Rivet | https://github.com/webmd-health-services/Rivet | Manage SQL Server schema changes with PowerShell migrations. | PowerShell | Install or run it
 - RMM Blocker | https://rmmguard.com | Create Microsoft policies that block unwanted remote access tools. | Web | Access not checked
 - RoleReaper | https://github.com/FrodeHus/EntraRoleReaper | Suggests smaller Entra roles for people, based on what they actually do. | Web | Install or run it
 - Rover | https://github.com/im2nguyen/rover | Explore state and configuration visually. | Command line | Install or run it
@@ -1478,9 +1619,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Saeros | https://github.com/Saeros-Security/Saeros | Detect intrusions on Windows computers and Active Directory. | Desktop app | Install or run it
 - SambAD-TUI | https://github.com/eesmer/sambad-tui | Manage a Samba Active Directory from a terminal menu. | Command line | Install or run it
 - Sambervise | https://github.com/edward-murrell/sambervise | Manage Samba Active Directory domain controllers from Linux. | Desktop app | Install or run it
+- SAML-tracer | https://github.com/simplesamlphp/SAML-tracer | See the SAML and WS-Federation messages in a sign-in, to fix single sign-on. | Browser extension | Install or run it
 - Sampler | https://www.powershellgallery.com/packages/Sampler | Start and build PowerShell module projects. | PowerShell | Install or run it
 - SandboxStart | https://github.com/KnifMelti/SandboxStart | Test apps and scripts in Windows Sandbox easily. | PowerShell | Install or run it
 - Sandman | https://github.com/shadowdevnotreal/Sandman | Build and launch Windows Sandbox setups. | Command line | Install or run it
+- SAP Testing Automation Framework | https://github.com/Azure/sap-automation-qa | Check SAP systems on Azure against best practice, and test failover. | Command line | Install or run it
 - ScanRelay | https://scanrelay.infinihash.com/ | Keep scan-to-email working without basic authentication. | Command line | Install or run it
 - SCCM plugin for GLPI | https://github.com/pluginsGLPI/sccm | Bring Configuration Manager devices into the GLPI help desk. | Web | Install or run it
 - sccm-mcp | https://github.com/NeroDOC/sccm-mcp | Inspect Configuration Manager from an AI assistant, with safeguards on changes. | AI agent tool | Install or run it | Can change your tenant
@@ -1503,6 +1646,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Secure Boot Triage | https://endpointweekly.com/tools/secure-boot-triage.html | Explain Secure Boot status exports. | Web | Paste or type: not tested
 - Security Compliance Toolkit | https://www.microsoft.com/en-us/download/details.aspx?id=55319 | Security baselines and policy analysis tools for Windows. | Desktop app | Install or run it | Includes: GPO to Policy Rules, LGPO, Policy Analyzer, Set Object Security
 - Security Copilot Snippets | https://marketplace.visualstudio.com/items?itemName=mrbrahmbhatt.security-copilot-snippets | Snippets and templates for Microsoft Security Copilot agents and plugins. | Editor extension | Install or run it
+- Security Detections MCP | https://github.com/MHaggis/Security-Detections-MCP | Let an AI assistant search detection rules, including KQL, and find gaps. | AI agent tool | Install or run it
 - Security Events Explorer | https://github.com/Balzu/Security-Events-Explorer | Make sense of Windows security events. | Desktop app | Install or run it
 - Security Investigator | https://github.com/SCStelz/security-investigator | Automate investigations across Sentinel and Defender XDR. | AI agent tool | Install or run it
 - Security Toolkit for XrmToolBox | https://github.com/abdelkayoumd/SecurityToolkit | Review and compare Dataverse roles, teams and users. | Desktop app | Needs a sign-in | Can change your tenant
@@ -1525,9 +1669,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
 - Serial Monitor for WSL and Windows | https://marketplace.visualstudio.com/items?itemName=Roger-Han.wsl-serial-monitor | Read serial ports from WSL or Windows. | Editor extension | Install or run it
 - Service Bus Explorer | https://github.com/paolosalvatori/ServiceBusExplorer | Browse, test and manage Azure Service Bus queues and topics. | Desktop app | Install or run it | Can change your tenant
+- Service Bus Explorer Cross-Platform | https://github.com/haga0531/service-bus-explorer | Manage Azure Service Bus queues, topics and messages on Windows, macOS or Linux. | Desktop app | Install or run it | Can change your tenant
+- Service Bus Explorer TUI | https://github.com/CosX/service-bus-explorer-tui | Manage Azure Service Bus queues, topics and messages from the terminal. | Command line | Install or run it | Can change your tenant
+- Service Bus Viewer | https://github.com/VeselovAndrey/ServiceBusViewer | View Azure Service Bus queues, topics and messages, in the browser or as an app. | Desktop app | Install or run it | Can change your tenant
+- Service Fabric CLI | https://github.com/microsoft/service-fabric-cli | Manage Azure Service Fabric clusters from the command line. | Command line | Install or run it | Can change your tenant
 - Service Tags | https://azurehub.org/tools/service-tags/ | Browse Azure service tag IP ranges. | Web | No access or data needed
 - service-bus-tui | https://github.com/MonsieurTib/service-bus-tui | Explore Azure Service Bus in a terminal. | Command line | Install or run it | Can change your tenant
 - ServicebusBrowser | https://github.com/mligtenberg/ServicebusBrowser | Manage several Azure Service Bus instances in one app. | Desktop app | Install or run it | Can change your tenant
+- ServiceHub | https://github.com/debdevops/servicehub | See why Azure Service Bus messages failed and replay them. | Web | Install or run it | Can change your tenant
 - ServiceOnset | https://github.com/heddaz/ServiceOnset | Run command-line programs as one Windows service. | Desktop app | Install or run it
 - Set-OutlookSignatures | https://set-outlooksignatures.com/ | Give everyone the right Outlook signature from central templates. | PowerShell | Install or run it | Free tier: The free version covers classic Outlook for Windows
 - Setting Lens for Intune | https://github.com/SasStu/setting-lens-for-intune | Find which Intune profile sets a given setting. | Browser extension | Install or run it
@@ -1536,6 +1685,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SharePoint Embedded for VS Code | https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension | Create and manage SharePoint Embedded apps in VS Code. | Editor extension | Install or run it | Can change your tenant
 - SharePoint Embedded MCP Server | https://github.com/microsoft/SharePoint-Embedded-MCP-Server | Let an AI assistant set up and manage SharePoint Embedded. | AI agent tool | Install or run it | Can change your tenant
 - SharePoint Framework Toolkit | https://github.com/pnp/vscode-viva | Create, upgrade and manage SharePoint Framework projects in VS Code. | Editor extension | Install or run it
+- SharePoint List & Permissions Toolkit | https://chromewebstore.google.com/detail/ijjpddppdpmoadhijcggaaahjkknimnj | Manage SharePoint lists and permissions from your browser. | Browser extension | Install or run it | Can change your tenant
 - SharePoint Migration Tool | https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool | Move SharePoint Server sites and file shares to Microsoft 365. | Desktop app | Install or run it | Can change your tenant
 - SharePoint Online Management Shell | https://learn.microsoft.com/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online | Manage SharePoint sites and users from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - SharePoint Page Modernization Agent | https://github.com/pnp/SharePointPageModernizationAgent | Move classic SharePoint pages to modern ones with AI help. | AI agent tool | Install or run it | Can change your tenant
@@ -1554,6 +1704,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SignToolGUI | https://github.com/michaelmsonne/SignToolGUI | Sign Windows files without the command line. | Desktop app | Install or run it
 - Simple LAPS GUI | https://github.com/htcfreek/SimpleLapsGui | Look up LAPS passwords and change when they expire. | Desktop app | Install or run it
 - SimpleList | https://github.com/aiguoli/SimpleList | Manage files in OneDrive and other cloud storage. | Desktop app | Install or run it | Can change your tenant
+- simplewall | https://github.com/henrypp/simplewall | Choose which apps can use the network on a Windows PC. | Desktop app | Install or run it
 - Single-project MSIX Packaging Tools | https://marketplace.visualstudio.com/items?itemName=ProjectReunion.MicrosoftSingleProjectMSIXPackagingToolsDev17 | Package a Windows app as MSIX without a separate project. | Editor extension | Install or run it
 - SIP Decoder | https://sipdecoder.ucmadscientist.com/ | Decode Teams Direct Routing call traces. | Web | Paste or type: not tested
 - SIT Explorer | https://www.thepurviewpractitioner.com/tools/sit-explorer | Browse sensitive information types. | Web | No access or data needed
@@ -1567,6 +1718,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SMTP2Graph | https://www.smtp2graph.com/ | Relay mail from printers and older apps through Microsoft 365. | Desktop app | Install or run it
 - SolarWinds free tools | https://www.solarwinds.com/free-tools | Small tools for networks, Active Directory, Windows event logs and SQL Server. | Desktop app | Install or run it | Includes: Access Rights Auditor, Admin Bundle for Active Directory, Advanced Subnet Calculator, DBA xPress, Event Log Forwarder for Windows, Flow Tool Bundle, FTP Voyager, GNS3 Network Emulator, Kiwi Syslog Server Free Edition, NetFlow Configurator, Permissions Analyzer for Active Directory, Plan Explorer, SFTP/SCP Server, Solar-PuTTY, TFTP Server, Traceroute NG
 - Solution Component Comparer | https://github.com/andrii-k-vovk01/SolutionComponentComparerTool | Find missing and duplicate parts across Dataverse solutions. | Desktop app | Needs a sign-in
+- Solution Replicator | https://github.com/emmetienne/Emmetienne.SolutionReplicator | Copy a solution from one Dynamics 365 environment to another. | Desktop app | Install or run it | Can change your tenant
 - sp_WhoIsActive | https://github.com/amachanic/sp_whoisactive | See what is running on a SQL Server right now. | Command line | Install or run it
 - SpaceMonger 1.4 | https://github.com/seanofw/spacemonger1/releases | See what is using your disk space as one picture of nested blocks. | Desktop app | Install or run it
 - SpaceRadar | https://github.com/zz85/space-radar | See disk and memory use as interactive charts. | Desktop app | Install or run it
@@ -1586,6 +1738,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Sprint Planner for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=ipatalas.vscode-sprint-planner | Create and update Azure DevOps work items from a text plan. | Editor extension | Install or run it | Can change your tenant
 - SPStorageTree | https://github.com/gvijaikumar9/SPStorageTree | See where SharePoint storage goes as a treemap. | PowerShell | Needs a sign-in
 - SQL 4 CDS | https://github.com/MarkMpn/Sql4Cds | Query and change Dataverse data with normal SQL. | Desktop app | Install or run it | Can change your tenant
+- SQL Build Manager | https://github.com/mmckechney/SqlBuildManager | Package database changes and deploy them to many SQL Server databases at once. | Desktop app | Install or run it
 - SQL Database Projects for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-database-projects-vscode | Build and publish SQL Server database schemas as projects. | Editor extension | Install or run it
 - SQL Format | https://github.com/benlaan/sqlformat | Tidy up T-SQL code. | Command line | Install or run it
 - SQL Index Manager | https://github.com/sergiisyrovatchenko/SQLIndexManager | Find and fix fragmented indexes in SQL Server and Azure SQL. | Desktop app | Install or run it
@@ -1595,9 +1748,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Nexus | https://github.com/microsoft/SqlNexus | Analyse SQL Server performance data to find the cause of slowness. | Desktop app | Install or run it
 - SQL Project Power Tools | https://github.com/ErikEJ/SqlProjectPowerTools | Add helpful features to SQL database projects in Visual Studio. | Editor extension | Install or run it
 - SQL Prompt for VS Code | https://marketplace.visualstudio.com/items?itemName=borile91.vscode-sqlprompt | T-SQL completion based on your database's own tables. | Editor extension | Install or run it
+- SQL Query Stress | https://github.com/ErikEJ/SqlQueryStress | Load test a SQL Server query. | Desktop app | Install or run it
 - SQL Schema Compare | https://github.com/TiCodeX/SQLSchemaCompare | Compare two databases and script the differences. | Desktop app | Install or run it
+- SQL Script Toolkit | https://github.com/jsantos1402/sql-script-toolkit | Browse, script and compare SQL Server databases in VS Code. | Editor extension | Install or run it
 - SQL Scripts Manager | https://www.red-gate.com/products/free-tools/ | Run ready-made SQL Server scripts written by experts. | Desktop app | Install or run it
 - SQL Search | https://marketplace.visualstudio.com/items?itemName=vs-publisher-306627.RedgateSQLSearch | Find SQL Server objects by text in Visual Studio and SSMS. | Editor extension | Install or run it
+- SQL Sentinel | https://github.com/tkmawarire/sql-sentinel | Let an AI assistant monitor and diagnose SQL Server. | AI agent tool | Install or run it
 - SQL Server AG Monitor | https://github.com/HannahVernon/SqlServerAgMonitor | Monitor SQL Server availability groups live. | Desktop app | Install or run it
 - SQL Server Agent for VS Code | https://marketplace.visualstudio.com/items?itemName=pmandosi.sqlserver-agent | Manage SQL Server Agent jobs, alerts and schedules. | Editor extension | Install or run it
 - SQL Server First Responder Kit | https://github.com/BrentOzarULTD/SQL-Server-First-Responder-Kit | Health and performance checks for SQL Server. | Command line | Install or run it | Includes: sp_Blitz, sp_BlitzCache, sp_BlitzFirst, sp_BlitzIndex, sp_BlitzLock, sp_BlitzWho
@@ -1613,12 +1769,15 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Server Performance Monitor | https://github.com/erikdarlingdata/PerformanceMonitor | Monitor SQL Server performance, with alerts and query plans. | Desktop app | Install or run it
 - SQL Server PowerShell | https://learn.microsoft.com/en-us/powershell/sql-server/sql-server-powershell | Manage SQL Server from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - SQL Server Profiler Tool | https://marketplace.visualstudio.com/items?itemName=epolicardo.sql-server-profiler-tool | Capture SQL Server queries live using Extended Events. | Editor extension | Install or run it
+- SQL Server skills | https://github.com/vince-winkintel/sql-server-skills | Help an AI assistant diagnose SQL Server performance. | AI agent tool | Install or run it
 - SQL Studio | https://github.com/frectonz/sql-studio | Browse SQL Server and other databases from one small program. | Web | Install or run it
 - SQL Workload Engineering | https://github.com/microsoft/sqlsimtools | Load test SQL Server and Azure SQL. | Command line | Install or run it
 - sql-formatter-plus | https://marketplace.visualstudio.com/items?itemName=MuhammadBadar.sql-formatter-plus | Format T-SQL files or selections. | Editor extension | Install or run it
+- SqlAugur | https://github.com/mbentham/SqlAugur | Give an AI assistant read-only access to SQL Server. | AI agent tool | Install or run it
 - SQLBI Whiteboard | https://whiteboard.sqlbi.com/ | Whiteboard for teaching DAX, SQL and data modelling. | Desktop app | Install or run it
 - sqlcmd | https://github.com/microsoft/go-sqlcmd | Run SQL Server queries and start test databases from a terminal. | Command line | Install or run it | Can change your tenant
 - SqlDatabase | https://www.powershellgallery.com/packages/SqlDatabase | Create and upgrade databases with scripts. | PowerShell | Install or run it
+- SqlDbAid | https://github.com/flashmood69/SqlDbAid | Compare schemas, script objects and check performance in SQL Server. | Desktop app | Install or run it
 - sqldef | https://github.com/sqldef/sqldef | Keep a database's structure in step with a SQL file. | Command line | Install or run it
 - SQLExtended | https://github.com/jamtheradar/SQLExtended | Add search, formatting and more to SSMS. | Editor extension | Install or run it
 - SQLite and SQL Server Compact Toolbox | https://github.com/ErikEJ/SqlCeToolbox | Work with SQLite and SQL Server Compact databases in Visual Studio and SSMS. | Editor extension | Install or run it
@@ -1626,6 +1785,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SqlServer-Version-Management | https://www.powershellgallery.com/packages/SqlServer-Version-Management | Install and manage different SQL Server versions. | PowerShell | Install or run it
 - SqlServerDsc | https://github.com/dsccommunity/SqlServerDsc | Install and configure SQL Server with DSC. | PowerShell | Install or run it
 - SQLTools | https://github.com/mtxr/vscode-sqltools | Query SQL Server and other databases in VS Code. | Editor extension | Install or run it
+- SQLTriage | https://github.com/SQLAdrian/SQLTriage | Check SQL Server against more than 500 security and compliance checks. | Desktop app | Install or run it
 - sqmSQLTool | https://www.powershellgallery.com/packages/sqmSQLTool | Manage SQL Server day to day. | PowerShell | Install or run it
 - SRPManager | https://github.com/vkuz-dev/SRPManager | Manage AppLocker rules and see what they block. | Desktop app | Install or run it
 - SSD365 Visual Studio add-in | https://github.com/shashisadasivan/SSD365VSAddIn | Speed up Finance and Operations development. | Editor extension | Install or run it
@@ -1655,20 +1815,28 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - swiftDialog ESP Configurator | https://www.mac-esp.com/ | Build progress dialog packages for Mac enrolment. | Web | Paste or type: not tested
 - SwitchCraft | https://github.com/FaserF/SwitchCraft | Find silent install switches and package apps for Intune. | Desktop app | Install or run it | Can change your tenant
 - SwitchHunt | https://getrff.com/switchhunt/ | Drop in an installer and get its silent install commands. | Web | Paste or type: not tested
+- Synapse Connectivity Checker | https://github.com/microsoft/Azure-Synapse-Connectivity-Checker | Test the names, ports and proxy settings that Azure Synapse and Fabric need. | PowerShell | Install or run it
 - Synapse workspace deployment | https://marketplace.visualstudio.com/items?itemName=AzureSynapseWorkspace.synapsecicd-deploy | Deploy Azure Synapse workspaces from a pipeline. | Azure DevOps extension | Install or run it | Can change your tenant
 - Sync Kusto | https://github.com/microsoft/synckusto | Compare and sync Azure Data Explorer schemas with files. | Desktop app | Install or run it | Can change your tenant
 - SyncChanges | https://github.com/mganss/SyncChanges | Copy SQL Server changes to other databases. | Command line | Install or run it
+- SyncForge | https://github.com/nanablast/syncforge | Compare and sync database schemas and data, including SQL Server. | Desktop app | Install or run it
 - SyncML Viewer | https://oliverkieselbach.com/2025/01/27/syncml-viewer-update-with-autopilot-hash-decoding/ | Watch device management traffic on Windows. | Desktop app | Install or run it
 - SyncTrayzor | https://github.com/GermanCoding/SyncTrayzor | Run Syncthing file sync from the Windows tray. | Desktop app | Install or run it
 - Sysadmin | https://github.com/sysadminanywhere/sysadmin | Manage Active Directory across several domains. | Desktop app | Install or run it
 - sysdelta | https://github.com/bitranox/sysdelta | See which files and registry keys an installer changes. | Command line | Install or run it
 - Sysinternals Suite | https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite | Troubleshooting utilities for Windows. | Desktop app | Install or run it | Includes: AccessChk, AccessEnum, AdExplorer, AdInsight, AdRestore, Autologon, Autoruns, BgInfo, BlueScreen, CacheSet, ClockRes, Contig, Coreinfo, Ctrl2Cap, DebugView, Desktops, Disk Usage (DU), Disk2vhd, DiskExt, DiskMon, DiskView, EFSDump, FindLinks, Handle, Hex2dec, Junction, LDMDump, ListDLLs, LiveKd, LoadOrder, LogonSessions, MoveFile, NotMyFault, NTFSInfo, PendMoves, PipeList, PortMon, ProcDump, Process Explorer, Process Monitor, PsExec, PsFile, PsGetSid, PsInfo, PsKill, PsList, PsLoggedOn, PsLogList, PsPasswd, PsPing, PsService, PsShutdown, PsSuspend, PsTools, RAMMap, RDCMan, RegDelNull, RegHide, Registry Usage (RU), RegJump, SDelete, ShareEnum, ShellRunas, Sigcheck, Streams, Strings, Sync, Sysmon, TCPView, VMMap, VolumeID, WhoIs, WinObj, ZoomIt
+- Syskit Agent Registry | https://agent365registry.syskit.com | List the Copilot agents in your tenant, with their owners and risks. | Web | Needs a sign-in | Can change your tenant
+- Syskit M365 Risk Assessment | https://assess.syskit.com | Scan your tenant for risky sharing, ownerless teams, admin roles and unused licences. | Web | Needs a sign-in
+- Syskit Site Evaluation | https://chromewebstore.google.com/detail/cdkmkfgaaealpbiooonjbpackkmpolkh | Find anonymous links, outside access and too many permissions on a SharePoint site. | Browser extension | Install or run it
 - SysNocturnals Tools | https://github.com/AaronMargosis/Aaron-Margosis-SysNocturnals-tools | Signed utilities for diagnosing Windows problems. | Command line | Install or run it
 - System Informer | https://systeminformer.io/ | Look closely at Windows processes, services and resources. | Desktop app | Install or run it
 - T-SQL Analyzer | https://marketplace.visualstudio.com/items?itemName=ErikEJ.TSqlAnalyzer | Check T-SQL scripts for design, naming and performance problems. | Editor extension | Install or run it
 - T-SQL Fabric Debugger | https://marketplace.visualstudio.com/items?itemName=redrex-tech.tsql-fabric-debugger-vscode | Step through stored procedures on Microsoft Fabric Warehouse. | Editor extension | Install or run it
 - T-SQL Step Debugger | https://marketplace.visualstudio.com/items?itemName=ibaxo.tsql-step-debugger | Step through T-SQL scripts and stored procedures. | Editor extension | Install or run it
+- Table & OData Browser Pro | https://chromewebstore.google.com/detail/ipohojahcemhpaeieepllhngjjmbidnp | Browse Dynamics 365 Finance and Operations tables and data entities. | Browser extension | Install or run it
+- Table Browser Caller for D365FO | https://chromewebstore.google.com/detail/khhnlfooiiffofchhdhjopgpegcjlodk | Open any table in Dynamics 365 Finance and Operations. | Browser extension | Install or run it
 - Table Data Editor for Business Central | https://github.com/Drakonian/data-editor-for-bc | View and change table data in Business Central. | Desktop app | Install or run it | Can change your tenant
+- Table Editor for Business Central | https://github.com/wbrakowski/Table-Editor | Change and delete table records in Business Central. | Desktop app | Install or run it | Can change your tenant
 - Tableau to Power BI Migration Toolkit | https://github.com/Guust-Franssens/tableau-to-powerbi-migration | Turn Tableau workbooks into Power BI projects with an AI assistant. | AI agent tool | Install or run it
 - Tabular Editor 2 | https://github.com/TabularEditor/TabularEditor | Edit Power BI and Analysis Services models. | Desktop app | Install or run it
 - TALXIS DevKit CLI | https://github.com/TALXIS/cli | Help AI coding agents build and deploy Dataverse solutions. | Command line | Install or run it | Can change your tenant
@@ -1681,11 +1849,16 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Teams for Linux (Rust) | https://github.com/gutopardini/teams-linux-rs | Use Teams on Linux with an unofficial native app. | Desktop app | Install or run it | Can change your tenant
 - Teams MCP | https://github.com/floriscornel/teams-mcp | Search and send Teams chats from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Teams MCP server | https://github.com/m0nkmaster/msteams-mcp | Let an AI assistant search and read Teams messages. | AI agent tool | Install or run it | Can change your tenant
+- Teams Phone Number Management | https://github.com/jklotzsche-msft/TeamsPhoneNumberManagement | Manage which phone numbers are given to Teams users. | PowerShell | Install or run it | Can change your tenant
 - Teams Policy Export | https://github.com/disintegr8te/teams-policy-export | Export and document every Teams policy. | PowerShell | Install or run it
+- Teams User Number Assigner | https://github.com/erik365online/MicrosoftTeamsUserNumberAssigner | Give Teams users a phone number for Direct Routing. | PowerShell | Install or run it | Can change your tenant
 - TeamViewer Cleanup Tool | https://github.com/RatioJuris/TeamViewer-Cleanup-Tool | Remove everything TeamViewer leaves behind on Windows. | Desktop app | Install or run it
+- Telemetry Collection Manager | https://github.com/FalconForceTeam/TelemetryCollectionManager | Manage Defender XDR custom data collection rules as files. | Command line | Install or run it | Can change your tenant
 - Template Analyzer | https://github.com/Azure/template-analyzer | Check Bicep and ARM templates for security problems. | Command line | Install or run it
 - Tenant Availability Check | https://o365.rocks | Check whether a tenant name is available. | Web | Paste or type: sends to its server
+- Tenant Banner for Microsoft 365 | https://chromewebstore.google.com/detail/dopnoeibgjdmeklgimjagjhhaocoodgk | Shows a banner in the Microsoft 365 admin portals so you know which tenant you're in. | Browser extension | Install or run it | Free tier: Free for up to 5 tenants.
 - Tenant Management Framework | https://github.com/ATVWGS/tenant-management-framework | Manage Entra and Microsoft 365 settings as configuration files. | PowerShell | Install or run it | Can change your tenant
+- Tenant Quota Finder | https://github.com/danielfears/TenantVMQuotaViewer | Report virtual machine and App Service quota use across every subscription. | PowerShell | Install or run it
 - tenant.fyi | https://tenant.fyi/ | Look up a tenant ID and domains. | Web | Paste or type: not tested
 - TenantBaseline | https://www.tenantbaseline.com/ | Watch tenant settings and report when they drift from your baseline. | PowerShell | Install or run it | Can change your tenant
 - TenantLens | https://github.com/xGreeny/tenant-lens | Document a tenant and see what has changed since last time, read-only. | PowerShell | Install or run it
@@ -1748,6 +1921,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - unix-pwsh | https://github.com/CrazyWolf13/unix-pwsh | Make PowerShell feel like a Linux shell. | PowerShell | Install or run it
 - UnpackDacPac | https://github.com/devlead/UnpackDacPac | Create a deployment script from a dacpac without a database. | Command line | Install or run it
 - Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
+- Update-IntuneAssignment | https://github.com/powerstacks-corp/Update-IntuneAssignments | Add or remove Intune assignments and scope tags in bulk. | PowerShell | Install or run it | Can change your tenant
 - UpdateHub | https://github.com/CameronCodesStuff/UpdateHub | Pick which drivers, apps and Windows updates to install. | PowerShell | Install or run it
 - UpdateServicesDsc | https://github.com/dsccommunity/UpdateServicesDsc | Set up Windows Server Update Services with DSC. | PowerShell | Install or run it
 - UrBackup | https://github.com/uroni/urbackup_backend | Back up Windows PCs and servers to your own server. | Desktop app | Install or run it
@@ -1805,6 +1979,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - WinDbg MCP | https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/windbg-mcp-overview | Let an AI assistant help analyse crash dumps in WinDbg. | AI agent tool | Install or run it
 - windbg-mcp | https://github.com/glslang/windbg-mcp | Debug Windows crashes in WinDbg with an AI assistant. | AI agent tool | Install or run it
 - WinDirStat | https://github.com/windirstat/windirstat | See what is using disk space and find duplicates. | Desktop app | Install or run it
+- WinDNS provider | https://github.com/nrkno/terraform-provider-windns | Manage Windows DNS server records with Terraform. | Terraform provider | Install or run it
 - Windows 11 Patch Tracker | https://endpointweekly.com/patch-tracker.html | Monthly fixes, known issues and a test checklist. | Web | No access or data needed
 - Windows 365 Cloud PC Dashboard | https://github.com/app2pack/W365-CloudPC-Dashboard | A local dashboard for reviewing Cloud PC use. | Web | Install or run it
 - Windows ADK | https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install | Tools for building and deploying Windows images. | Desktop app | Install or run it | Includes: Compatibility Administrator, DISM, Standard User Analyzer, User State Migration Tool, Volume Activation Management Tool, Windows Assessment Toolkit, Windows Configuration Designer, Windows PE (separate add-on), Windows Performance Toolkit, Windows System Image Manager
@@ -1838,6 +2013,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Windows Update Viewer | https://github.com/Timthreetwelve/WUView | Clearer view of a computer's Windows Update history. | Desktop app | Install or run it
 - WindowsAccessControl | https://github.com/raandree/WindowsAccessControl | Manage Windows file, registry and other permissions. | PowerShell | Install or run it
 - WindowsClearCache | https://github.com/inode64/WindowsClearCache | Clear temporary files for every user on a PC. | PowerShell | Install or run it
+- WindowsHardener | https://github.com/BlWasp/WindowsHardener | Check and harden a Windows machine, asking before each change. | PowerShell | Install or run it
 - WindowsOSBuild | https://github.com/AshleyHow/WindowsOSBuild | Look up Windows build numbers, patch dates and support status. | PowerShell | Install or run it
 - WindowsUpdateSetting | https://www.powershellgallery.com/packages/WindowsUpdateSetting | View and change Windows Update settings. | PowerShell | Install or run it
 - winevdm | https://github.com/otya128/winevdm | Run 16-bit Windows programs on 64-bit Windows. | Desktop app | Install or run it
@@ -1916,6 +2092,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - wslgit | https://github.com/andy-5/wslgit | Use the Git inside WSL from Windows apps. | Command line | Install or run it
 - WslManager | https://github.com/wslhub/WslManager | Manage WSL installations from a window. | Desktop app | Install or run it
 - wsltop | https://github.com/adachi6k/wsltop | See what is using the processor inside WSL. | Command line | Install or run it
+- WSUS Smart Approve | https://github.com/dpvreony/wsussmartapprove | Approve WSUS updates only when a computer needs them. | Command line | Install or run it
 - wtrace | https://github.com/lowleveldesign/wtrace | Trace what Windows programs are doing. | Command line | Install or run it
 - XAML Styler | https://github.com/Xavalon/XamlStyler | Tidy up XAML code in Visual Studio. | Editor extension | Install or run it
 - XanMod kernel for WSL 2 | https://github.com/Locietta/xanmod-kernel-WSL2 | Swap the WSL 2 kernel for a faster unofficial one. | Command line | Install or run it
@@ -1926,8 +2103,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - xlDuckDb | https://github.com/RusselWebber/xlDuckDb | Query data in Excel with DuckDB. | Editor extension | Install or run it
 - xleak | https://github.com/bgreenwell/xleak | View and search Excel files in a terminal without Excel. | Command line | Install or run it
 - XLIDE | https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.xlide | Edit Office VBA code in VS Code. | Editor extension | Install or run it
+- XLIFF Sync | https://github.com/rvanbekkum/vsc-xliff-sync | Keep Business Central translation files in sync in VS Code. | Editor extension | Install or run it
 - XliffSync | https://github.com/rvanbekkum/ps-xliff-sync | Keep Business Central translation files in step. | PowerShell | Install or run it
 - XLS Viewer | https://marketplace.visualstudio.com/items?itemName=Santyvv.xls-viewer | View old Excel 97 to 2004 files in VS Code. | Editor extension | Install or run it
+- XppTools | https://github.com/TrudAX/XppTools | Tools for administering and developing finance and operations apps. | Desktop app | Install or run it
 - XQL | https://github.com/excelano/xql | Query Excel, CSV and other tables with one SQL-like language. | Command line | Install or run it
 - Xrm Tools | https://github.com/rezanid/xrmtools | Power Platform development features for Visual Studio. | Editor extension | Install or run it | Can change your tenant
 - xrm-mcp | https://github.com/jukkan/xrm-mcp | Let AI coding assistants read and carefully change Dataverse. | AI agent tool | Install or run it | Can change your tenant

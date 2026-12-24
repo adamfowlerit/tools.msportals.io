@@ -1,9 +1,10 @@
 # Defender tools
 
-41 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+44 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
+- ASRRules | https://github.com/p0w3rsh3ll/ASRRules | View and set Defender attack surface reduction rules on a PC. | PowerShell | Install or run it
 - Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
 - ConfigureDefender | https://github.com/AndyFul/ConfigureDefender | View and change Microsoft Defender Antivirus settings on one PC. | Desktop app | Install or run it
 - ContentOps | https://github.com/SecM8/ContentOps | Manage Sentinel and Defender detection rules as code. | Command line | Install or run it | Can change your tenant
@@ -37,10 +38,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ORCA | https://github.com/cammurray/orca | Compare Defender for Office 365 settings with recommended practice. | PowerShell | Install or run it
 - Quorum | https://github.com/Abbasi26/endpoint-quorum | Compare device records across Intune, Entra and Defender. | PowerShell | Install or run it
 - RMM Blocker | https://rmmguard.com | Create Microsoft policies that block unwanted remote access tools. | Web | Access not checked
+- Security Detections MCP | https://github.com/MHaggis/Security-Detections-MCP | Let an AI assistant search detection rules, including KQL, and find gaps. | AI agent tool | Install or run it
 - Security Investigator | https://github.com/SCStelz/security-investigator | Automate investigations across Sentinel and Defender XDR. | AI agent tool | Install or run it
 - SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
 - SIGMA Rule Generator | https://wadforth.github.io/sigma-generator/ | Build Sigma rules and convert them to KQL. | Web | No access or data needed
 - Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: not tested | Free tier: The site also has paid plans
+- Telemetry Collection Manager | https://github.com/FalconForceTeam/TelemetryCollectionManager | Manage Defender XDR custom data collection rules as files. | Command line | Install or run it | Can change your tenant
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
 - XDR Story Parser | https://github.com/f-bader/XDRStoryParser | View Defender XDR attack stories as a process tree. | Web | Install or run it
 - XDRConverter | https://www.powershellgallery.com/packages/XDRConverter | Convert Defender XDR detection rules between formats. | PowerShell | Install or run it

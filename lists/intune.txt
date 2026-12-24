@@ -1,10 +1,11 @@
 # Intune tools
 
-202 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+211 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - 1PhoneMirror | https://msendpointmgr.com/2026/05/18/1phonemirror-free-screen-mirroring-tool-for-intune-admin/ | Mirror a phone screen to your Windows PC. | Desktop app | Install or run it
+- Admin Lens | https://chromewebstore.google.com/detail/imkpffplflgalipafdbccdligcgmlmed | Explains Entra, Intune and Windows error codes, IDs and permissions on the page you have open. | Browser extension | Install or run it
 - Admin Template Converter | https://admintemplate.intunestuff.com/ | Convert Administrative Template policies to Settings Catalog. | Web | Needs a sign-in
 - AdminSignal tools | https://www.adminsignal.com/tools | Patching, packaging and error code helpers. | Web | Paste or type: not tested | Free tier: Also sells Pro kits | Includes: BitLocker Compliance Dashboard, CMTrace Log Analyser, Dell BIOS and Driver Pilot Planner, Deployment Diagnostic Wizards, Endpoint Security Report, Intune & ConfigMgr Error Code & Log Lookup, Intune and ConfigMgr Log Navigator, Intune and SCCM Incident Triage, Intune app packaging and remediation library, Intune Deployment Intelligence, Intune Win32 Deployment Workbench, Intune Win32 Detection Script Generator, Intune Win32 Install Command & Return Code Builder, Microsoft 365 and Entra ID Sign-in Triage, Patch Tuesday rollout planner, PowerShell Report Builder, PowerShell Script Library, SCCM Client Health Centre, TPM and Secure Boot Checker, Windows 11 26H2 Fleet Readiness Planner, Windows Estate Health Dashboard, Windows lifecycle dashboard, Windows Patch Compliance Analyser, Windows Update Centre, Windows Update Troubleshooter
 - App Packager Desktop | https://github.com/jasonulbright/app-packager-desktop | Package common apps for Configuration Manager, Intune and WSUS. | Desktop app | Install or run it | Can change your tenant
@@ -26,6 +27,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
 - Checkpoint | https://jordythery.be/checkpoint.html | Compare devices in Apple Business with Intune or Jamf, on a Mac. | Desktop app | Install or run it
 - CIPP | https://cipp.app/ | Manage many Microsoft 365 tenants from one place. | Web | Install or run it | Can change your tenant | Free tier: Free if you host it yourself
+- Cloud PC Image Updater | https://github.com/VaishnavKuruvaikandy/W365ImageUpdater | Change the image on a Windows 365 policy and reprovision its Cloud PCs. | Desktop app | Install or run it | Can change your tenant
 - Cloud Policy Preferences | https://www.cloudpolicypreferences.com/ | Group Policy Preferences-style drives, printers and registry settings. | Web | Needs a sign-in
 - CMClientCenter | https://github.com/snowmountainer/CMClientCenter | Troubleshoot Configuration Manager clients, rebuilt from the older Client Center. | Desktop app | Install or run it
 - CMTrace Open | https://github.com/adamgell/cmtraceopen | Read Intune and Configuration Manager logs. | Desktop app | Install or run it
@@ -37,12 +39,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Edge Favorites Builder | https://github.com/Simsen/Edge-Favorit-Builder | Build managed Edge bookmark lists. | Web | No access or data needed
 - Endpoint Registry Studio | https://registry.modernendpoint.de/ | Build registry script packages for Intune. | Web | No access or data needed
 - Endpoint Toolbelt | https://github.com/soulbit-nl/endpoint-toolbelt | Lets staff fix common app install and Windows problems on Intune devices themselves. | Desktop app | Install or run it
+- Enrollment Bundle Studio | https://github.com/CMYK4NO/Enrollment-Bundle-Intune | Design a macOS enrolment screen and package it for Intune. | Desktop app | Install or run it
 - EPMRuleCreator | https://zerotruststories.com/epm-rule-creator/ | Create Endpoint Privilege Management rules from a file. | Desktop app | Install or run it | Can change your tenant
 - Evergreen | https://github.com/EUCPilots/evergreen-module | Look up the latest version and download link for common Windows apps. | PowerShell | Install or run it
 - Feature Update Controller | https://github.com/MSEndpointMgr/FeatureUpdateController | Control and customise Windows upgrades on Intune devices. | PowerShell | Install or run it
 - FixMyADMX | https://github.com/MHimken/FixMyADMX | Fix policy template files so Intune accepts them. | PowerShell | Install or run it
 - Foundry OSD | https://github.com/foundry-osd/foundry | Build USB, ISO or network boot media that installs Windows 11, with a guided screen for technicians. | Desktop app | Install or run it
 - Get-WindowsAutopilotInfo Community | https://github.com/andrew-s-taylor/WindowsAutopilotInfo | Collect Autopilot hardware hashes and import devices. | PowerShell | Install or run it | Can change your tenant
+- GetIntuneAssignments | https://github.com/sibranda/GetIntuneAssignments | See what is assigned to whom in Intune. | Desktop app | Install or run it
 - Graph X-Ray | https://graphxray.merill.net/ | Shows the Graph calls behind what you do in the admin portals. | Browser extension | Install or run it
 - graph2otel | https://github.com/rknightion/graph2otel | Send Microsoft 365 metrics and logs to your monitoring system. | Command line | Install or run it
 - Greybeard | https://github.com/OpenAdminOS/greybeard | Skills that give your AI assistant Microsoft 365, Intune and Entra admin knowledge. | AI agent tool | Install or run it
@@ -67,12 +71,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune Debug Toolkit | https://msendpointmgr.com/intune-debug-toolkit/ | Troubleshoot devices managed by Intune. | Desktop app | Install or run it
 - Intune Deployer | https://jordythery.be/intune-deployer.html | Send Mac and iPhone settings to Intune from files, on a Mac. | Desktop app | Install or run it | Can change your tenant
 - Intune Device Details GUI | https://github.com/petripaavola/IntuneDeviceDetailsGUI | See everything assigned to an Intune device, and why, in one report. | PowerShell | Install or run it
+- Intune Device Migration | https://github.com/stevecapacity/intunemigration-v9 | Move Windows devices from one Intune tenant to another. | PowerShell | Install or run it | Can change your tenant
 - Intune Device Troubleshooter | https://github.com/JayRHa/intune-device-troubleshooter | Diagnose problems on an Intune device from one window. | PowerShell | Install or run it | Can change your tenant
 - Intune Device Workbench | https://github.com/tomkimberlin/intune-device-workbench | Get LAPS passwords and support Intune devices from one window. | PowerShell | Install or run it | Can change your tenant
 - Intune Documentation | https://intunedocumentation.com/ | Generate PDF or Word documentation of your Intune tenant. | Web | Needs a sign-in | Free tier: Web version is free; desktop plans are paid
 - Intune Drive Mapping Generator | https://intunedrivemapping.azurewebsites.net/ | Turn drive mapping Group Policy into a PowerShell script for Intune. | Web | Paste or type: not tested
 - Intune dsregcmd Analyzer | https://www.intunediag.com/ | Paste dsregcmd output to diagnose device registration. | Web | Paste or type: nothing sent in our test
 - Intune EAM App Catalog | https://eam.drung.dev/ | Search the Enterprise App Management catalog. | Web | No access or data needed
+- Intune Enhancer | https://chromewebstore.google.com/detail/geifmacoimaenjdednhfiegamkjkgjjm | See primary users, group sizes and install status in the Intune admin center, and find duplicate or unused policies. | Browser extension | Install or run it
 - Intune Firewall Migration | https://github.com/ennnbeee/IntuneFirewallMigration | Move Windows firewall rules from Group Policy to Intune. | PowerShell | Install or run it | Can change your tenant
 - Intune Guardian | https://intuneguardian.com/ | Browse audit events and admin changes. | Web | Needs a sign-in
 - Intune Housekeeper | https://github.com/kbentis/IntuneHousekeeper | Read-only check that lists Intune policies, apps and devices worth cleaning up. | PowerShell | Install or run it
@@ -99,6 +105,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune-App-Sandbox | https://github.com/UniverseCitiz3n/Intune-App-Sandbox | Test app installers in Windows Sandbox. | PowerShell | Install or run it
 - intune-uploader | https://github.com/almenscorner/intune-uploader | Automate uploading Mac apps to Intune. | Command line | Install or run it | Can change your tenant
 - IntuneAccess | https://controlaltdeletetechbits.co.uk/ | Query who has what access in Intune, read only. | PowerShell | Install or run it
+- IntunEAM Live | https://github.com/app2pack/IntunEAM-Live | See which apps are in the Intune Enterprise App Catalog. | Web | Install or run it
 - IntuneAppBuilder | https://github.com/simeoncloud/IntuneAppBuilder | Package Windows apps for Intune on Windows, Linux or macOS. | Command line | Install or run it | Can change your tenant
 - IntuneAppDoc | https://intuneappdoc.com | Document Win32 app packages from their files. | Web | Paste or type: not tested
 - IntuneBrew | https://www.intunebrew.com/ | Deploy macOS apps to Intune. | Web | Needs a sign-in | Can change your tenant
@@ -161,6 +168,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - NukeTune | https://www.nuketune.com/ | Bulk-delete objects from an Intune tenant. | Web | Needs a sign-in | Can change your tenant
 - OpenAdminOS | https://openadminos.com/ | AI agents for Microsoft 365 admin work that run on your own computer. | AI agent tool | Install or run it | Can change your tenant
 - OpenIntuneBaseline | https://openintunebaseline.com | A community security baseline for Intune, with a deploy option. | Web | No access or data needed | Can change your tenant
+- Package & Push | https://github.com/pathaksomesh06/Package-and-Push | Build macOS packages from Homebrew and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
 - Packman | https://rsx7dev.github.io/Packman/ | Package apps with PSAppDeployToolkit and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
 - Portra | https://github.com/DimaVasilenko-Intune/Portra | Open each customer's admin portals in its own separate browser session. | Desktop app | Install or run it
 - Printune | https://github.com/devinmcelheran/Printune | Package printers and printer drivers for Intune. | Command line | Install or run it
@@ -192,6 +200,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Toast Notification Script | https://github.com/imabdk/Toast-Notification-Script | Show notifications to users with Intune Remediations. | PowerShell | Install or run it
 - TrayLight | https://headsinthecloud.blog/ | A tray app showing device details to users and support. | Desktop app | Install or run it
 - TsGui | https://github.com/MikePohatu/TsGui | Add custom question screens to Configuration Manager task sequences. | Desktop app | Install or run it
+- Update-IntuneAssignment | https://github.com/powerstacks-corp/Update-IntuneAssignments | Add or remove Intune assignments and scope tags in bulk. | PowerShell | Install or run it | Can change your tenant
 - VcRedist | https://vcredist.com/ | Download, install and deploy the Visual C++ runtimes. | PowerShell | Install or run it
 - Where Them Logs | https://wherethemlogs.app/ | Find where applications keep their log files. | Web | No access or data needed
 - WhoGetsIt | https://whogetsit.app/ | Model who gets an Intune policy or app, using made-up names. | Web | No access or data needed

@@ -1,6 +1,6 @@
 # Teams tools
 
-26 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+28 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -28,5 +28,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Teams for Linux (Rust) | https://github.com/gutopardini/teams-linux-rs | Use Teams on Linux with an unofficial native app. | Desktop app | Install or run it | Can change your tenant
 - Teams MCP | https://github.com/floriscornel/teams-mcp | Search and send Teams chats from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Teams MCP server | https://github.com/m0nkmaster/msteams-mcp | Let an AI assistant search and read Teams messages. | AI agent tool | Install or run it | Can change your tenant
+- Teams Phone Number Management | https://github.com/jklotzsche-msft/TeamsPhoneNumberManagement | Manage which phone numbers are given to Teams users. | PowerShell | Install or run it | Can change your tenant
 - Teams Policy Export | https://github.com/disintegr8te/teams-policy-export | Export and document every Teams policy. | PowerShell | Install or run it
+- Teams User Number Assigner | https://github.com/erik365online/MicrosoftTeamsUserNumberAssigner | Give Teams users a phone number for Direct Routing. | PowerShell | Install or run it | Can change your tenant
 - UcLobbyTeams | https://www.powershellgallery.com/packages/UcLobbyTeams | Check Teams versions, phones and call settings. | PowerShell | Install or run it

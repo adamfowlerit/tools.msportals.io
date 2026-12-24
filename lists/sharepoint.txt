@@ -1,6 +1,6 @@
 # SharePoint tools
 
-41 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+43 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -29,6 +29,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SharePoint Embedded for VS Code | https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension | Create and manage SharePoint Embedded apps in VS Code. | Editor extension | Install or run it | Can change your tenant
 - SharePoint Embedded MCP Server | https://github.com/microsoft/SharePoint-Embedded-MCP-Server | Let an AI assistant set up and manage SharePoint Embedded. | AI agent tool | Install or run it | Can change your tenant
 - SharePoint Framework Toolkit | https://github.com/pnp/vscode-viva | Create, upgrade and manage SharePoint Framework projects in VS Code. | Editor extension | Install or run it
+- SharePoint List & Permissions Toolkit | https://chromewebstore.google.com/detail/ijjpddppdpmoadhijcggaaahjkknimnj | Manage SharePoint lists and permissions from your browser. | Browser extension | Install or run it | Can change your tenant
 - SharePoint Migration Tool | https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool | Move SharePoint Server sites and file shares to Microsoft 365. | Desktop app | Install or run it | Can change your tenant
 - SharePoint Online Management Shell | https://learn.microsoft.com/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online | Manage SharePoint sites and users from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - SharePoint Page Modernization Agent | https://github.com/pnp/SharePointPageModernizationAgent | Move classic SharePoint pages to modern ones with AI help. | AI agent tool | Install or run it | Can change your tenant
@@ -43,5 +44,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - sppurge | https://github.com/koltyakov/sppurge | Delete files from SharePoint in bulk. | Command line | Install or run it | Can change your tenant
 - SPStorageTree | https://github.com/gvijaikumar9/SPStorageTree | See where SharePoint storage goes as a treemap. | PowerShell | Needs a sign-in
 - Storage Cost Calculator | https://sharepointsmartsolutions.com/sharepoint-storage-cost-calculator | Estimate SharePoint storage quota and overage cost. | Web | No access or data needed
+- Syskit Site Evaluation | https://chromewebstore.google.com/detail/cdkmkfgaaealpbiooonjbpackkmpolkh | Find anonymous links, outside access and too many permissions on a SharePoint site. | Browser extension | Install or run it
 - Universal HTML Viewer | https://github.com/EvotecIT/UltimateHtmlViewer | Show HTML dashboards and reports on SharePoint pages. | Web | Install or run it
 - Version History Calculator | https://sharepointsmartsolutions.com/sharepoint-version-history-storage-calculator | Estimate the storage used by file versions. | Web | No access or data needed
