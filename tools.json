@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 1909,
+"count": 1910,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -13879,6 +13879,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/MG-Cloudflow/Intune-Toolkit"
+},
+{
+"name": "Intune Troubleshooter",
+"url": "https://www.intunetroubleshooter.com/",
+"description": "Turn an Intune diagnostic package into a report showing what failed on the device, and why.",
+"products": [
+"Intune",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Maurice Daly"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/maurice-daly/IntuneTroubleshooter"
 },
 {
 "name": "Intune USB Creator",

@@ -1,17 +1,17 @@
 # Community tools for Microsoft admins
 
-> 1909 free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
+> 1910 free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
 
 Use it to find a free tool for a Microsoft admin job. Each entry says what the tool does and what access it needs. The lists are rebuilt whenever the site changes. The full lists are large, so start with one product if you can.
 
 ## Tools by product
 
-- [Windows](https://tools.msportals.io/lists/windows.txt): 673 tools
-- [PowerShell](https://tools.msportals.io/lists/powershell.txt): 446 tools
+- [Windows](https://tools.msportals.io/lists/windows.txt): 674 tools
+- [PowerShell](https://tools.msportals.io/lists/powershell.txt): 447 tools
 - [Azure](https://tools.msportals.io/lists/azure.txt): 361 tools
 - [Security](https://tools.msportals.io/lists/security.txt): 250 tools
 - [Microsoft 365](https://tools.msportals.io/lists/microsoft-365.txt): 240 tools
-- [Intune](https://tools.msportals.io/lists/intune.txt): 185 tools
+- [Intune](https://tools.msportals.io/lists/intune.txt): 186 tools
 - [Entra](https://tools.msportals.io/lists/entra.txt): 162 tools
 - [Copilot and AI](https://tools.msportals.io/lists/copilot-and-ai.txt): 150 tools
 - [SQL Server](https://tools.msportals.io/lists/sql-server.txt): 118 tools

@@ -1,6 +1,6 @@
 # Intune tools
 
-185 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+186 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -88,6 +88,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune Server Readiness | https://github.com/SimoneTermine/IntuneServerReadiness | Check if a tenant is ready to manage Windows Server with Intune. | PowerShell | Install or run it
 - Intune Settings Catalog Viewer | https://intunesettings.app/ | Browse Intune Settings Catalog definitions without tenant access. | Web | No access or data needed
 - Intune Toolkit | https://github.com/MG-Cloudflow/Intune-Toolkit | Manage Intune policies from a graphical tool. | Desktop app | Install or run it | Can change your tenant
+- Intune Troubleshooter | https://www.intunetroubleshooter.com/ | Turn an Intune diagnostic package into a report showing what failed on the device, and why. | PowerShell | Install or run it
 - Intune USB Creator | https://github.com/SuperDOS/Intune-USB-Creator | Make a USB drive that installs Windows and enrols the device in Intune. | PowerShell | Install or run it | Can change your tenant
 - Intune-App-Sandbox | https://github.com/UniverseCitiz3n/Intune-App-Sandbox | Test app installers in Windows Sandbox. | PowerShell | Install or run it
 - intune-uploader | https://github.com/almenscorner/intune-uploader | Automate uploading Mac apps to Intune. | Command line | Install or run it | Can change your tenant

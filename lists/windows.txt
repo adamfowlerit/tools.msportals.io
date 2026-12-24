@@ -1,6 +1,6 @@
 # Windows tools
 
-673 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+674 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -240,6 +240,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune Patching and Compliance Dashboard | https://greebo-labs.github.io/intune-patching-os-compliance-dashboard/ | Patch compliance and Windows lifecycle reporting. | Web | Paste or type: not tested
 - Intune Registry Builder | https://headsinthecloud.blog/intuneregistrybuilder/ | Build PowerShell scripts for Windows registry changes. | Web | Paste or type: not tested
 - Intune Server Readiness | https://github.com/SimoneTermine/IntuneServerReadiness | Check if a tenant is ready to manage Windows Server with Intune. | PowerShell | Install or run it
+- Intune Troubleshooter | https://www.intunetroubleshooter.com/ | Turn an Intune diagnostic package into a report showing what failed on the device, and why. | PowerShell | Install or run it
 - Intune USB Creator | https://github.com/SuperDOS/Intune-USB-Creator | Make a USB drive that installs Windows and enrols the device in Intune. | PowerShell | Install or run it | Can change your tenant
 - Intune-App-Sandbox | https://github.com/UniverseCitiz3n/Intune-App-Sandbox | Test app installers in Windows Sandbox. | PowerShell | Install or run it
 - IntuneDebug | https://github.com/jonasatgit/IntuneDebug | Report on the management policies applied to a device. | PowerShell | Install or run it
