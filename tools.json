@@ -13260,8 +13260,8 @@
 },
 {
 "name": "Intune Assistant",
-"url": "https://intuneassistant.cloud/",
-"description": "Review and manage Intune assignments across tenants.",
+"url": "https://community.intuneassistant.cloud/",
+"description": "See Intune assignments, policies and devices, and download a backup of your Intune configuration.",
 "products": [
 "Intune"
 ],
@@ -13272,7 +13272,8 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Asks you to connect your tenant and grant permissions.",
+"freeTier": "The community edition is free. Restoring a backup needs an add-on module in the main edition",
+"notes": "Read only. An administrator approves access to your tenant once.",
 "sourceCode": "https://github.com/srozemuller/IntuneAssistant"
 },
 {

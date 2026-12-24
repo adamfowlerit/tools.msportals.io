@@ -788,7 +788,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune App Wrapping Tool for iOS | https://github.com/microsoftconnect/intune-app-wrapping-tool-ios | Add Intune app protection to in-house iOS apps without changing their code. | Command line | Install or run it
 - Intune Assignment Checker | https://www.intuneassignments.com/ | Find which Intune policies and apps apply to a user, group or device. | PowerShell | Install or run it
 - Intune Assignment Checker MCP | https://github.com/ugurkocde/IntuneAssignmentChecker-MCP | Ask an AI assistant who an Intune policy applies to. | AI agent tool | Install or run it
-- Intune Assistant | https://intuneassistant.cloud/ | Review and manage Intune assignments across tenants. | Web | Needs a sign-in
+- Intune Assistant | https://community.intuneassistant.cloud/ | See Intune assignments, policies and devices, and download a backup of your Intune configuration. | Web | Needs a sign-in | Free tier: The community edition is free. Restoring a backup needs an add-on module in the main edition
 - Intune Backup and Restore | https://github.com/jseerden/IntuneBackupAndRestore | Back up Intune settings and restore them, even to another tenant. | PowerShell | Install or run it | Can change your tenant
 - Intune Bulk App Assignment Tool | https://github.com/TheJamberry/Intune-Bulk-App-Assignment-Tool | Assign many Intune apps to groups at once. | PowerShell | Install or run it | Can change your tenant
 - Intune change tracking | https://github.com/pl4nty/intune-change-tracking | Follow changes to Intune's settings with a feed or on GitHub. | Web | No access or data needed
