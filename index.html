@@ -6,7 +6,7 @@
 <meta name="msvalidate.01" content="8998A20411C8467E85D2E8AB8C6B164E">
 <title>Community Tools for Microsoft admins - tools.msportals.io</title>
 <meta name="description" content="Free tools for Microsoft admins, from the community and from Microsoft, with labels showing what access each one wants.">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <link rel="describedby" type="text/plain" href="/llms.txt" title="Tool lists for AI apps">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L7S9SLHDE4"></script>
@@ -24,8 +24,8 @@
   <nav><a href="./" aria-current="page">Tools</a> <a href="faq.html">FAQ</a> <a href="https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=suggest-tool.yml">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a></nav>
 </div></header>
 <div class="wrap">
-  <div class="banner"><b>Before you use one:</b> access labels come from each site's public pages and code. Nobody has signed in to these tools to confirm them, so check what a tool asks for before you approve it. Some tools can change or delete things in your tenant. "Nothing sent in our test" means one run with made-up data showed nothing leaving the browser. It is not a guarantee, so do not paste real secrets.</div>
-  <input type="search" id="q" placeholder="Search tools..." aria-label="Search tools">
+  <div class="banner"><b>Before you use one:</b> check what it asks for before you approve it, and don't paste real secrets. Our labels come from public pages and code, not from signing in. <a href="faq.html#labels">What the labels mean</a></div>
+  <div class="searchbar"><input type="search" id="q" placeholder="Search tools..." aria-label="Search tools"></div>
   <div class="chips" id="tags" role="group" aria-label="Product"></div>
   <div class="selects">
     <label>Type <select id="type"></select></label>
@@ -76,11 +76,18 @@ options("price", "Any price", [["free", "No paid tier seen", count(t => !t.f)], 
 
 // Wait for a pause in typing, because every search redraws the whole list
 let typing;
-search.oninput = () => { clearTimeout(typing); typing = setTimeout(() => { state.q = search.value.toLowerCase(); render(); }, 150); };
+// The search box stays in view, so a search from further down goes back up to the first match
+const searchbar = document.querySelector(".searchbar"), result = document.querySelector(".result");
+function toResults() {
+  const gap = result.getBoundingClientRect().top - searchbar.offsetHeight;
+  if (gap < 0) window.scrollBy(0, gap);
+}
+search.oninput = () => { clearTimeout(typing); typing = setTimeout(() => { state.q = search.value.toLowerCase(); render(); toResults(); }, 150); };
 clear.onclick = () => {
   clearTimeout(typing);
   for (const key in state) state[key] = "";
   picked.clear();
+  document.getElementById("tags").scrollLeft = 0;
   search.value = "";
   render();
   search.focus();
@@ -116,7 +123,7 @@ function render() {
   });
   selects.forEach(s => { s.value = state[s.id]; s.classList.toggle("on", Boolean(s.value)); });
   clear.hidden = !picked.size && !Object.values(state).some(Boolean);
-  document.getElementById("count").textContent = `${shown.length} of ${tools.length} tools` + (picked.size > 1 ? ` (in ${[...picked].join(" and ")})` : "");
+  document.getElementById("count").textContent = `${shown.length} of ${tools.length} tools` + (picked.size ? ` (in ${[...picked].join(" and ")})` : "");
   document.getElementById("list").replaceChildren(...shown.map(t => {
     const card = el("div", "card");
     const h = el("h2"), a = el("a", "", t.n);
@@ -129,10 +136,14 @@ function render() {
       if (!url) { by.append(name); return; }
       const c = el("a", "", name); c.href = url; c.target = "_blank"; c.rel = "noopener noreferrer"; by.append(c);
     });
-    card.append(h, by, el("div", "host", new URL(t.u).hostname.replace(/^www\./, "")), el("p", "", t.d), ...(t.i ? [bundle(t.i, words)] : []), el("span", "access a-" + t.a, ACCESS[t.a]), el("span", "tag", t.k));
-    if (t.m) card.append(el("span", "tag", "Made by Microsoft"));
-    if (t.f) card.append(el("span", "flag", "Free tier"), el("span", "basis", t.f));
-    if (t.w) card.append(el("span", "flag", "Can write to your tenant"));
+    card.append(h, by, el("div", "host", new URL(t.u).hostname.replace(/^www\./, "")), el("p", "", t.d), ...(t.i ? [bundle(t.i, words)] : []));
+    const labels = el("div", "labels");
+    if (t.w) labels.append(el("span", "writes", "Can write to your tenant"));
+    labels.append(el("span", "access a-" + t.a, ACCESS[t.a]), el("span", "tag", t.k));
+    if (t.m) labels.append(el("span", "tag", "Made by Microsoft"));
+    if (t.f) labels.append(el("span", "flag", "Free tier"));
+    card.append(labels);
+    if (t.f) card.append(el("span", "basis", t.f));
     if (t.x) card.append(el("span", "basis", t.x));
     if (t.tx) card.append(el("span", "basis", t.tx));
     if (t.b) card.append(el("span", "basis", "Evidence: " + t.b.toLowerCase()));

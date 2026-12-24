@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAQ - tools.msportals.io</title>
 <meta name="description" content="What a tool needs to be listed on tools.msportals.io, what the labels mean, and how to suggest a tool or question a listing.">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <link rel="describedby" type="text/plain" href="/llms.txt" title="Tool lists for AI apps">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L7S9SLHDE4"></script>
@@ -37,11 +37,28 @@
     <li><b>It says what it does</b>, so people can decide whether to trust it.</li>
   </ul>
 
+  <h2 id="github">What about tools on GitHub?</h2>
+  <p>As well as the points above, a project needs 25 stars or more. One with fewer can still be listed if all of these are true:</p>
+  <ul>
+    <li>It was updated in the last year, or its owner has archived it on purpose rather than abandoned it.</li>
+    <li>Its licence allows use at work.</li>
+    <li>Its README explains what it does.</li>
+  </ul>
+
+  <h2 id="websites">What about tools that are websites?</h2>
+  <ul>
+    <li><b>It does a real job for a Microsoft admin.</b> Games, timers and general utilities aren't listed.</li>
+    <li><b>It does something.</b> You give it input, or it shows live or searchable information. Fixed checklists and articles aren't listed.</li>
+    <li><b>It's current.</b> It was updated in the last year, or it does one finished job and still works.</li>
+    <li><b>It says where your data goes</b>, if you paste in anything about your tenant.</li>
+    <li><b>It says who makes it.</b> We look for a named person or company, and not having one counts against it.</li>
+  </ul>
+
   <h2>Are PowerShell scripts listed?</h2>
-  <p>Modules and toolkits are, if they're looked after: published somewhere people can get them, documented, and updated within the last year. One-off scripts and snippets from blog posts aren't, however handy they are, because there are thousands of them and nobody is keeping most of them working.</p>
+  <p>Modules and toolkits are, if they're looked after: published somewhere people can get them, documented, and meeting the <a href="#github">GitHub rules</a> if that's where they live. One-off scripts and snippets from blog posts aren't, however handy they are, because there are thousands of them and nobody is keeping most of them working.</p>
 
   <h2>What about a site or download with lots of tools in it?</h2>
-  <p>It gets one entry, and its card names every tool inside. Search looks at those names too, so searching for "Autoruns" finds Sysinternals Suite.</p>
+  <p>It gets one entry, and its card names the tools inside that suit Microsoft admins. Search looks at those names too, so searching for "Autoruns" finds Sysinternals Suite.</p>
 
   <h2>What isn't listed?</h2>
   <ul>
@@ -61,10 +78,10 @@
   <h2>It's my tool. Can I have it changed or removed?</h2>
   <p>Yes. Use the <a href="https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=query-listing.yml">listing form</a> and say what you'd like changed.</p>
 
-  <h2>What do the access labels mean?</h2>
+  <h2 id="labels">What do the access labels mean?</h2>
   <ul>
     <li><b>No access or data needed:</b> you can use it without giving it anything.</li>
-    <li><b>Paste or type:</b> you put your own data in. The rest of the label says where we saw that data go, or that we haven't tested it.</li>
+    <li><b>Paste or type:</b> you put your own data in. The rest of the label says where we saw that data go, or that we haven't tested it. "Nothing sent in our test" means one run with made-up data showed nothing leaving the browser. That isn't a guarantee, so don't paste real secrets.</li>
     <li><b>Sign-in optional</b> or <b>Needs a sign-in:</b> some or all of it needs an account. Check which permissions it asks for before you approve them.</li>
     <li><b>Install or run it:</b> it runs on your own computer or server.</li>
     <li><b>Can write to your tenant:</b> it can change or delete things, going by its documentation. A tool without this label isn't guaranteed to be read-only.</li>
