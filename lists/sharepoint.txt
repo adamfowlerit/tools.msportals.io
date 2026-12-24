@@ -1,6 +1,6 @@
 # SharePoint tools
 
-39 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+40 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -26,6 +26,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PnP PowerShell for VS Code | https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-extension | Search PnP PowerShell commands, help and sample scripts. | Editor extension | Install or run it
 - PnP PowerShell MCP Server | https://github.com/pnp/pnp-powershell-mcp-server | Let AI assistants write and run PnP PowerShell commands. | AI agent tool | Install or run it | Can change your tenant
 - SharePoint Embedded for VS Code | https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension | Create and manage SharePoint Embedded apps in VS Code. | Editor extension | Install or run it | Can change your tenant
+- SharePoint Embedded MCP Server | https://github.com/microsoft/SharePoint-Embedded-MCP-Server | Let an AI assistant set up and manage SharePoint Embedded. | AI agent tool | Install or run it | Can change your tenant
 - SharePoint Framework Toolkit | https://github.com/pnp/vscode-viva | Create, upgrade and manage SharePoint Framework projects in VS Code. | Editor extension | Install or run it
 - SharePoint Migration Tool | https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool | Move SharePoint Server sites and file shares to Microsoft 365. | Desktop app | Install or run it | Can change your tenant
 - SharePoint Online Management Shell | https://learn.microsoft.com/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online | Manage SharePoint sites and users from PowerShell. | PowerShell | Install or run it | Can change your tenant

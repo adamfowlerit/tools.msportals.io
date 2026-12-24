@@ -1,11 +1,12 @@
 # Training tools
 
-6 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+7 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - AuthFlowMap | https://jinssi.github.io/AuthFlowMap/ | Step through how OAuth, Conditional Access and agent sign-ins work. | Web | No access or data needed
 - Microsoft Docs X-Ray | https://microsoftx.com/ | See what changed on a Microsoft Learn page. | Web | No access or data needed
+- Microsoft Learn MCP Server | https://learn.microsoft.com/en-us/training/support/mcp | Let an AI assistant search and read Microsoft's official documentation. | AI agent tool | No access or data needed
 - PSKoans | https://github.com/PowerShellOrg/PSKoans | Learn PowerShell by fixing small tests. | PowerShell | Install or run it
 - Refined Microsoft Learn | https://github.com/merill/refined-microsoft-learn | Removes distractions from Microsoft Learn pages. | Browser extension | Install or run it
 - SQLBI Whiteboard | https://whiteboard.sqlbi.com/ | Whiteboard for teaching DAX, SQL and data modelling. | Desktop app | Install or run it

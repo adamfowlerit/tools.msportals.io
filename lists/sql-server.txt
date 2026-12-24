@@ -1,6 +1,6 @@
 # SQL Server tools
 
-118 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+120 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -37,6 +37,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - EFCore.Visualizer | https://github.com/Giorgi/EFCore.Visualizer | See how Entity Framework queries will run. | Editor extension | Install or run it
 - ExpressProfiler | https://github.com/OleksiiKovalov/expressprofiler | A small, simple replacement for SQL Server Profiler. | Desktop app | Install or run it
 - Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
+- Fabric Data Warehouse MCP Server | https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server | Let an AI assistant run T-SQL against a Fabric warehouse. | AI agent tool | Needs a sign-in | Can change your tenant
 - Harlequin | https://github.com/tconbeer/harlequin | Write and run SQL in a terminal. | Command line | Install or run it
 - HeidiSQL | https://github.com/HeidiSQL/HeidiSQL | Manage SQL Server and other databases with a light app. | Desktop app | Install or run it
 - IDERA free tools | https://www.idera.com/productssolutions/freetools/ | Small tools for checking, tuning and searching SQL Server. | Desktop app | Install or run it | Includes: PowerShell Scripts for SQL Server, Rapid Database Extractor, SQL Check, SQL Column Search, SQL Data Profiler, SQL Fragmentation Analyzer, SQL Permissions Extractor, SQL Powershell Plus, SQL Query Generator, SQL Query Optimizer, SQL Query Store Optimizer, SQL Schema Generator
@@ -72,6 +73,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Index Manager | https://github.com/sergiisyrovatchenko/SQLIndexManager | Find and fix fragmented indexes in SQL Server and Azure SQL. | Desktop app | Install or run it
 - SQL Log Shipping Service | https://github.com/trimble-oss/sql-log-shipping-service | Restore SQL Server log backups automatically. | Desktop app | Install or run it
 - SQL LogScout | https://github.com/microsoft/SQL_LogScout | Collect the right logs when SQL Server misbehaves. | PowerShell | Install or run it
+- SQL MCP Server | https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/overview | Give an AI assistant controlled access to a SQL database. | AI agent tool | Install or run it
 - SQL Nexus | https://github.com/microsoft/SqlNexus | Analyse SQL Server performance data to find the cause of slowness. | Desktop app | Install or run it
 - SQL Project Power Tools | https://github.com/ErikEJ/SqlProjectPowerTools | Add helpful features to SQL database projects in Visual Studio. | Editor extension | Install or run it
 - SQL Prompt for VS Code | https://marketplace.visualstudio.com/items?itemName=borile91.vscode-sqlprompt | T-SQL completion based on your database's own tables. | Editor extension | Install or run it

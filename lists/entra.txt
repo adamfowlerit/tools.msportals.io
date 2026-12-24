@@ -1,6 +1,6 @@
 # Entra tools
 
-162 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+163 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -123,6 +123,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Entra PowerShell | https://github.com/microsoftgraph/entra-powershell | Microsoft's PowerShell module for managing Entra ID. | PowerShell | Install or run it | Can change your tenant
 - Microsoft first-party app names | https://aka.ms/AppNames | A daily updated list of Microsoft app names and IDs. | Web | No access or data needed
 - Microsoft Graph PowerShell | https://learn.microsoft.com/en-us/powershell/microsoftgraph/installation | Manage Microsoft 365 and Entra through Microsoft Graph. | PowerShell | Install or run it | Can change your tenant
+- Microsoft MCP Server for IT Admins | https://learn.microsoft.com/en-us/graph/mcp-server/overview | Let an AI assistant read and manage Entra, and read Intune data. | AI agent tool | Needs a sign-in | Can change your tenant
 - Microsoft USER | https://github.com/darrenjrobinson/Microsoft-User-Security-Evaluation-Reporter | Report on how well protected each Entra user is. | Web | Install or run it
 - Microsoft-Analyzer-Suite | https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite | Analyse Microsoft 365 and Entra ID logs collected with Microsoft-Extractor-Suite. | PowerShell | Install or run it
 - Monkey365 | https://github.com/silverhack/monkey365 | Security assessment of Microsoft 365, Azure and Entra ID with a report of findings. | PowerShell | Install or run it

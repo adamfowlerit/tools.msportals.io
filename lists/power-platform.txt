@@ -1,6 +1,6 @@
 # Power Platform tools
 
-85 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+86 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -13,6 +13,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Copilot Studio Agent Analyser | https://github.com/Roelzz/mcs-agent-analyser | See what a Copilot Studio agent did from its export or transcript. | Web | Install or run it
 - Copilot Studio for VS Code | https://github.com/microsoft/vscode-copilotstudio | Edit Copilot Studio agents in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Copilot Studio MCP | https://marketplace.visualstudio.com/items?itemName=GijsTromp.copilot-studio-mcp | Build Copilot Studio agents from files with an AI assistant. | Editor extension | Install or run it | Can change your tenant
+- Copilot Studio MCP Server | https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp | Let an AI assistant build, test and publish Copilot Studio agents. | AI agent tool | Install or run it | Can change your tenant
 - Copilot Studio Skills | https://marketplace.visualstudio.com/items?itemName=coatsy.copilot-studio-skills | Write and test Copilot Studio agents with GitHub Copilot. | Editor extension | Install or run it | Can change your tenant
 - D365 Environment Comparison | https://github.com/abhishek-t-67/D365EnvironmentComparison | Compare two Dataverse environments in XrmToolBox. | Desktop app | Needs a sign-in
 - D365 Publisher | https://marketplace.visualstudio.com/items?itemName=TomaszPychynski.D365Publisher64 | Publish Dynamics 365 web resources and plugins from Visual Studio. | Editor extension | Install or run it | Can change your tenant

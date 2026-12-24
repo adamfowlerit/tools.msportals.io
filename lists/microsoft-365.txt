@@ -1,6 +1,6 @@
 # Microsoft 365 tools
 
-199 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+202 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -127,8 +127,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Graph MCP | https://github.com/nitin27may/ms-graph-mcp | Let an AI assistant use your mail, calendar, Teams and files. | AI agent tool | Install or run it | Can change your tenant
 - Microsoft Graph PowerShell | https://learn.microsoft.com/en-us/powershell/microsoftgraph/installation | Manage Microsoft 365 and Entra through Microsoft Graph. | PowerShell | Install or run it | Can change your tenant
 - Microsoft IP lists | https://github.com/natecohen/microsoft-ips | Microsoft's IP ranges and service domains as plain text for firewalls. | Web | No access or data needed
+- Microsoft Learn MCP Server | https://learn.microsoft.com/en-us/training/support/mcp | Let an AI assistant search and read Microsoft's official documentation. | AI agent tool | No access or data needed
 - Microsoft Mac Downloads | https://mofa.cocolabs.dev | Microsoft app downloads and update information for Mac. | Web | No access or data needed
 - Microsoft Preview Radar | https://microsoftpreviewradar.promethean.academy | Track previews, releases and retirements. | Web | No access or data needed
+- Microsoft Release Communications MCP Server | https://learn.microsoft.com/en-us/microsoft-365/change-management/mrc-mcp | Ask an AI assistant about the Microsoft 365 roadmap and Azure updates. | AI agent tool | No access or data needed
 - Microsoft To Do MCP | https://github.com/jordanburke/microsoft-todo-mcp-server | Manage Microsoft To Do lists and tasks from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Microsoft-Analyzer-Suite | https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite | Analyse Microsoft 365 and Entra ID logs collected with Microsoft-Extractor-Suite. | PowerShell | Install or run it
 - Microsoft-Extractor-Suite | https://github.com/invictus-ir/Microsoft-Extractor-Suite | Collect evidence from Microsoft 365 and Azure for investigations. | PowerShell | Install or run it
@@ -194,6 +196,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
 - Vex | https://github.com/CodeOne45/vex-tui | View and edit Excel and CSV files in a terminal. | Command line | Install or run it
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
+- Visio Desktop MCP Server | https://github.com/microsoft/Visio-Desktop-MCP-Server | Let an AI assistant create and edit Visio diagrams. | AI agent tool | Install or run it
 - WinApps | https://github.com/winapps-org/winapps | Run Windows apps such as Microsoft Office on a Linux desktop. | Command line | Install or run it
 - WorkbookLens | https://github.com/chenweixin123/workbooklens | Check Excel workbooks for errors and compare versions. | Command line | Install or run it
 - xlDuckDb | https://github.com/RusselWebber/xlDuckDb | Query data in Excel with DuckDB. | Editor extension | Install or run it

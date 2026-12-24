@@ -1,33 +1,33 @@
 # Community tools for Microsoft admins
 
-> 1763 free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
+> 1797 free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
 
 Use it to find a free tool for a Microsoft admin job. Each entry says what the tool does and what access it needs. The lists are rebuilt whenever the site changes. The full lists are large, so start with one product if you can.
 
 ## Tools by product
 
-- [Windows](https://tools.msportals.io/lists/windows.txt): 578 tools
+- [Windows](https://tools.msportals.io/lists/windows.txt): 581 tools
 - [PowerShell](https://tools.msportals.io/lists/powershell.txt): 442 tools
-- [Azure](https://tools.msportals.io/lists/azure.txt): 361 tools
-- [Security](https://tools.msportals.io/lists/security.txt): 249 tools
-- [Microsoft 365](https://tools.msportals.io/lists/microsoft-365.txt): 199 tools
-- [Intune](https://tools.msportals.io/lists/intune.txt): 186 tools
-- [Entra](https://tools.msportals.io/lists/entra.txt): 162 tools
-- [Copilot and AI](https://tools.msportals.io/lists/copilot-and-ai.txt): 145 tools
-- [AI/MCP](https://tools.msportals.io/lists/ai-mcp.txt): 118 tools
-- [SQL Server](https://tools.msportals.io/lists/sql-server.txt): 118 tools
-- [Power BI](https://tools.msportals.io/lists/power-bi.txt): 89 tools
-- [Power Platform](https://tools.msportals.io/lists/power-platform.txt): 85 tools
+- [Azure](https://tools.msportals.io/lists/azure.txt): 374 tools
+- [Security](https://tools.msportals.io/lists/security.txt): 250 tools
+- [Microsoft 365](https://tools.msportals.io/lists/microsoft-365.txt): 202 tools
+- [Intune](https://tools.msportals.io/lists/intune.txt): 187 tools
+- [Copilot and AI](https://tools.msportals.io/lists/copilot-and-ai.txt): 181 tools
+- [Entra](https://tools.msportals.io/lists/entra.txt): 163 tools
+- [AI/MCP](https://tools.msportals.io/lists/ai-mcp.txt): 155 tools
+- [SQL Server](https://tools.msportals.io/lists/sql-server.txt): 120 tools
+- [Power BI](https://tools.msportals.io/lists/power-bi.txt): 97 tools
+- [Power Platform](https://tools.msportals.io/lists/power-platform.txt): 86 tools
 - [Dynamics 365](https://tools.msportals.io/lists/dynamics-365.txt): 73 tools
 - [Exchange](https://tools.msportals.io/lists/exchange.txt): 52 tools
 - [Terraform](https://tools.msportals.io/lists/terraform.txt): 41 tools
-- [SharePoint](https://tools.msportals.io/lists/sharepoint.txt): 39 tools
-- [Defender](https://tools.msportals.io/lists/defender.txt): 37 tools
+- [SharePoint](https://tools.msportals.io/lists/sharepoint.txt): 40 tools
+- [Defender](https://tools.msportals.io/lists/defender.txt): 38 tools
 - [Teams](https://tools.msportals.io/lists/teams.txt): 25 tools
 - [Apple](https://tools.msportals.io/lists/apple.txt): 24 tools
 - [Purview](https://tools.msportals.io/lists/purview.txt): 22 tools
 - [Licensing](https://tools.msportals.io/lists/licensing.txt): 9 tools
-- [Training](https://tools.msportals.io/lists/training.txt): 6 tools
+- [Training](https://tools.msportals.io/lists/training.txt): 7 tools
 
 ## Full list
 

@@ -1,6 +1,6 @@
 # Windows tools
 
-578 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+581 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -475,6 +475,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Winbindex | https://winbindex.m417z.com | Find and download versions of Windows system files. | Web | Access not checked
 - WinBoat | https://github.com/winboat-org/winboat | Run Windows apps on Linux. | Desktop app | Install or run it
 - WinDbg | https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/ | Find out why Windows or a program crashed. | Desktop app | Install or run it
+- WinDbg MCP | https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/windbg-mcp-overview | Let an AI assistant help analyse crash dumps in WinDbg. | AI agent tool | Install or run it
 - windbg-mcp | https://github.com/glslang/windbg-mcp | Debug Windows crashes in WinDbg with an AI assistant. | AI agent tool | Install or run it
 - WinDirStat | https://github.com/windirstat/windirstat | See what is using disk space and find duplicates. | Desktop app | Install or run it
 - Windows 11 Patch Tracker | https://endpointweekly.com/patch-tracker.html | Monthly fixes, known issues and a test checklist. | Web | No access or data needed
@@ -487,6 +488,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Windows Backup Restore Tool | https://github.com/abdullah-erturk/Windows-Backup-Restore-Tool | Back up and restore a Windows installation. | Desktop app | Install or run it
 - Windows Diagnostics Toolkit | https://github.com/0x0bug/windows-diagnostics-toolkit | Create security, speed and crash reports for a PC. | PowerShell | Install or run it
 - Windows Enterprise Defaults | https://stealthpuppy.com/defaults/ | Give new Windows machines sensible business defaults. | PowerShell | Install or run it
+- Windows File Explorer MCP connector | https://learn.microsoft.com/en-us/windows/ai/mcp/file-connector | Let an AI assistant find and work with files on a Windows PC. | AI agent tool | Install or run it
 - Windows Imaging Tools | https://github.com/cloudbase/windows-imaging-tools | Build Windows images for Hyper-V, KVM and VMware. | PowerShell | Install or run it
 - Windows in Docker | https://github.com/dockur/windows | Run Windows inside a Docker container. | Command line | Install or run it
 - Windows ISO Downloader | https://msdl.tech-latest.com/ | Get official Windows ISO files directly from Microsoft's servers. | Web | No access or data needed
@@ -520,6 +522,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - WinGet Installer | https://github.com/osmanonurkoc/WinGet_Installer | Install a list of apps with WinGet from a simple window. | PowerShell | Install or run it
 - WinGet Installer (EXLOUD) | https://github.com/EXLOUD/winget-installer | Install WinGet online or offline. | PowerShell | Install or run it
 - WinGet Manifest Fetcher | https://github.com/jorgeasaurus/WinGet-Manifest-Fetcher | Get WinGet app details and installers without WinGet. | PowerShell | Install or run it
+- WinGet MCP Server | https://learn.microsoft.com/en-us/windows/package-manager/winget/mcp-server | Let an AI assistant find and install Windows apps with WinGet. | AI agent tool | Install or run it
 - WinGet Releaser | https://github.com/vedantmgoyal9/winget-releaser | Publish your app updates to WinGet from GitHub. | Command line | Install or run it
 - Winget Search | https://polargoose.github.io/WingetSearchWebSite/ | Search WinGet apps in your browser. | Web | Access not checked
 - WinGet Store | https://github.com/wherewhere/WinGet-Store | Browse and install WinGet apps in a store-style window. | Desktop app | Install or run it

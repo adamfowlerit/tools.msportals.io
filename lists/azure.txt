@@ -1,6 +1,6 @@
 # Azure tools
 
-361 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+374 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -50,6 +50,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure API Center for VS Code | https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center | Find, register and use APIs from Azure API Center. | Editor extension | Install or run it | Can change your tenant
 - Azure API Management for VS Code | https://github.com/microsoft/vscode-apimanagement | Manage Azure APIs in VS Code. | Editor extension | Install or run it | Can change your tenant
 - Azure API Management Policy Toolkit | https://github.com/Azure/azure-api-management-policy-toolkit | Write and test API Management policies in C#. | Command line | Install or run it
+- Azure API MCP | https://github.com/Azure/azure-api-mcp | Let an AI assistant run Azure CLI commands, with a read-only mode. | AI agent tool | Install or run it | Can change your tenant
 - Azure App Configuration for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=AzureAppConfiguration.azure-app-configuration-task | Load Azure App Configuration settings into a pipeline. | Azure DevOps extension | Install or run it
 - Azure App Insights Explorer | https://marketplace.visualstudio.com/items?itemName=JakubKozera.azure-application-insights-explorer | Browse Application Insights and Log Analytics data. | Editor extension | Install or run it
 - Azure App Service for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice | Deploy and manage web apps on Azure App Service. | Editor extension | Install or run it | Can change your tenant
@@ -116,7 +117,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Local LENS | https://github.com/Azure/AzureLocal-LENS-Workbook | Azure workbook showing the health and updates of Azure Local. | Web | Install or run it
 - Azure Logic Apps for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps | Design, debug and deploy Standard logic apps. | Editor extension | Install or run it | Can change your tenant
 - Azure Machine Learning for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai | Manage Azure Machine Learning resources and jobs. | Editor extension | Install or run it | Can change your tenant
+- Azure Managed Grafana MCP Server | https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-mcp-server | Let an AI assistant query the data behind your Grafana dashboards. | AI agent tool | Needs a sign-in | Can change your tenant
+- Azure MCP Server | https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview | Let an AI assistant work with your Azure services. | AI agent tool | Install or run it | Can change your tenant
 - Azure Monitor Baseline Alerts | https://azure.github.io/azure-monitor-baseline-alerts/ | Find and deploy recommended alerts for Azure services. | Web | Access not checked
+- Azure Monitor dashboards with Grafana MCP Server | https://learn.microsoft.com/en-us/azure/managed-grafana/azure-monitor-dashboards-mcp-server | Let an AI assistant query Azure monitoring and cost data. | AI agent tool | Needs a sign-in | Can change your tenant
 - Azure Naming Tool | https://github.com/Azure/AzureNamingTool | Self-hosted app for setting and checking your Azure naming convention. | Web | Install or run it
 - Azure Periodic Table | https://www.azureperiodictable.com/ | Azure resources laid out as a table, with naming rules and examples. | Web | No access or data needed
 - Azure Pipeline Studio | https://marketplace.visualstudio.com/items?itemName=RenyPaul.azure-pipeline-studio | Format and expand Azure Pipelines YAML files. | Editor extension | Install or run it
@@ -135,6 +139,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Reliability Workbook | https://github.com/Azure/reliability-workbook | See how reliable your Azure resources' settings are. | Web | Install or run it
 - Azure Repos for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-repos | Browse and edit an Azure Repos repository without cloning it. | Editor extension | Install or run it | Can change your tenant
 - Azure Resource Inventory | https://github.com/microsoft/ARI | Export everything in your Azure subscriptions to an Excel report. | PowerShell | Install or run it
+- Azure Resource Manager MCP Server | https://github.com/Azure/Azure-Resource-Manager-MCP | Let an AI assistant query Azure resources and deploy templates. | AI agent tool | Needs a sign-in | Can change your tenant
 - Azure Resources for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups | View and manage Azure resources from the editor. | Editor extension | Install or run it | Can change your tenant
 - Azure Retirements | https://cloudchangelog.com/retirements/azure | Azure retirement dates, with a feed. | Web | No access or data needed
 - Azure Review Checklists | https://github.com/Azure/review-checklists | Checklists for reviewing an Azure design against recommended practice. | Web | Install or run it
@@ -199,6 +204,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Code Search | https://marketplace.visualstudio.com/items?itemName=ms.vss-code-search | Search code across all your Azure DevOps repositories. | Azure DevOps extension | Install or run it
 - Colin's ALM Corner Build & Release Tools | https://marketplace.visualstudio.com/items?itemName=colinsalmcorner.colinsalmcorner-buildtasks | Version, token and coverage tasks for pipelines. | Azure DevOps extension | Install or run it
 - CollectSFData | https://github.com/microsoft/CollectServiceFabricData | Download Service Fabric logs for troubleshooting. | Command line | Install or run it
+- Containerization Assist MCP Server | https://github.com/Azure/containerization-assist | Let an AI assistant put an app in a container and deploy it to AKS. | AI agent tool | Install or run it | Can change your tenant
 - ContentOps | https://github.com/SecM8/ContentOps | Manage Sentinel and Defender detection rules as code. | Command line | Install or run it | Can change your tenant
 - Cosmium | https://github.com/pikami/cosmium | Run a lightweight local copy of Cosmos DB. | Command line | Install or run it
 - CosmosDB PowerShell module | https://github.com/PlagueHO/CosmosDB | Manage Cosmos DB databases and documents from PowerShell. | PowerShell | Install or run it | Can change your tenant
@@ -214,6 +220,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DevOps InControl | https://github.com/Fenetre/devops-incontrol | Track sprints and planning in Azure DevOps. | Web | Install or run it
 - DevOps Metrics | https://github.com/DeveloperMetrics/DevOpsMetrics | Measure delivery speed and reliability from Azure DevOps and GitHub. | Web | Install or run it
 - DocumentDB for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-documentdb | Browse and query Azure DocumentDB and MongoDB databases. | Editor extension | Install or run it | Can change your tenant
+- DocumentDB MCP Server | https://github.com/microsoft/documentdb-mcp | Let an AI assistant work with Azure DocumentDB databases. | AI agent tool | Install or run it | Can change your tenant
 - DPI | https://github.com/devlead/DPI | List a project's dependencies and send them to Azure Monitor. | Command line | Install or run it | Can change your tenant
 - Durable Functions Monitor | https://github.com/microsoft/DurableFunctionsMonitor | Watch and debug Azure Durable Functions. | Web | Install or run it | Can change your tenant
 - Dynamics 365 Finance and Operations Tools | https://marketplace.visualstudio.com/items?itemName=Dyn365FinOps.dynamics365-finops-tools | Build and deploy Finance and Operations packages from pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
@@ -228,6 +235,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - FinOps toolkit | https://microsoft.github.io/finops-toolkit/ | Reports, workbooks and automation for understanding and cutting Azure costs. | PowerShell | Install or run it
 - Floci AZ | https://floci.io/floci-az/ | Run a local stand-in for Azure services to test against, without an account. | Command line | Install or run it
 - Flux for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=allensandiego.as-azure-devops | Work with Azure DevOps items from VS Code. | Editor extension | Install or run it | Can change your tenant
+- Foundry MCP Server | https://learn.microsoft.com/en-us/azure/foundry/mcp/get-started | Let an AI assistant work with your Microsoft Foundry models and agents. | AI agent tool | Needs a sign-in | Can change your tenant
 - Foundry PTU Calculator | https://ptucalc.com | Compare Azure OpenAI pricing options. | Web | No access or data needed
 - Foundry Toolkit for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio | Build and test AI agents and models with Microsoft Foundry. | Editor extension | Install or run it | Can change your tenant
 - FSLogix Doctor | https://github.com/xGreeny/fslogix-doctor | Explain FSLogix errors and how to fix them. | PowerShell | Install or run it
@@ -261,13 +269,16 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Logic Apps Migration Agent | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.logicapps-migration-agent | Move BizTalk and MuleSoft integrations to Azure Logic Apps. | Editor extension | Install or run it | Can change your tenant
 - Lowkey Vault | https://github.com/nagyesta/lowkey-vault | Small Azure Key Vault stand-in for automated tests. | Desktop app | Install or run it
 - M365 Release Radar | https://github.com/alexc-MSFT/m365-release-radar | Copilot agent that answers questions about roadmap and Azure updates. | AI agent tool | Install or run it
+- Marketplace Ingestion MCP Server | https://learn.microsoft.com/en-us/partner-center/marketplace-offers/ingestion-mcp | Let an AI assistant create and publish Microsoft Marketplace offers. | AI agent tool | Needs a sign-in | Can change your tenant
 - MCP KQL Server | https://github.com/4R9UN/mcp-kql-server | Let AI assistants write and run KQL queries. | AI agent tool | Install or run it
 - Mermaid Viewer for Azure DevOps | https://github.com/daniecas/azure-devops-mermaid-viewer | Preview Mermaid diagrams in Azure DevOps repos. | Browser extension | Install or run it
 - Messentra | https://github.com/kamil-czarnecki/Messentra | Explore Azure Service Bus queues and messages. | Desktop app | Install or run it | Can change your tenant
 - Microsoft 365 Advanced Analytics | https://github.com/pnp/Microsoft365-Analytics-Insights | Detailed Copilot and Microsoft 365 usage reports, run in your own Azure subscription. | Web | Install or run it
 - Microsoft Cloud Logos | http://www.mscloudlogos.com/ | Current and past logos for Microsoft cloud products. | Web | No access or data needed
 - Microsoft IP lists | https://github.com/natecohen/microsoft-ips | Microsoft's IP ranges and service domains as plain text for firewalls. | Web | No access or data needed
+- Microsoft Learn MCP Server | https://learn.microsoft.com/en-us/training/support/mcp | Let an AI assistant search and read Microsoft's official documentation. | AI agent tool | No access or data needed
 - Microsoft Preview Radar | https://microsoftpreviewradar.promethean.academy | Track previews, releases and retirements. | Web | No access or data needed
+- Microsoft Release Communications MCP Server | https://learn.microsoft.com/en-us/microsoft-365/change-management/mrc-mcp | Ask an AI assistant about the Microsoft 365 roadmap and Azure updates. | AI agent tool | No access or data needed
 - Microsoft Security DevOps | https://marketplace.visualstudio.com/items?itemName=ms-securitydevops.microsoft-security-devops-azdevops | Run Microsoft's security scanners in Azure Pipelines. | Azure DevOps extension | Install or run it
 - Microsoft Terraform for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform | Write Terraform for Azure and export existing resources to code. | Editor extension | Install or run it | Can change your tenant
 - Microsoft.FabricPipelineUpgrade | https://www.powershellgallery.com/packages/Microsoft.FabricPipelineUpgrade | Move Azure Data Factory pipelines to Fabric. | PowerShell | Install or run it | Can change your tenant
@@ -286,6 +297,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Pattrick | https://github.com/jvanbuel/pattrick | Manage Azure DevOps access tokens from a terminal. | Command line | Install or run it | Can change your tenant
 - Permissions Helper | https://permissions.factorlabs.pl/ | Find Entra ID and Azure RBAC permissions. | Web | No access or data needed
 - Plus/minus integer control | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.hitcount-control | Change a number on a work item with plus and minus buttons. | Azure DevOps extension | Install or run it
+- PostgreSQL MCP Server (Microsoft) | https://github.com/microsoft/postgres-mcp | Let an AI assistant query and tune PostgreSQL, including on Azure. | AI agent tool | Install or run it | Can change your tenant
 - Power DevOps Tools | https://marketplace.visualstudio.com/items?itemName=WaelHamze.xrm-ci-framework-build-tasks | Build and deploy Dynamics 365 and Power Platform solutions from pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
 - PR Hub | https://github.com/thechandanbhagat/pr-hub | Review Azure DevOps and GitHub pull requests with AI. | Editor extension | Install or run it | Can change your tenant
 - PR Metrics | https://github.com/microsoft/PR-Metrics | Label pull requests with their size and test coverage. | Command line | Install or run it | Can change your tenant
@@ -325,6 +337,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Sprint Goal | https://github.com/keesschollaart81/vsts-sprint-goal | Set a goal for each sprint in Azure DevOps. | Browser extension | Install or run it | Can change your tenant
 - Sprint Planner for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=ipatalas.vscode-sprint-planner | Create and update Azure DevOps work items from a text plan. | Editor extension | Install or run it | Can change your tenant
 - SQL Index Manager | https://github.com/sergiisyrovatchenko/SQLIndexManager | Find and fix fragmented indexes in SQL Server and Azure SQL. | Desktop app | Install or run it
+- SQL MCP Server | https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/overview | Give an AI assistant controlled access to a SQL database. | AI agent tool | Install or run it
 - SQL Server Management Studio | https://learn.microsoft.com/en-us/ssms/install/install | Manage SQL Server and Azure SQL and write queries. | Desktop app | Install or run it | Can change your tenant
 - SQL Server Migration Assistant | https://learn.microsoft.com/en-us/sql/ssma/sql-server-migration-assistant | Move Oracle, MySQL, Access and other databases to SQL Server. | Desktop app | Install or run it
 - SQL Workload Engineering | https://github.com/microsoft/sqlsimtools | Load test SQL Server and Azure SQL. | Command line | Install or run it

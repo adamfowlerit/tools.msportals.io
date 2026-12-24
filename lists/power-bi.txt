@@ -1,6 +1,6 @@
 # Power BI tools
 
-89 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+97 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -13,6 +13,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Bravo for Power BI | https://bravo.bi/ | Analyse a Power BI model, tidy its DAX and add date tables. | Desktop app | Install or run it
 - Contoso Data Generator | https://github.com/sql-bi/Contoso-Data-Generator-V2 | Create realistic sample data for Power BI and Fabric. | Command line | Install or run it
 - CopilotScope | https://github.com/microsoft/CopilotScope | Power BI reports on Copilot adoption, readiness and value. | Desktop app | Install or run it
+- Data Factory MCP Server | https://github.com/microsoft/DataFactory.MCP | Let an AI assistant manage Fabric pipelines, dataflows and gateways. | AI agent tool | Install or run it | Can change your tenant
 - Dataverse to Power BI | https://github.com/mscottsewell/DataverseToPowerBI | Build a Power BI model from Dataverse tables. | Desktop app | Install or run it
 - DAX Formatter | https://www.daxformatter.com/ | Format DAX formulas. | Web | Paste or type: sends to its server
 - DAX Guide | https://dax.guide/ | Reference for the DAX formula language. | Web | No access or data needed
@@ -23,10 +24,17 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Fab Inspector | https://github.com/NatVanG/fab-inspector | Test Power BI reports and Fabric items against your own rules. | Desktop app | Install or run it
 - fabio | https://github.com/iemejia/fabio | Manage Microsoft Fabric from a terminal or an AI agent. | Command line | Install or run it | Can change your tenant
 - Fabric Archive Bot | https://github.com/JamesDBartlett3/Fabric-Archive-Bot | Back up every report and item in your Fabric or Power BI tenant. | PowerShell | Install or run it
+- Fabric Core MCP Server | https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/core-remote/overview-core-mcp-server | Let an AI assistant manage Fabric workspaces, items and permissions. | AI agent tool | Needs a sign-in | Can change your tenant
+- Fabric data agent MCP Server | https://learn.microsoft.com/en-us/fabric/data-science/data-agent-mcp-server | Let an AI assistant ask questions of a published Fabric data agent. | AI agent tool | Needs a sign-in
 - Fabric Data Engineering for VS Code | https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse | Edit and run Microsoft Fabric notebooks and Spark jobs. | Editor extension | Install or run it | Can change your tenant
 - Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
+- Fabric Data Warehouse MCP Server | https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server | Let an AI assistant run T-SQL against a Fabric warehouse. | AI agent tool | Needs a sign-in | Can change your tenant
+- Fabric IQ MCP Server | https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp | Let an AI assistant answer questions from Power BI reports and models. | AI agent tool | Needs a sign-in
 - Fabric Lakehouse Developer | https://marketplace.visualstudio.com/items?itemName=ShasVaddi.fabric-lakehouse-developer | Build Fabric lakehouses, pipelines and models in VS Code. | Editor extension | Install or run it | Can change your tenant
+- Fabric MCP Server (local) | https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/pro-dev-local/overview-local-mcp-server | Let an AI assistant use Fabric API guidance and OneLake files. | AI agent tool | Install or run it | Can change your tenant
+- Fabric Ontology MCP Server | https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-use-ontology-mcp-server | Give an AI assistant your business terms and how they relate. | AI agent tool | Needs a sign-in
 - Fabric Real-Time Intelligence MCP Server | https://github.com/microsoft/fabric-rti-mcp | Let AI agents query Fabric Eventhouse and Azure Data Explorer. | AI agent tool | Install or run it | Can change your tenant
+- Fabric Real-Time Intelligence remote MCP servers | https://learn.microsoft.com/en-us/fabric/real-time-intelligence/mcp-overview | Let an AI assistant query live data and set up alerts in Fabric. | AI agent tool | Needs a sign-in | Can change your tenant | Includes: Eventhouse MCP server, Activator MCP server, Operations agent MCP server
 - Fabric Schedule Inventory | https://github.com/kilianbs/fabric-schedule-inventory | See every scheduled Fabric item on a timeline. | Web | Install or run it
 - Fabric Schema Drift Detection | https://github.com/naveenjujaray/microsoft-fabric-schema-drift-detection | Notice when Fabric tables change shape. | Command line | Install or run it
 - Fabric Studio | https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.fabricstudio | Browse, manage and develop Microsoft Fabric items. | Editor extension | Install or run it | Can change your tenant

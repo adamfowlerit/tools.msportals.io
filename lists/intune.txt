@@ -1,6 +1,6 @@
 # Intune tools
 
-186 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+187 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -140,6 +140,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 Apps packager for Intune | https://github.com/aaronparker/m365apps | Package Microsoft 365 Apps for Intune with your settings. | PowerShell | Install or run it | Can change your tenant
 - Microsoft 365 provider (Deployment Theory) | https://github.com/deploymenttheory/terraform-provider-microsoft365 | Manage Microsoft 365 settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft 365 provider (TerraProvider) | https://github.com/terraprovider/terraform-provider-microsoft365wp | Manage Intune and Entra settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
+- Microsoft MCP Server for IT Admins | https://learn.microsoft.com/en-us/graph/mcp-server/overview | Let an AI assistant read and manage Entra, and read Intune data. | AI agent tool | Needs a sign-in | Can change your tenant
 - MSGraphRequest | https://www.powershellgallery.com/packages/MSGraphRequest | Make Microsoft Graph requests with less code. | PowerShell | Install or run it | Can change your tenant
 - MSIX Packaging Tool | https://learn.microsoft.com/en-us/windows/msix/packaging-tool/tool-overview | Turn existing installers into MSIX packages. | Desktop app | Install or run it
 - NameTune | https://nametune.vercel.app/ | Build consistent policy and group names. | Web | No access or data needed

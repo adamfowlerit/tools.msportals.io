@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 1763,
+"count": 1797,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -2740,6 +2740,24 @@
 "sourceCode": "https://github.com/Azure/azure-api-management-policy-toolkit"
 },
 {
+"name": "Azure API MCP",
+"url": "https://github.com/Azure/azure-api-mcp",
+"description": "Let an AI assistant run Azure CLI commands, with a read-only mode.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Azure/azure-api-mcp"
+},
+{
 "name": "Azure App Configuration for Azure DevOps",
 "url": "https://marketplace.visualstudio.com/items?itemName=AzureAppConfiguration.azure-app-configuration-task",
 "description": "Load Azure App Configuration settings into a pipeline.",
@@ -3827,6 +3845,42 @@
 "sourceCode": "https://github.com/microsoft/vscode-tools-for-ai"
 },
 {
+"name": "Azure Managed Grafana MCP Server",
+"url": "https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-mcp-server",
+"description": "Let an AI assistant query the data behind your Grafana dashboards.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Needs Azure Managed Grafana, a paid service."
+},
+{
+"name": "Azure MCP Server",
+"url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview",
+"description": "Let an AI assistant work with your Azure services.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/microsoft/mcp"
+},
+{
 "name": "Azure Monitor Baseline Alerts",
 "url": "https://azure.github.io/azure-monitor-baseline-alerts/",
 "description": "Find and deploy recommended alerts for Azure services.",
@@ -3841,6 +3895,23 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Azure/azure-monitor-baseline-alerts"
+},
+{
+"name": "Azure Monitor dashboards with Grafana MCP Server",
+"url": "https://learn.microsoft.com/en-us/azure/managed-grafana/azure-monitor-dashboards-mcp-server",
+"description": "Let an AI assistant query Azure monitoring and cost data.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true
 },
 {
 "name": "Azure Naming Tool",
@@ -4132,6 +4203,25 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/microsoft/ARI"
+},
+{
+"name": "Azure Resource Manager MCP Server",
+"url": "https://github.com/Azure/Azure-Resource-Manager-MCP",
+"description": "Let an AI assistant query Azure resources and deploy templates.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Preview.",
+"sourceCode": "https://github.com/Azure/Azure-Resource-Manager-MCP"
 },
 {
 "name": "Azure Resources for VS Code",
@@ -5241,6 +5331,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/ArtMeij/bicep-progress"
+},
+{
+"name": "Binlog MCP Server",
+"url": "https://github.com/dotnet/skills/tree/main/plugins/dotnet-msbuild",
+"description": "Let an AI assistant work out why a .NET build failed.",
+"products": [
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dotnet/skills"
 },
 {
 "name": "BitlockerTimer",
@@ -6712,6 +6819,24 @@
 "canChangeTenant": false
 },
 {
+"name": "Containerization Assist MCP Server",
+"url": "https://github.com/Azure/containerization-assist",
+"description": "Let an AI assistant put an app in a container and deploy it to AKS.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Azure/containerization-assist"
+},
+{
 "name": "Containers Toolkit",
 "url": "https://github.com/microsoft/containers-toolkit",
 "description": "Install and set up containerd and related tools on Windows.",
@@ -6915,6 +7040,25 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/jgt87/copilot-studio-mcp"
+},
+{
+"name": "Copilot Studio MCP Server",
+"url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+"description": "Let an AI assistant build, test and publish Copilot Studio agents.",
+"products": [
+"Power Platform",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Needs Copilot Studio.",
+"sourceCode": "https://github.com/microsoft/copilot-studio-mcp"
 },
 {
 "name": "Copilot Studio Skills",
@@ -7386,6 +7530,25 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/JerryNixon/data-api-builder-vscode-ext"
+},
+{
+"name": "Data Factory MCP Server",
+"url": "https://github.com/microsoft/DataFactory.MCP",
+"description": "Let an AI assistant manage Fabric pipelines, dataflows and gateways.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Needs Microsoft Fabric.",
+"sourceCode": "https://github.com/microsoft/DataFactory.MCP"
 },
 {
 "name": "Data Import++",
@@ -8197,7 +8360,9 @@
 "url": "https://github.com/dotnet/dev-proxy",
 "description": "Test how your app copes when Microsoft Graph and other APIs fail or slow down.",
 "products": [
-"Microsoft 365"
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -8206,6 +8371,7 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": false,
+"notes": "Includes an MCP server.",
 "sourceCode": "https://github.com/dotnet/dev-proxy"
 },
 {
@@ -8536,6 +8702,25 @@
 "madeByMicrosoft": true,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/microsoft/vscode-documentdb"
+},
+{
+"name": "DocumentDB MCP Server",
+"url": "https://github.com/microsoft/documentdb-mcp",
+"description": "Let an AI assistant work with Azure DocumentDB databases.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Preview.",
+"sourceCode": "https://github.com/microsoft/documentdb-mcp"
 },
 {
 "name": "Docusaurus.Powershell",
@@ -10313,6 +10498,42 @@
 "sourceCode": "https://github.com/JamesDBartlett3/Fabric-Archive-Bot"
 },
 {
+"name": "Fabric Core MCP Server",
+"url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/core-remote/overview-core-mcp-server",
+"description": "Let an AI assistant manage Fabric workspaces, items and permissions.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Needs Microsoft Fabric."
+},
+{
+"name": "Fabric data agent MCP Server",
+"url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-mcp-server",
+"description": "Let an AI assistant ask questions of a published Fabric data agent.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Needs Microsoft Fabric."
+},
+{
 "name": "Fabric Data Engineering for VS Code",
 "url": "https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse",
 "description": "Edit and run Microsoft Fabric notebooks and Spark jobs.",
@@ -10347,6 +10568,43 @@
 "sourceCode": "https://github.com/sdebruyn/fabric-dw-mcp-cli"
 },
 {
+"name": "Fabric Data Warehouse MCP Server",
+"url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server",
+"description": "Let an AI assistant run T-SQL against a Fabric warehouse.",
+"products": [
+"Power BI",
+"SQL Server",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Needs Microsoft Fabric."
+},
+{
+"name": "Fabric IQ MCP Server",
+"url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp",
+"description": "Let an AI assistant answer questions from Power BI reports and models.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Needs Microsoft Fabric or Power BI."
+},
+{
 "name": "Fabric Lakehouse Developer",
 "url": "https://marketplace.visualstudio.com/items?itemName=ShasVaddi.fabric-lakehouse-developer",
 "description": "Build Fabric lakehouses, pipelines and models in VS Code.",
@@ -10360,6 +10618,43 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": true
+},
+{
+"name": "Fabric MCP Server (local)",
+"url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/pro-dev-local/overview-local-mcp-server",
+"description": "Let an AI assistant use Fabric API guidance and OneLake files.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Preview.",
+"sourceCode": "https://github.com/microsoft/mcp"
+},
+{
+"name": "Fabric Ontology MCP Server",
+"url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-use-ontology-mcp-server",
+"description": "Give an AI assistant your business terms and how they relate.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Preview. Needs a paid Fabric or Power BI Premium capacity."
 },
 {
 "name": "Fabric Real-Time Intelligence MCP Server",
@@ -10379,6 +10674,29 @@
 "madeByMicrosoft": true,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/microsoft/fabric-rti-mcp"
+},
+{
+"name": "Fabric Real-Time Intelligence remote MCP servers",
+"url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/mcp-overview",
+"description": "Let an AI assistant query live data and set up alerts in Fabric.",
+"products": [
+"Power BI",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"includes": [
+"Eventhouse MCP server",
+"Activator MCP server",
+"Operations agent MCP server"
+],
+"notes": "Preview. Needs Microsoft Fabric."
 },
 {
 "name": "Fabric Schedule Inventory",
@@ -10960,6 +11278,24 @@
 "canChangeTenant": true
 },
 {
+"name": "Foundry MCP Server",
+"url": "https://learn.microsoft.com/en-us/azure/foundry/mcp/get-started",
+"description": "Let an AI assistant work with your Microsoft Foundry models and agents.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Preview. Needs an Azure subscription and a Foundry project."
+},
+{
 "name": "Foundry OSD",
 "url": "https://github.com/foundry-osd/foundry",
 "description": "Build USB, ISO or network boot media that installs Windows 11, with a guided screen for technicians.",
@@ -11221,6 +11557,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Febiunz/AzureDevOpsExtensionGitClone"
+},
+{
+"name": "GitHub MCP Server",
+"url": "https://github.com/github/github-mcp-server",
+"description": "Let an AI assistant work with GitHub code, issues and pull requests.",
+"products": [
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"GitHub"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/github/github-mcp-server"
 },
 {
 "name": "GitTools for Azure DevOps",
@@ -15752,6 +16105,24 @@
 "notes": "ManageEngine's paid products are separate."
 },
 {
+"name": "Marketplace Ingestion MCP Server",
+"url": "https://learn.microsoft.com/en-us/partner-center/marketplace-offers/ingestion-mcp",
+"description": "Let an AI assistant create and publish Microsoft Marketplace offers.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Needs a Partner Center account."
+},
+{
 "name": "MarkItDown",
 "url": "https://github.com/microsoft/markitdown",
 "description": "Convert Office files, PDFs and more to Markdown.",
@@ -16273,7 +16644,8 @@
 "products": [
 "Microsoft 365",
 "Teams",
-"Copilot and AI"
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Editor extension",
 "access": "Install or run it",
@@ -16282,6 +16654,7 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true,
+"notes": "Includes an MCP server.",
 "sourceCode": "https://github.com/OfficeDev/microsoft-365-agents-toolkit"
 },
 {
@@ -16457,6 +16830,41 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "Microsoft Advertising MCP Server",
+"url": "https://learn.microsoft.com/en-us/advertising/guides/mcp-setup",
+"description": "Let an AI assistant query your Microsoft Advertising accounts.",
+"products": [
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Needs a Microsoft Advertising account."
+},
+{
+"name": "Microsoft Clarity MCP Server",
+"url": "https://github.com/microsoft/clarity-mcp-server",
+"description": "Let an AI assistant read your Clarity website analytics.",
+"products": [
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Needs a free Clarity account.",
+"sourceCode": "https://github.com/microsoft/clarity-mcp-server"
 },
 {
 "name": "Microsoft Cloud Logos",
@@ -16683,6 +17091,26 @@
 "sourceCode": "https://github.com/natecohen/microsoft-ips"
 },
 {
+"name": "Microsoft Learn MCP Server",
+"url": "https://learn.microsoft.com/en-us/training/support/mcp",
+"description": "Let an AI assistant search and read Microsoft's official documentation.",
+"products": [
+"Azure",
+"Microsoft 365",
+"Training",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "No access or data needed",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/MicrosoftDocs/mcp"
+},
+{
 "name": "Microsoft Mac Downloads",
 "url": "https://mofa.cocolabs.dev",
 "description": "Microsoft app downloads and update information for Mac.",
@@ -16700,6 +17128,26 @@
 "sourceCode": "https://github.com/cocopuff2u/MOFA"
 },
 {
+"name": "Microsoft MCP Server for IT Admins",
+"url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview",
+"description": "Let an AI assistant read and manage Entra, and read Intune data.",
+"products": [
+"Entra",
+"Intune",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Was Microsoft MCP Server for Enterprise. No extra cost, but some data needs its usual licence.",
+"sourceCode": "https://github.com/microsoft/EnterpriseMCP"
+},
+{
 "name": "Microsoft Preview Radar",
 "url": "https://microsoftpreviewradar.promethean.academy",
 "description": "Track previews, releases and retirements.",
@@ -16713,6 +17161,24 @@
 "Promethean Academy"
 ],
 "madeByMicrosoft": false,
+"canChangeTenant": false
+},
+{
+"name": "Microsoft Release Communications MCP Server",
+"url": "https://learn.microsoft.com/en-us/microsoft-365/change-management/mrc-mcp",
+"description": "Ask an AI assistant about the Microsoft 365 roadmap and Azure updates.",
+"products": [
+"Microsoft 365",
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "No access or data needed",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
 "canChangeTenant": false
 },
 {
@@ -16765,6 +17231,26 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
+},
+{
+"name": "Microsoft Sentinel MCP Server",
+"url": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview",
+"description": "Let an AI assistant hunt through and triage your Sentinel data.",
+"products": [
+"Defender",
+"Security",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Needs Sentinel. The server is free, but the data queries it runs are billed.",
+"sourceCode": "https://github.com/microsoft/sentinel-data-exploration-mcp"
 },
 {
 "name": "Microsoft Store link generator",
@@ -18201,6 +18687,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "freeTier": "The Free Edition has fewer features than the paid Standard Edition"
+},
+{
+"name": "NuGet MCP Server",
+"url": "https://learn.microsoft.com/en-us/nuget/concepts/nuget-mcp-server",
+"description": "Let an AI assistant update .NET packages and fix vulnerable ones.",
+"products": [
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false
 },
 {
 "name": "NukeTune",
@@ -19936,6 +20438,24 @@
 "sourceCode": "https://github.com/riedyw/PoshFunctions"
 },
 {
+"name": "PostgreSQL MCP Server (Microsoft)",
+"url": "https://github.com/microsoft/postgres-mcp",
+"description": "Let an AI assistant query and tune PostgreSQL, including on Azure.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/microsoft/postgres-mcp"
+},
+{
 "name": "Power Apps Fusion Studio",
 "url": "https://marketplace.visualstudio.com/items?itemName=VladimiroLuis.powerapps-fusion-studio",
 "description": "Edit Power Apps source files in VS Code.",
@@ -20348,7 +20868,9 @@
 "url": "https://learn.microsoft.com/en-us/power-platform/developer/cli/introduction",
 "description": "Manage Power Platform environments, solutions and code from a terminal.",
 "products": [
-"Power Platform"
+"Power Platform",
+"Copilot and AI",
+"AI/MCP"
 ],
 "type": "Command line",
 "access": "Install or run it",
@@ -20356,7 +20878,8 @@
 "Microsoft"
 ],
 "madeByMicrosoft": true,
-"canChangeTenant": true
+"canChangeTenant": true,
+"notes": "Includes an MCP server."
 },
 {
 "name": "Power Platform Deprecation Tracker",
@@ -23924,6 +24447,25 @@
 "sourceCode": "https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension"
 },
 {
+"name": "SharePoint Embedded MCP Server",
+"url": "https://github.com/microsoft/SharePoint-Embedded-MCP-Server",
+"description": "Let an AI assistant set up and manage SharePoint Embedded.",
+"products": [
+"SharePoint",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Preview. What it creates can add Azure charges.",
+"sourceCode": "https://github.com/microsoft/SharePoint-Embedded-MCP-Server"
+},
+{
 "name": "SharePoint Framework Toolkit",
 "url": "https://github.com/pnp/vscode-viva",
 "description": "Create, upgrade and manage SharePoint Framework projects in VS Code.",
@@ -24850,6 +25392,26 @@
 "madeByMicrosoft": true,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/microsoft/SQL_LogScout"
+},
+{
+"name": "SQL MCP Server",
+"url": "https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/overview",
+"description": "Give an AI assistant controlled access to a SQL database.",
+"products": [
+"SQL Server",
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Part of Data API builder.",
+"sourceCode": "https://github.com/Azure/data-api-builder"
 },
 {
 "name": "SQL Nexus",
@@ -27605,6 +28167,25 @@
 "sourceCode": "https://github.com/himselfv/viper"
 },
 {
+"name": "Visio Desktop MCP Server",
+"url": "https://github.com/microsoft/Visio-Desktop-MCP-Server",
+"description": "Let an AI assistant create and edit Visio diagrams.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Preview. Needs the Visio desktop app.",
+"sourceCode": "https://github.com/microsoft/Visio-Desktop-MCP-Server"
+},
+{
 "name": "Visual Studio Code",
 "url": "https://code.visualstudio.com/",
 "description": "Code editor that many Azure, PowerShell and Power Platform extensions run in.",
@@ -28175,6 +28756,24 @@
 "canChangeTenant": false
 },
 {
+"name": "WinDbg MCP",
+"url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/windbg-mcp-overview",
+"description": "Let an AI assistant help analyse crash dumps in WinDbg.",
+"products": [
+"Windows",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Built into WinDbg."
+},
+{
 "name": "windbg-mcp",
 "url": "https://github.com/glslang/windbg-mcp",
 "description": "Debug Windows crashes in WinDbg with an AI assistant.",
@@ -28400,6 +28999,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/aaronparker/defaults"
+},
+{
+"name": "Windows File Explorer MCP connector",
+"url": "https://learn.microsoft.com/en-us/windows/ai/mcp/file-connector",
+"description": "Let an AI assistant find and work with files on a Windows PC.",
+"products": [
+"Windows",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Preview. Built into Windows."
 },
 {
 "name": "Windows Imaging Tools",
@@ -28968,6 +29585,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/jorgeasaurus/WinGet-Manifest-Fetcher"
+},
+{
+"name": "WinGet MCP Server",
+"url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/mcp-server",
+"description": "Let an AI assistant find and install Windows apps with WinGet.",
+"products": [
+"Windows",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Built into WinGet."
 },
 {
 "name": "WinGet Releaser",
