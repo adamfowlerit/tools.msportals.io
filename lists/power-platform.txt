@@ -1,6 +1,6 @@
 # Power Platform tools
 
-87 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+88 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -42,6 +42,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - MCP Dataverse | https://codeurali.github.io/mcp-dataverse/ | Let AI assistants work with Dataverse tables and data. | AI agent tool | Install or run it | Can change your tenant
 - MCP Power Automate | https://github.com/kaael1/mcp-power-automate | Let AI assistants inspect, check and edit your Power Automate flows. | AI agent tool | Install or run it | Can change your tenant
 - Mermaid to Dataverse Converter | https://github.com/LuiseFreese/mermaid | Turn a Mermaid diagram into Dataverse tables. | Web | Install or run it | Can change your tenant
+- Microsoft Dataverse MCP Server | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp | Let an AI assistant query and change Dataverse tables and records. | AI agent tool | Needs a sign-in | Can change your tenant
 - Microsoft.PowerPlatform.EnterprisePolicies | https://www.powershellgallery.com/packages/Microsoft.PowerPlatform.EnterprisePolicies | Set up Power Platform virtual networks and encryption keys. | PowerShell | Install or run it | Can change your tenant
 - PACX | https://github.com/neronotte/Greg.Xrm.Command | Extra Dataverse commands that Microsoft's own tool doesn't have. | Command line | Install or run it | Can change your tenant
 - Paqvilo | https://paqvilo.dev/ | Build and preview Power Pages sites on your own computer. | Editor extension | Install or run it

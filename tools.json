@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 1807,
+"count": 1818,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -2261,6 +2261,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/merill/awesome-entra"
+},
+{
+"name": "Awesome GitHub Copilot",
+"url": "https://awesome-copilot.github.com/",
+"description": "Find community agents, skills and instructions for GitHub Copilot, including some for Azure.",
+"products": [
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "No access or data needed",
+"madeBy": [
+"GitHub"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Community contributions, so check each one before using it. Includes an MCP server.",
+"sourceCode": "https://github.com/github/awesome-copilot"
 },
 {
 "name": "Awesome Intune",
@@ -5719,6 +5737,24 @@
 "sourceCode": "https://github.com/SShadowS/business-central-mcp"
 },
 {
+"name": "Business Central MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/mcp-overview",
+"description": "Let an AI assistant work with Business Central records and processes.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Microsoft plans to charge for use. Read-only until an admin allows more."
+},
+{
 "name": "Business Central on Linux",
 "url": "https://github.com/aldevtools/MsDyn365Bc.On.Linux",
 "description": "Run the Business Central server on Linux with Docker.",
@@ -9032,6 +9068,96 @@
 "sourceCode": "https://github.com/yongjinsim-sudo/dv-quick-run"
 },
 {
+"name": "Dynamics 365 Commerce MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/commerce/commerce-mcp",
+"description": "Let an AI assistant help shoppers find products, check out and track orders.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Preview. Microsoft will bill use in Copilot Credits from February 2027."
+},
+{
+"name": "Dynamics 365 Customer Insights MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/mcp-server-tools",
+"description": "Give an AI assistant customer profiles, segments and predictions, and let it create journeys.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Use can be billed in Copilot Credits. Included with some Dynamics 365 Premium licences."
+},
+{
+"name": "Dynamics 365 Customer Service MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/connect-agent-model-context-protocol",
+"description": "Let an AI assistant find, update and close customer service cases.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Use can be billed in Copilot Credits. Included with some Dynamics 365 Premium licences."
+},
+{
+"name": "Dynamics 365 ERP Analytics MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/erp-analytics-mcp-overview",
+"description": "Ask an AI assistant questions about finance and operations data.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Preview. Use can be billed in Copilot Credits. Included with some Dynamics 365 Premium licences."
+},
+{
+"name": "Dynamics 365 ERP MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-mcp",
+"description": "Let an AI assistant work with Dynamics 365 finance and operations data and forms.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Use can be billed in Copilot Credits. Included with some Dynamics 365 Premium licences."
+},
+{
 "name": "Dynamics 365 Finance and Operations Tools",
 "url": "https://marketplace.visualstudio.com/items?itemName=Dyn365FinOps.dynamics365-finops-tools",
 "description": "Build and deploy Finance and Operations packages from pipelines.",
@@ -9046,6 +9172,24 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
+},
+{
+"name": "Dynamics 365 Sales MCP Server",
+"url": "https://learn.microsoft.com/en-us/dynamics365/sales/model-context-protocol-sales-overview",
+"description": "Let an AI assistant research leads and deals, and draft emails.",
+"products": [
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Use can be billed in Copilot Credits. Included with some Dynamics 365 Premium licences."
 },
 {
 "name": "Dynamics 365 Workflow Tools",
@@ -17031,6 +17175,25 @@
 "sourceCode": "https://github.com/loryanstrant/MicrosoftCloudLogos"
 },
 {
+"name": "Microsoft Dataverse MCP Server",
+"url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp",
+"description": "Let an AI assistant query and change Dataverse tables and records.",
+"products": [
+"Power Platform",
+"Dynamics 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Use outside Copilot Studio can be billed in Copilot Credits."
+},
+{
 "name": "Microsoft Defender Scout",
 "url": "https://github.com/samikroy/ms-defender-scout",
 "description": "Create and run Defender advanced hunting queries with help from GitHub Copilot.",
@@ -17293,6 +17456,25 @@
 "canChangeTenant": true,
 "notes": "Was Microsoft MCP Server for Enterprise. No extra cost, but some data needs its usual licence.",
 "sourceCode": "https://github.com/microsoft/EnterpriseMCP"
+},
+{
+"name": "Microsoft Perception MCP Server",
+"url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-mcp",
+"description": "Start Perception security investigations from an AI assistant and read the results.",
+"products": [
+"Security",
+"Defender",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "Pay as you go: Perception bills for use, and must be set up in Defender first."
 },
 {
 "name": "Microsoft Preview Radar",
@@ -30346,6 +30528,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/WoeUSB/WoeUSB-ng"
+},
+{
+"name": "Work IQ MCP Server",
+"url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview",
+"description": "Let an AI assistant read and act on Microsoft 365 mail, meetings, chats and files.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Needs a sign-in",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Use is billed in Copilot Credits, even with a Microsoft 365 Copilot licence."
 },
 {
 "name": "WorkbookLens",

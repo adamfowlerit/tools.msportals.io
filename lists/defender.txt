@@ -1,6 +1,6 @@
 # Defender tools
 
-38 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+39 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -28,6 +28,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - MDEValidator | https://github.com/NateHutch365/MDEValidator | Check Defender for Endpoint settings. | PowerShell | Install or run it
 - MET | https://github.com/pthoor/MET | Check email and Teams security settings. | PowerShell | Install or run it
 - Microsoft Defender Scout | https://github.com/samikroy/ms-defender-scout | Create and run Defender advanced hunting queries with help from GitHub Copilot. | PowerShell | Install or run it
+- Microsoft Perception MCP Server | https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-mcp | Start Perception security investigations from an AI assistant and read the results. | AI agent tool | Needs a sign-in
 - Microsoft Safety Scanner | https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download | Scan a Windows PC for malware on demand. | Desktop app | Install or run it
 - Microsoft Security DevOps | https://marketplace.visualstudio.com/items?itemName=ms-securitydevops.microsoft-security-devops-azdevops | Run Microsoft's security scanners in Azure Pipelines. | Azure DevOps extension | Install or run it
 - Microsoft Sentinel for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel | Build notebooks, graphs and connectors for Microsoft Sentinel. | Editor extension | Install or run it | Can change your tenant

@@ -1,6 +1,6 @@
 # Community tools for Microsoft admins
 
-1807 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+1818 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -136,6 +136,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AVD Feed + Connect | https://github.com/shakeelosmani/avd_feed_connect | Connect to Azure Virtual Desktop and Windows 365 from Linux. | Desktop app | Install or run it
 - AVD Monitoring Baseline | https://github.com/durrante/AVDMonitoringBaseline | Set up standard alerts for Azure Virtual Desktop. | Command line | Install or run it | Can change your tenant
 - Awesome Entra | https://github.com/merill/awesome-entra | A list of Entra tools and reading. | Web | No access or data needed
+- Awesome GitHub Copilot | https://awesome-copilot.github.com/ | Find community agents, skills and instructions for GitHub Copilot, including some for Azure. | AI agent tool | No access or data needed
 - Awesome Intune | https://www.awesomeintune.com/ | A catalogue of community Intune tools. | Web | No access or data needed
 - Axial SQL Tools | https://github.com/Axial-SQL/AxialSqlTools | Add productivity features to SQL Server Management Studio. | Editor extension | Install or run it
 - AZ Tools | https://az.nitor.app/ | Naming and tagging helpers for Azure. | Web | No access or data needed | Includes: Locations, Resources, Tagging
@@ -339,6 +340,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Business Central Admin Center MCP Server | https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/administration-center-api-mcp | Let an AI assistant check, copy and update Business Central environments. | AI agent tool | Needs a sign-in | Can change your tenant
 - Business Central Admin MCP | https://github.com/demiliani/D365BCAdminMCP | Let an AI assistant manage Business Central environments. | AI agent tool | Install or run it | Can change your tenant
 - Business Central MCP | https://github.com/SShadowS/business-central-mcp | Let an AI assistant open pages and fill in fields in Business Central. | AI agent tool | Install or run it | Can change your tenant
+- Business Central MCP Server | https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/mcp-overview | Let an AI assistant work with Business Central records and processes. | AI agent tool | Needs a sign-in | Can change your tenant
 - Business Central on Linux | https://github.com/aldevtools/MsDyn365Bc.On.Linux | Run the Business Central server on Linux with Docker. | Command line | Install or run it
 - BusinessCentral.LinterCop | https://marketplace.visualstudio.com/items?itemName=StefanMaron.businesscentral-lintercop | Extra code checks for Business Central AL projects. | Editor extension | Install or run it
 - CA Insight | https://github.com/emiliensocchi/entra-ca-insight | Find gaps in your Conditional Access policies. | Command line | Install or run it
@@ -535,7 +537,13 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DUDE Manager | https://github.com/danielpetri666/DUDE-Manager | Set up, deploy and monitor device update enforcement. | Desktop app | Install or run it | Can change your tenant
 - Durable Functions Monitor | https://github.com/microsoft/DurableFunctionsMonitor | Watch and debug Azure Durable Functions. | Web | Install or run it | Can change your tenant
 - DV Quick Run | https://marketplace.visualstudio.com/items?itemName=dv-forgelab.dv-quick-run | Investigate Dataverse data and metadata from VS Code. | Editor extension | Install or run it | Free tier: The basic version is free. Pro plans add more
+- Dynamics 365 Commerce MCP Server | https://learn.microsoft.com/en-us/dynamics365/commerce/commerce-mcp | Let an AI assistant help shoppers find products, check out and track orders. | AI agent tool | Needs a sign-in | Can change your tenant
+- Dynamics 365 Customer Insights MCP Server | https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/mcp-server-tools | Give an AI assistant customer profiles, segments and predictions, and let it create journeys. | AI agent tool | Needs a sign-in | Can change your tenant
+- Dynamics 365 Customer Service MCP Server | https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/connect-agent-model-context-protocol | Let an AI assistant find, update and close customer service cases. | AI agent tool | Needs a sign-in | Can change your tenant
+- Dynamics 365 ERP Analytics MCP Server | https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/erp-analytics-mcp-overview | Ask an AI assistant questions about finance and operations data. | AI agent tool | Needs a sign-in
+- Dynamics 365 ERP MCP Server | https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-mcp | Let an AI assistant work with Dynamics 365 finance and operations data and forms. | AI agent tool | Needs a sign-in | Can change your tenant
 - Dynamics 365 Finance and Operations Tools | https://marketplace.visualstudio.com/items?itemName=Dyn365FinOps.dynamics365-finops-tools | Build and deploy Finance and Operations packages from pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
+- Dynamics 365 Sales MCP Server | https://learn.microsoft.com/en-us/dynamics365/sales/model-context-protocol-sales-overview | Let an AI assistant research leads and deals, and draft emails. | AI agent tool | Needs a sign-in
 - Dynamics 365 Workflow Tools | https://github.com/demianrasko/Dynamics-365-Workflow-Tools | Extra steps you can use in Dynamics 365 workflows. | Desktop app | Install or run it
 - DynamicsCrm.DevKit | https://marketplace.visualstudio.com/items?itemName=PhuocLe.DynamicsCrmDevKit | Project templates and code generation for Dynamics 365. | Editor extension | Install or run it | Can change your tenant
 - Dyno | https://dyno.abdallahnagy.com/ | Modern toolbox for Dataverse and Dynamics 365. | Desktop app | Install or run it | Can change your tenant
@@ -997,6 +1005,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Advertising MCP Server | https://learn.microsoft.com/en-us/advertising/guides/mcp-setup | Let an AI assistant query your Microsoft Advertising accounts. | AI agent tool | Needs a sign-in
 - Microsoft Clarity MCP Server | https://github.com/microsoft/clarity-mcp-server | Let an AI assistant read your Clarity website analytics. | AI agent tool | Install or run it
 - Microsoft Cloud Logos | http://www.mscloudlogos.com/ | Current and past logos for Microsoft cloud products. | Web | No access or data needed
+- Microsoft Dataverse MCP Server | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp | Let an AI assistant query and change Dataverse tables and records. | AI agent tool | Needs a sign-in | Can change your tenant
 - Microsoft Defender Scout | https://github.com/samikroy/ms-defender-scout | Create and run Defender advanced hunting queries with help from GitHub Copilot. | PowerShell | Install or run it
 - Microsoft Docs X-Ray | https://microsoftx.com/ | See what changed on a Microsoft Learn page. | Web | No access or data needed
 - Microsoft Entra PowerShell | https://github.com/microsoftgraph/entra-powershell | Microsoft's PowerShell module for managing Entra ID. | PowerShell | Install or run it | Can change your tenant
@@ -1012,6 +1021,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Learn MCP Server | https://learn.microsoft.com/en-us/training/support/mcp | Let an AI assistant search and read Microsoft's official documentation. | AI agent tool | No access or data needed
 - Microsoft Mac Downloads | https://mofa.cocolabs.dev | Microsoft app downloads and update information for Mac. | Web | No access or data needed
 - Microsoft MCP Server for IT Admins | https://learn.microsoft.com/en-us/graph/mcp-server/overview | Let an AI assistant read and manage Entra, and read Intune data. | AI agent tool | Needs a sign-in | Can change your tenant
+- Microsoft Perception MCP Server | https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-mcp | Start Perception security investigations from an AI assistant and read the results. | AI agent tool | Needs a sign-in
 - Microsoft Preview Radar | https://microsoftpreviewradar.promethean.academy | Track previews, releases and retirements. | Web | No access or data needed
 - Microsoft Release Communications MCP Server | https://learn.microsoft.com/en-us/microsoft-365/change-management/mrc-mcp | Ask an AI assistant about the Microsoft 365 roadmap and Azure updates. | AI agent tool | No access or data needed
 - Microsoft Safety Scanner | https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download | Scan a Windows PC for malware on demand. | Desktop app | Install or run it
@@ -1760,6 +1770,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - WinUtil | https://github.com/ChrisTitusTech/winutil | Install apps, apply tweaks and fix common Windows problems from one window. | PowerShell | Install or run it
 - Wiql Editor | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.wiql-editor | Write and run work item queries as text. | Azure DevOps extension | Install or run it
 - WoeUSB-ng | https://github.com/WoeUSB/WoeUSB-ng | Create a Windows install USB drive on Linux. | Desktop app | Install or run it
+- Work IQ MCP Server | https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview | Let an AI assistant read and act on Microsoft 365 mail, meetings, chats and files. | AI agent tool | Needs a sign-in | Can change your tenant
 - WorkbookLens | https://github.com/chenweixin123/workbooklens | Check Excel workbooks for errors and compare versions. | Command line | Install or run it
 - WorkloadTools | https://github.com/spaghettidba/WorkloadTools | Capture a SQL Server workload and replay it elsewhere to compare. | Command line | Install or run it
 - WrapTune | https://github.com/thefinder808/WrapTune | Make .intunewin packages from a simple window. | Desktop app | Install or run it

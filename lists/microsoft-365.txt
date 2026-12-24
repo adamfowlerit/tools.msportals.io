@@ -1,6 +1,6 @@
 # Microsoft 365 tools
 
-204 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+205 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -200,6 +200,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
 - Visio Desktop MCP Server | https://github.com/microsoft/Visio-Desktop-MCP-Server | Let an AI assistant create and edit Visio diagrams. | AI agent tool | Install or run it
 - WinApps | https://github.com/winapps-org/winapps | Run Windows apps such as Microsoft Office on a Linux desktop. | Command line | Install or run it
+- Work IQ MCP Server | https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview | Let an AI assistant read and act on Microsoft 365 mail, meetings, chats and files. | AI agent tool | Needs a sign-in | Can change your tenant
 - WorkbookLens | https://github.com/chenweixin123/workbooklens | Check Excel workbooks for errors and compare versions. | Command line | Install or run it
 - xlDuckDb | https://github.com/RusselWebber/xlDuckDb | Query data in Excel with DuckDB. | Editor extension | Install or run it
 - xleak | https://github.com/bgreenwell/xleak | View and search Excel files in a terminal without Excel. | Command line | Install or run it
