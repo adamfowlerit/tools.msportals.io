@@ -113,7 +113,7 @@ function render() {
     (!state.type || t.k === state.type) &&
     (!state.maker || (state.maker === "ms") === t.m) &&
     (!state.price || (state.price === "tier") === Boolean(t.f)) &&
-    words.every(w => (t.n + " " + t.c.map(c => c[0]).join(" ") + " " + t.d + " " + t.u + " " + t.t.join(" ") + " " + (t.i || []).join(" ")).toLowerCase().includes(w)));
+    words.every(w => (t.n + " " + t.c.map(c => c[0]).join(" ") + " " + t.d + " " + t.u + " " + t.t.join(" ") + " " + t.k + " " + (t.i || []).join(" ")).toLowerCase().includes(w)));
   // Each pill counts the tools left if it is picked too, and one that would leave none is switched off
   pills.forEach(b => {
     const on = picked.has(b.value), left = shown.filter(t => t.t.includes(b.value)).length;
