@@ -1,11 +1,12 @@
 # Windows tools
 
-682 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+692 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - 1Remote | https://1remote.github.io/ | Launch and organise RDP, SSH and other remote sessions. | Desktop app | Install or run it
 - AaronLocker V2 | https://github.com/AaronMargosis/AaronLockerV2 | Allow only trusted programs to run, using AppLocker. | PowerShell | Install or run it
+- aas-sign | https://github.com/skeeto/aas-sign | Sign Windows programs with Azure Artifact Signing. | Command line | Install or run it
 - Account Lockout and Management Tools | https://www.microsoft.com/en-us/download/details.aspx?id=18465 | Find out why Active Directory accounts get locked out. | Desktop app | Install or run it
 - ACME-ADCS Server | https://github.com/glatzert/ACME-Server-ADCS | Issue certificates automatically from your own Windows certificate authority. | Desktop app | Install or run it
 - Action1 | https://www.action1.com/free-edition/ | Patch and manage Windows computers from the cloud. | Web | Install or run it | Free tier: Free for the first 200 endpoints
@@ -79,6 +80,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AutopilotSnap | https://autopilotsnap.msnugget.com/ | Turn an Autopilot QR code into a CSV. | Web | Paste or type: not tested
 - AutoRuns PowerShell module | https://www.powershellgallery.com/packages/AutoRuns | List everything that starts with Windows. | PowerShell | Install or run it
 - AVD Feed + Connect | https://github.com/shakeelosmani/avd_feed_connect | Connect to Azure Virtual Desktop and Windows 365 from Linux. | Desktop app | Install or run it
+- Azure IoT Edge for Linux on Windows | https://github.com/Azure/iotedge-eflow | Run Azure IoT Edge Linux modules on a Windows device. | PowerShell | Install or run it
 - AzureSignTool | https://github.com/vcsjones/AzureSignTool | Sign Windows files with a certificate held in Azure Key Vault. | Command line | Install or run it
 - BastionFlow | https://github.com/ypoulis-hub/BastionFlow | Connect to Azure machines through Bastion with Entra sign-in. | Desktop app | Install or run it
 - Baulk | https://github.com/baulk/baulk | A small portable package manager for Windows. | Command line | Install or run it
@@ -152,6 +154,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Driver Store Manager | https://github.com/villepispa/driver-store-manager | Find and remove old drivers. | PowerShell | Install or run it
 - DriverManagement | https://www.powershellgallery.com/packages/DriverManagement | Update drivers on Dell and Lenovo PCs. | PowerShell | Install or run it
 - dsregcmd Reader | https://endpointweekly.com/tools/dsregcmd-reader.html | Explain dsregcmd output in plain English. | Web | Paste or type: not tested
+- Edge Policy Manager | https://github.com/NXY666/EdgePolicyManager | Set Microsoft Edge policies from a simple window. | Desktop app | Install or run it
 - Edit | https://github.com/microsoft/edit | Edit text files in the terminal. | Command line | Install or run it
 - EguibarIT | https://github.com/vreguibar/EguibarIT | Build a tiered admin model in Active Directory. | PowerShell | Install or run it
 - Endpoint Toolbelt | https://github.com/soulbit-nl/endpoint-toolbelt | Lets staff fix common app install and Windows problems on Intune devices themselves. | Desktop app | Install or run it
@@ -374,6 +377,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PassFiltEx | https://github.com/ryanries/PassFiltEx | Block bad passwords in Active Directory using your own word list. | Desktop app | Install or run it
 - PasswordSolution | https://www.powershellgallery.com/packages/PasswordSolution | Email people before their passwords expire. | PowerShell | Install or run it | Can change your tenant
 - PATHS | https://github.com/ElektroStudios/PATHS-a-command-line-app-to-manage-PATH-environment | Add, remove and clean up Windows PATH entries. | Command line | Install or run it
+- pcenter | https://github.com/prof18/pcenter-cli | Publish and update Microsoft Store apps from the command line. | Command line | Install or run it | Can change your tenant
 - Peek (process and lock viewer) | https://github.com/Harukafly/Peek | Find which program is locking a file. | Desktop app | Install or run it
 - PermissionScope | https://github.com/MukaSanches/PermissionScope | See who can open a Windows folder, and why. | Desktop app | Install or run it
 - PhoenixPE | https://github.com/PhoenixPE/PhoenixPE | Build a Windows rescue disc or USB. | Desktop app | Install or run it
@@ -438,6 +442,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - rdpwall | https://github.com/aliforever/rdpwall | Block addresses that keep failing to sign in over Remote Desktop. | Command line | Install or run it
 - Rebuild-WinREPartition | https://github.com/5a9awneh/Rebuild-WinREPartition | Rebuild a missing Windows recovery partition through Intune. | PowerShell | Install or run it
 - RECmd | https://github.com/EricZimmerman/RECmd | Search and export registry files from the command line. | Command line | Install or run it
+- ReFS Snapshots | https://github.com/microsoft/ReFSSnapshots | Manage snapshots on Windows drives that use ReFS. | PowerShell | Install or run it
 - REG2PS | https://reg2ps.azurewebsites.net/ | Convert registry files to PowerShell. | Web | Paste or type: sends to its server
 - Remmina | https://remmina.org | Connect to Windows PCs from Linux. | Desktop app | Install or run it
 - Remote Server Administration Tools | https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools | Manage Active Directory, DNS and other server roles from your PC. | Desktop app | Install or run it
@@ -512,6 +517,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - TBOK Win11 Optimizer | https://github.com/TheBeardofKnowledge/TBOK-Win11Optimizer | Clean up Windows 11 for work PCs. | Command line | Install or run it
 - TeamViewer Cleanup Tool | https://github.com/RatioJuris/TeamViewer-Cleanup-Tool | Remove everything TeamViewer leaves behind on Windows. | Desktop app | Install or run it
 - Terminals | https://github.com/Terminals-Origin/Terminals | Keep many Remote Desktop and SSH sessions in tabs. | Desktop app | Install or run it
+- Test-NetHLK | https://github.com/microsoft/Test-NetHLK | Check that network adapters and switches meet the requirements for Azure Local. | PowerShell | Install or run it
 - Testimo | https://github.com/EvotecIT/Testimo | Run a set of health and security checks against Active Directory. | PowerShell | Install or run it
 - Text Grab | https://github.com/TheJoeFin/Text-Grab | Copy text from anything on your screen. | Desktop app | Install or run it
 - Textify | https://github.com/m417z/Textify | Copy text from windows that don't allow it. | Desktop app | Install or run it
@@ -550,6 +556,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - VS Code Remote Development | https://github.com/microsoft/vscode-remote-release | Work in WSL, containers and remote machines from VS Code. | Editor extension | Install or run it
 - VS Linux Debugger | https://github.com/SuessLabs/VsLinuxDebug | Debug .NET apps on Linux from Visual Studio. | Editor extension | Install or run it
 - w11arm_esd2iso | https://github.com/Technogeezer50/esd2iso | Build a Windows 11 ARM ISO from Microsoft's own files. | Command line | Install or run it
+- W365 Connectivity Tool | https://github.com/PaulCollinge/W365ConnectivityTool | Test a PC's network connection to Windows 365 and Azure Virtual Desktop. | Desktop app | Install or run it
 - WAU Settings GUI | https://github.com/KnifMelti/WAU-Settings-GUI | Change every Winget-AutoUpdate setting from a window. | Desktop app | Install or run it
 - WDAC Framework | https://github.com/NathanJepson/WDAC-Framework | Create and roll out Windows application control policies. | PowerShell | Install or run it
 - Web Deploy | https://learn.microsoft.com/en-us/iis/publish/using-web-deploy/introduction-to-web-deploy | Publish and copy websites between IIS servers. | Command line | Install or run it
@@ -580,6 +587,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Windows AirPrint Bridge | https://github.com/salmanasmat/Windows-AirPrint-Bridge | Print from Apple devices to any Windows printer. | Command line | Install or run it
 - Windows App Development CLI | https://github.com/microsoft/winappCli | Set up, package and sign Windows apps from a terminal. | Command line | Install or run it
 - Windows App for Linux | https://github.com/mariuszkopowski/WindowsAppForLinux | Use Windows 365 and Azure Virtual Desktop in a Linux app. | Desktop app | Install or run it
+- Windows App Kiosk | https://github.com/Azure/WindowsAppKiosk | Lock down a Windows PC so it only opens Azure Virtual Desktop or Windows 365. | PowerShell | Install or run it
 - Windows App Updater | https://github.com/ilukezippo/Windows-App-Updater | Update installed Windows apps in one click. | Desktop app | Install or run it
 - Windows Backup Restore Tool | https://github.com/abdullah-erturk/Windows-Backup-Restore-Tool | Back up and restore a Windows installation. | Desktop app | Install or run it
 - Windows Diagnostics Toolkit | https://github.com/0x0bug/windows-diagnostics-toolkit | Create security, speed and crash reports for a PC. | PowerShell | Install or run it
@@ -589,6 +597,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Windows Imaging Tools | https://github.com/cloudbase/windows-imaging-tools | Build Windows images for Hyper-V, KVM and VMware. | PowerShell | Install or run it
 - Windows in Docker | https://github.com/dockur/windows | Run Windows inside a Docker container. | Command line | Install or run it
 - Windows ISO Downloader | https://msdl.tech-latest.com/ | Get official Windows ISO files directly from Microsoft's servers. | Web | No access or data needed
+- Windows ISO Updater | https://github.com/bryceforsm/Windows-ISO-Updater | Add the latest updates to a Windows installation ISO. | PowerShell | Install or run it
 - Windows LAPS Self‑Service Portal | https://headsinthecloud.blog/2026/03/02/windows-laps-self-service-portal/ | Let users retrieve local admin passwords securely. | Web | Install or run it | Can change your tenant
 - Windows Management MCP Server | https://github.com/AhmedLaminou/windows-mcp-server | Let an AI assistant diagnose and tidy a Windows PC. | AI agent tool | Install or run it
 - Windows Post-Install Script Generator | https://kaic.me/win-post-install | Choose apps and settings and get a setup script for a new PC. | Web | No access or data needed
@@ -657,6 +666,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - WorkloadTools | https://github.com/spaghettidba/WorkloadTools | Capture a SQL Server workload and replay it elsewhere to compare. | Command line | Install or run it
 - WrapTune | https://github.com/thefinder808/WrapTune | Make .intunewin packages from a simple window. | Desktop app | Install or run it
 - WSBBuilder | https://github.com/MojtabaTajik/WSBBuilder | Make Windows Sandbox configuration files without writing XML. | Desktop app | Install or run it
+- WSL Commander | https://github.com/hpconcept/wsl-commander | Manage your Windows Subsystem for Linux distributions from one window. | Desktop app | Install or run it
 - WSL Container Desktop | https://github.com/mhackermsft/wslcontainerdesktop | Manage WSL's built-in Linux containers from a window. | Desktop app | Install or run it
 - WSL Dashboard | https://www.wslui.com/ | Manage WSL distributions from a lightweight dashboard. | Desktop app | Install or run it
 - WSL for VS Code | https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl | Open and edit projects inside Windows Subsystem for Linux. | Editor extension | Install or run it

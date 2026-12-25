@@ -1,6 +1,6 @@
 # SQL Server tools
 
-149 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+155 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -8,6 +8,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AI SQL Tuner Index Tuner | https://github.com/AI-SQL-Tuner/aisqltuner-index-tuner | Get AI index suggestions from a stored procedure in SQL Server. | Command line | Install or run it
 - Analysis Services Projects | https://marketplace.visualstudio.com/items?itemName=ProBITools.MicrosoftAnalysisServicesModelingProjects2022 | Design Analysis Services models in Visual Studio. | Editor extension | Install or run it
 - Axial SQL Tools | https://github.com/Axial-SQL/AxialSqlTools | Add productivity features to SQL Server Management Studio. | Editor extension | Install or run it
+- Azure SQL best practices skill | https://github.com/amthomas46/azure-sql-best-practices | Teaches an AI assistant to check Azure SQL databases against best practice. | AI agent tool | Install or run it
 - Azure SQL Connectivity Checker | https://github.com/Azure/SQL-Connectivity-Checker | Find out why a machine can't connect to Azure SQL. | PowerShell | Install or run it
 - Azure SQL Deploy | https://github.com/Azure/sql-action | Deploy database changes from GitHub. | Command line | Install or run it | Can change your tenant
 - BarSQL | https://github.com/Bare7a/BarSQL | Query and browse SQL Server and other databases. | Desktop app | Install or run it
@@ -29,6 +30,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - DbaClientX | https://github.com/EvotecIT/DbaClientX | Run SQL Server queries from PowerShell. | PowerShell | Install or run it
 - dbaclone | https://github.com/dataplat/dbaclone | Make small, quick copies of SQL Server databases for testing. | PowerShell | Install or run it
 - dbatools | https://dbatools.io/ | Migrate, back up, test and manage SQL Server from PowerShell. | PowerShell | Install or run it
+- dbatools MCP Server | https://github.com/dataplat/dbatools-mcp-server | Let an AI assistant manage SQL Server with dbatools. | AI agent tool | Install or run it
 - DBCode | https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode | Browse, query and edit SQL Server and other databases in VS Code. | Editor extension | Install or run it | Free tier: Core features are free, including for commercial use. Paid plans add more
 - dbForge SQL Complete Express | https://marketplace.visualstudio.com/items?itemName=DevartSoftware.dbForgeSQLCompleteExpress | T-SQL completion and basic formatting for SSMS and Visual Studio. | Editor extension | Install or run it | Free tier: The Express edition is free. Paid editions add more
 - DbGate | https://github.com/dbgate/dbgate | Manage SQL Server and many other databases. | Desktop app | Install or run it | Free tier: Community edition. Paid version adds more
@@ -45,6 +47,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ExpressProfiler | https://github.com/OleksiiKovalov/expressprofiler | A small, simple replacement for SQL Server Profiler. | Desktop app | Install or run it
 - Fabric Data Warehouse CLI and MCP | https://github.com/sdebruyn/fabric-dw-mcp-cli | Manage and query Fabric data warehouses. | Command line | Install or run it | Can change your tenant
 - Fabric Data Warehouse MCP Server | https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server | Let an AI assistant run T-SQL against a Fabric warehouse. | AI agent tool | Needs a sign-in | Can change your tenant
+- gossms | https://github.com/radix29/gossms | Manage SQL Server from Windows, macOS or Linux. | Command line | Install or run it
 - Harlequin | https://github.com/tconbeer/harlequin | Write and run SQL in a terminal. | Command line | Install or run it
 - HeidiSQL | https://github.com/HeidiSQL/HeidiSQL | Manage SQL Server and other databases with a light app. | Desktop app | Install or run it
 - IDERA free tools | https://www.idera.com/productssolutions/freetools/ | Small tools for checking, tuning and searching SQL Server. | Desktop app | Install or run it | Includes: PowerShell Scripts for SQL Server, Rapid Database Extractor, SQL Check, SQL Column Search, SQL Data Profiler, SQL Fragmentation Analyzer, SQL Permissions Extractor, SQL Powershell Plus, SQL Query Generator, SQL Query Optimizer, SQL Query Store Optimizer, SQL Schema Generator
@@ -107,12 +110,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SQL Server Integration Services Projects | https://marketplace.visualstudio.com/items?itemName=SSIS.MicrosoftDataToolsIntegrationServices | Design SSIS packages in Visual Studio. | Editor extension | Install or run it
 - SQL Server Maintenance Solution | https://ola.hallengren.com/ | Back up, check and tune SQL Server databases on a schedule. | Command line | Install or run it | Can change your tenant
 - SQL Server Management Studio | https://learn.microsoft.com/en-us/ssms/install/install | Manage SQL Server and Azure SQL and write queries. | Desktop app | Install or run it | Can change your tenant
+- SQL Server MCP by TrainerRoad | https://github.com/trainerroad/mcp-sqlserver | Let an AI assistant read SQL Server, with Entra sign-in and no changes allowed. | AI agent tool | Install or run it
 - SQL Server MCP server (aadversteeg) | https://github.com/aadversteeg/mssqlclient-mcp-server | Let an AI assistant explore and query SQL Server. | AI agent tool | Install or run it
 - SQL Server MCP server (Aaronontheweb) | https://github.com/Aaronontheweb/mssql-mcp | Let an AI assistant query SQL Server. | AI agent tool | Install or run it
 - SQL Server MCP server (ConnorBritain) | https://github.com/ConnorBritain/mssql-mcp-server | Give AI assistants controlled access to several SQL Servers. | AI agent tool | Install or run it
 - SQL Server MCP server (Ian Cowley) | https://github.com/ian-cowley/MCPSqlServer | Let an AI assistant work with SQL Server. | AI agent tool | Install or run it
 - SQL Server Metadata Toolkit | https://github.com/keif888/SQLServerMetadata | Map how databases, SSIS packages and reports depend on each other. | Desktop app | Install or run it
 - SQL Server Migration Assistant | https://learn.microsoft.com/en-us/sql/ssma/sql-server-migration-assistant | Move Oracle, MySQL, Access and other databases to SQL Server. | Desktop app | Install or run it
+- SQL Server on Kubernetes operator | https://github.com/nocentino/sql-on-k8s-operator | Set up and run SQL Server availability groups on Kubernetes. | Command line | Install or run it
 - SQL Server Performance Monitor | https://github.com/erikdarlingdata/PerformanceMonitor | Monitor SQL Server performance, with alerts and query plans. | Desktop app | Install or run it
 - SQL Server PowerShell | https://learn.microsoft.com/en-us/powershell/sql-server/sql-server-powershell | Manage SQL Server from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - SQL Server Profiler Tool | https://marketplace.visualstudio.com/items?itemName=epolicardo.sql-server-profiler-tool | Capture SQL Server queries live using Extended Events. | Editor extension | Install or run it
@@ -148,6 +153,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - T-SQL Step Debugger | https://marketplace.visualstudio.com/items?itemName=ibaxo.tsql-step-debugger | Step through T-SQL scripts and stored procedures. | Editor extension | Install or run it
 - TaskUnZip for SSIS | https://github.com/goldfix/TaskUnZip-for-SSIS | Zip and unzip files in Integration Services. | Editor extension | Install or run it
 - TDSProxy | https://github.com/tech-software/TDSProxy | Control sign-in to SQL Server through a proxy. | Command line | Install or run it
+- Terraform provider for SQL Server | https://github.com/muecahit94/terraform-provider-mssql | Manage SQL Server and Azure SQL databases, users and permissions with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - TSQLLint | https://github.com/tsqllint/tsqllint | Check T-SQL code for mistakes and bad habits. | Command line | Install or run it
 - TSQLLint for VS Code | https://github.com/tsqllint/tsqllint-vscode-extension | Check T-SQL scripts for problems in VS Code. | Editor extension | Install or run it
 - UnpackDacPac | https://github.com/devlead/UnpackDacPac | Create a deployment script from a dacpac without a database. | Command line | Install or run it

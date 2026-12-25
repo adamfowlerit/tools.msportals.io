@@ -1,11 +1,12 @@
 # Exchange tools
 
-62 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+64 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - Adjutant | https://github.com/MarimerLLC/adjutant | Give an AI assistant mail, calendars and contacts from several accounts. | AI agent tool | Needs a sign-in
 - AdminToolbox | https://www.powershellgallery.com/packages/AdminToolbox | A set of everyday admin commands. | PowerShell | Install or run it | Can change your tenant
+- azureSMTPwithOAuth | https://github.com/mmalcek/azureSMTPwithOAuth | Let old apps and devices that only know SMTP send mail through Microsoft 365. | Command line | Install or run it
 - CalCheck | https://www.microsoft.com/en-us/download/details.aspx?id=28786 | Check an Outlook calendar for damaged items and other problems. | Command line | Install or run it
 - CleanHeader | https://chromewebstore.google.com/detail/pohhaojbkjkidgkckimnllekcdegejpo | Read email headers and see why a message failed or was delayed. | Browser extension | Install or run it
 - CodeTwo free tools | https://www.codetwo.com/freeware/ | Back up Microsoft 365 data and bulk load staff photos. | Desktop app | Install or run it | Can change your tenant | Includes: Active Directory Photos, Backup for Office 365, User Photos for Office 365
@@ -63,6 +64,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - ScanRelay | https://scanrelay.infinihash.com/ | Keep scan-to-email working without basic authentication. | Command line | Install or run it
 - SeanShares Microsoft 365 tools | https://seanshares.com/microsoft-365-tools/ | Check tenant names, decode licence SKUs, read email headers and look up sign-in errors. | Web | Paste or type: not tested | Includes: AADSTS Error Code Lookup, M365 Graph Permissions Lookup, M365 License SKU Lookup, Microsoft 365 Email Header Analyzer, Microsoft 365 Tenant Name Check
 - Set-OutlookSignatures | https://set-outlooksignatures.com/ | Give everyone the right Outlook signature from central templates. | PowerShell | Install or run it | Free tier: The free version covers classic Outlook for Windows
+- Show-AntiSpoof | https://github.com/dmstork/Show-AntiSpoof | Check SPF and DMARC for every accepted domain in Exchange. | PowerShell | Install or run it
 - SignaturePortal | https://github.com/finezzo/signature-portal | Manage everyone's Outlook email signatures from your own server. | Web | Install or run it
 - SMTP OAuth Relay | https://justiniven.github.io/smtp-oauth-relay/ | Let printers and older apps send mail through Microsoft 365 without basic authentication. | Command line | Install or run it
 - SMTP2Graph | https://www.smtp2graph.com/ | Relay mail from printers and older apps through Microsoft 365. | Desktop app | Install or run it

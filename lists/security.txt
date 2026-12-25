@@ -1,12 +1,13 @@
 # Security tools
 
-316 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+325 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - 365Inspect | https://github.com/soteria-security/365Inspect | Check a Microsoft 365 tenant's security and get a report. | PowerShell | Install or run it
 - AADInternals OSINT | https://osint.aadinternals.com/ | Public information about a tenant, looked up from its domain. | Web | Needs a sign-in
 - AaronLocker V2 | https://github.com/AaronMargosis/AaronLockerV2 | Allow only trusted programs to run, using AppLocker. | PowerShell | Install or run it
+- aas-sign | https://github.com/skeeto/aas-sign | Sign Windows programs with Azure Artifact Signing. | Command line | Install or run it
 - Account Lockout and Management Tools | https://www.microsoft.com/en-us/download/details.aspx?id=18465 | Find out why Active Directory accounts get locked out. | Desktop app | Install or run it
 - ACME-ADCS Server | https://github.com/glatzert/ACME-Server-ADCS | Issue certificates automatically from your own Windows certificate authority. | Desktop app | Install or run it
 - acme-dns-azure | https://github.com/ZEISS/acme-dns-azure | Renew certificates automatically using Azure DNS and Key Vault. | Command line | Install or run it | Can change your tenant
@@ -56,6 +57,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - CA-PowerToys | https://github.com/hugobatista/zerotrust-ca-powertoys | Export, import and document Conditional Access policies. | Command line | Install or run it | Can change your tenant
 - CaPolice | https://github.com/svrooij/CaPolice | Keep Conditional Access policies in version control and deploy them from there. | PowerShell | Install or run it | Can change your tenant
 - Cayosoft Guardian Protector | https://www.cayosoft.com/products/guardian/guardian-protector/ | Watch Active Directory, Entra and Microsoft 365 for risky changes and threats. | Desktop app | Install or run it | Free tier: Monitoring and alerts are free. Undoing changes needs a paid product
+- cert-manager Key Vault Syncer | https://github.com/jiriwetter/cert-manager-kv-syncer | Copy certificates from Kubernetes into Azure Key Vault automatically. | Command line | Install or run it | Can change your tenant
 - CertAdmin | https://www.powershellgallery.com/packages/CertAdmin | Manage server certificates and who can use them. | PowerShell | Install or run it
 - Check | https://check.tech/ | Warns people when a page is imitating the Microsoft 365 sign-in. | Browser extension | Install or run it
 - Check UEFI Secure Boot Variables | https://github.com/cjee21/Check-UEFISecureBootVariables | See whether a PC has the updated Secure Boot certificates. | PowerShell | Install or run it
@@ -63,6 +65,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Checkov | https://github.com/bridgecrewio/checkov | Find misconfigurations in infrastructure code. | Command line | Install or run it
 - CleanHeader | https://chromewebstore.google.com/detail/pohhaojbkjkidgkckimnllekcdegejpo | Read email headers and see why a message failed or was delayed. | Browser extension | Install or run it
 - Cloud Custodian | https://github.com/cloud-custodian/cloud-custodian | Write rules that find and fix risky or wasteful cloud resources. | Command line | Install or run it | Can change your tenant
+- cloud-sec-auditor | https://github.com/liuxiaomingskm/cloud-sec-auditor | Check Terraform plans and exported Azure settings for security problems. | Command line | Install or run it
+- CloudGuard | https://github.com/CyberSunil/CloudGuard | Review the security settings of Azure and other clouds, and track each problem until it's fixed. | Command line | Install or run it
+- CloudTwin | https://github.com/workflow-builder/orbiq-cloudtwin | Map Azure and other cloud resources, and see what's open to the internet. | Command line | Install or run it
 - Collect-MemoryDump | https://github.com/LETHAL-FORENSICS/Collect-MemoryDump | Capture memory from a live Windows PC as evidence. | PowerShell | Install or run it
 - Conditional Access Blueprint | https://www.jbaes.be/Conditional-Access-Blueprint | A starting set of Conditional Access policies. | Web | No access or data needed
 - Conditional Access Policy Reviewer | https://github.com/ChiefW0mbat505/ConditionalPolReviewer | Review Conditional Access policies and MFA coverage. | PowerShell | Install or run it
@@ -146,10 +151,12 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune Guardian | https://intuneguardian.com/ | Browse audit events and admin changes. | Web | Needs a sign-in
 - IntuneLaps | https://github.com/0125joel/IntuneLaps | Look up the Windows LAPS password for an Intune device. | PowerShell | Install or run it
 - IPBan | https://github.com/DigitalRuby/IPBan | Block repeated failed sign-ins to RDP, Exchange and SQL Server. | Desktop app | Install or run it | Free tier: The basic version is free. Pro is a paid upgrade
+- ittcsecscan | https://github.com/ittcsec/ittcsecscan-public | Find security problems in Azure and other clouds, and how an attacker could combine them. | Command line | Install or run it
 - Jsign | https://github.com/ebourg/jsign | Sign Windows files and scripts from any system, including with Azure Key Vault. | Command line | Install or run it
 - Kansa | https://github.com/davehull/Kansa | Collect incident response data from many Windows PCs at once. | PowerShell | Install or run it
 - KeePassPasskey | https://github.com/yusei36/KeePassPasskey | Store Windows 11 passkeys in KeePass. | Desktop app | Install or run it
 - Kerberos Crypto tools | https://github.com/microsoft/Kerberos-Crypto | Find accounts and devices still using weak Kerberos encryption. | PowerShell | Install or run it
+- keyvault-certsync | https://github.com/carahsoft/keyvault-certsync | Put certificates from Azure Key Vault onto Windows and Linux servers. | Command line | Install or run it
 - KQL Assistant | https://marketplace.visualstudio.com/items?itemName=petstuk.kql-assistant | Check KQL queries offline for errors and cost. | Editor extension | Install or run it
 - KQL Search | https://www.kqlsearch.com/ | Search published KQL queries. | Web | No access or data needed
 - KQLab | https://vinsk0h.github.io/KQLab/ | Self-hosted library for saving, tagging and sharing KQL queries. | Web | Install or run it
@@ -268,6 +275,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Sentinel As Code | https://github.com/noodlemctwoodle/Sentinel-As-Code | Deploy and maintain a Microsoft Sentinel setup from a pipeline. | Command line | Install or run it | Can change your tenant
 - Sentinel Custom Ingestion Audit Tool | https://github.com/rohit8096-ag/sentinel-ingestion-analyzer | Find out what feeds each custom table in Microsoft Sentinel. | PowerShell | Install or run it
 - Sentinel LogSeeder | https://github.com/javiersoriano/sentinel-logseeder | Fill a test Sentinel workspace with realistic sample logs. | PowerShell | Install or run it | Can change your tenant
+- Sentinel Lookout | https://github.com/0xrick-dev/Sentinel_Lookout | See which Azure logs aren't reaching Microsoft Sentinel. | PowerShell | Install or run it
 - Sentinel MITRE ATT&CK Coverage Analyzer | https://github.com/rohit8096-ag/sentinel-mitre-analyzer | See which attack techniques your Sentinel rules cover. | PowerShell | Install or run it
 - Sentinel Onboarding Planner | https://github.com/mariavaladas/sentinel-onboarding-planner | Plan a Sentinel rollout and its data sources. | Web | Access not checked
 - Sentinel Pester Framework | https://github.com/f-bader/SentinelPesterFramework | Test your Sentinel setup with PowerShell. | PowerShell | Install or run it
@@ -275,6 +283,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SentinelARConverter | https://github.com/f-bader/SentinelARConverter | Convert Microsoft Sentinel analytics rules between YAML and ARM templates. | PowerShell | Install or run it
 - SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
 - SharePoint Smart Permissions | https://github.com/sregan1/SharePoint-Smart-Permissions | Let site owners see who has access to what. | Web | Install or run it
+- Show-AntiSpoof | https://github.com/dmstork/Show-AntiSpoof | Check SPF and DMARC for every accepted domain in Exchange. | PowerShell | Install or run it
 - SIGMA Rule Generator | https://wadforth.github.io/sigma-generator/ | Build Sigma rules and convert them to KQL. | Web | No access or data needed
 - Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: not tested | Free tier: The site also has paid plans
 - Sign-in Log Analyzer | https://a2z.tools/entra-sign-in-log-analyzer | Summarise sign-in failures and locations. | Web | Paste or type: not tested | Free tier: The site also has paid plans

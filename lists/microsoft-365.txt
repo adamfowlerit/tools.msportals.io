@@ -1,12 +1,13 @@
 # Microsoft 365 tools
 
-229 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+237 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - 365AutomatedLab | https://www.powershellgallery.com/packages/365AutomatedLab | Fill a Microsoft 365 test tenant with users and groups. | PowerShell | Install or run it | Can change your tenant
 - 365Inspect | https://github.com/soteria-security/365Inspect | Check a Microsoft 365 tenant's security and get a report. | PowerShell | Install or run it
 - a365cli | https://github.com/sozercan/a365cli | Work with mail, Teams, Planner and more from a terminal. | Command line | Install or run it | Can change your tenant
+- Access VCS MCP | https://github.com/joyfullservice/msaccess-vcs-mcp | Let an AI assistant put Access databases under version control. | AI agent tool | Install or run it
 - Adjutant | https://github.com/MarimerLLC/adjutant | Give an AI assistant mail, calendars and contacts from several accounts. | AI agent tool | Needs a sign-in
 - Admin Roles Builder | https://www.tiagoscarvalho.com/security-compliance/microsoft-365-admin-roles-builder-2026 | Design a least privilege admin role model. | Web | No access or data needed
 - AdminDroid AI Assistant | https://admindroid.com/admindroid-ai-assistant-m365 | Ask questions about Microsoft 365 and run admin tasks in plain English. | AI agent tool | Install or run it | Can change your tenant
@@ -26,6 +27,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Estate Viewer | https://github.com/cloudwithusamah/AEV | See Microsoft 365, Entra, Intune and Azure in one window. | Desktop app | Install or run it
 - Azure icons for draw.io | https://github.com/dwarfered/azure-architecture-icons-for-drawio | Azure and Microsoft 365 icon libraries that load straight into draw.io. | Web | No access or data needed
 - Azure.Admin.Console | https://github.com/ChendrayanV/Azure.Admin.Console | Assess and report on Azure, Microsoft 365 and Azure DevOps. | PowerShell | Install or run it
+- azureSMTPwithOAuth | https://github.com/mmalcek/azureSMTPwithOAuth | Let old apps and devices that only know SMTP send mail through Microsoft 365. | Command line | Install or run it
 - Barretta | https://marketplace.visualstudio.com/items?itemName=Mikoshiba-Kyu.vscode-barretta | Write Excel VBA in VS Code and sync it with a workbook. | Editor extension | Install or run it
 - CalCheck | https://www.microsoft.com/en-us/download/details.aspx?id=28786 | Check an Outlook calendar for damaged items and other problems. | Command line | Install or run it
 - Canvas, Atlas and Outline tools | https://github.com/SanthoshSivarajan | PowerShell tools that document and map Active Directory, Entra, Intune, Defender and Microsoft 365. | PowerShell | Install or run it | Includes: ADAtlas, ADCanvas, ADLens, ADObjectCanvas, ADOutline, AttackPathCanvas, DefenderCanvas, DelegationCanvas, EntraIDCanvas, GPOOutline, IntuneCanvas, M365Canvas, NHICanvas, ZeroTrustCanvas
@@ -75,6 +77,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Greybeard | https://github.com/OpenAdminOS/greybeard | Skills that give your AI assistant Microsoft 365, Intune and Entra admin knowledge. | AI agent tool | Install or run it
 - Guerrilla | https://github.com/jimrtyler/Guerrilla | Read-only security assessment of Active Directory, Entra ID and Microsoft 365. | PowerShell | Install or run it
 - Hawk | https://github.com/T0pCyber/hawk | Collect Microsoft 365 log evidence when you suspect an account is compromised. | PowerShell | Install or run it
+- IMDF Builder for Microsoft Places | https://github.com/loryanstrant/IMDF-Builder-for-Places | Turn floor plans into the map files Microsoft Places needs. | Web | Install or run it
 - ImportExcel | https://github.com/dfinke/ImportExcel | Read and write Excel files from PowerShell without Excel. | PowerShell | Install or run it
 - ImRizwan developer tools | https://imrizwan.com/tools | Utilities for SharePoint, SPFx, Power Platform and Microsoft 365 developers. | Web | Paste or type: not tested | Includes: Adaptive Card AI Generator, CAML Query Builder, Graph API Explorer Lite, JSON Column Formatter, M365 Architecture Canvas, Permission Matrix Generator, PnP PowerShell Generator, Power Automate Expressions, Power Automate HTML Table Styler, REST API Builder, SharePoint & Power Platform Error Decoder, Site Script Generator
 - Install Office | https://github.com/farag2/Install-Office | Download and install only the Office apps you choose. | PowerShell | Install or run it
@@ -112,6 +115,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - MarkItDown | https://github.com/microsoft/markitdown | Convert Office files, PDFs and more to Markdown. | Command line | Install or run it
 - MCD | https://mcd.msnugget.com/ | Roadmap dashboard with product timelines. | Web | No access or data needed
 - MCP servers for Office | https://github.com/dosev-ai/mcp-office | Let an AI assistant work with Office files on your computer. | AI agent tool | Install or run it
+- MCP-Access | https://github.com/unmateria/MCP-Access | Let an AI assistant edit VBA code and forms in an Access database. | AI agent tool | Install or run it
 - mDriveOOo | https://github.com/prrvchr/mDriveOOo | Open OneDrive files directly in LibreOffice. | Editor extension | Install or run it | Can change your tenant
 - Message Center Agent Skill | https://skills.sh/merill/mc/microsoft-365-message-center-archive | Lets an AI agent search Message Center and Roadmap posts. | AI agent tool | Install or run it
 - Message Center Archive | https://mc.merill.net/ | Search past message center posts and roadmap items. | Web | Sign-in optional
@@ -133,6 +137,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 provider (Deployment Theory) | https://github.com/deploymenttheory/terraform-provider-microsoft365 | Manage Microsoft 365 settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft 365 provider (TerraProvider) | https://github.com/terraprovider/terraform-provider-microsoft365wp | Manage Intune and Entra settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft 365 Visual Roadmap | https://m365vr.gorzelany.net/ | The Microsoft 365 roadmap shown visually. | Web | No access or data needed
+- Microsoft Access AI skill | https://github.com/paramountsoftware/ms-access-ai-skill | Teaches an AI assistant to create and edit Access databases. | AI agent tool | Install or run it
 - Microsoft Cloud Logos | http://www.mscloudlogos.com/ | Current and past logos for Microsoft cloud products. | Web | No access or data needed
 - Microsoft Copilot Insights | https://github.com/loryanstrant/MicrosoftCopilot-Insights | Report on who uses Microsoft 365 Copilot and what it costs. | Web | Install or run it
 - Microsoft Docs X-Ray | https://microsoftx.com/ | See what changed on a Microsoft Learn page. | Web | No access or data needed
@@ -200,6 +205,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SeanShares Microsoft 365 tools | https://seanshares.com/microsoft-365-tools/ | Check tenant names, decode licence SKUs, read email headers and look up sign-in errors. | Web | Paste or type: not tested | Includes: AADSTS Error Code Lookup, M365 Graph Permissions Lookup, M365 License SKU Lookup, Microsoft 365 Email Header Analyzer, Microsoft 365 Tenant Name Check
 - Search aka.ms | https://akams.fyi/ | Search Microsoft aka.ms short links. | Web | No access or data needed
 - Set-OutlookSignatures | https://set-outlooksignatures.com/ | Give everyone the right Outlook signature from central templates. | PowerShell | Install or run it | Free tier: The free version covers classic Outlook for Windows
+- SharePoint for DuckDB | https://github.com/DataZooDE/duckdb-sharepoint | Query and update SharePoint lists and Excel workbooks with SQL. | Command line | Install or run it | Can change your tenant
 - SharePoint Migration Tool | https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool | Move SharePoint Server sites and file shares to Microsoft 365. | Desktop app | Install or run it | Can change your tenant
 - SignaturePortal | https://github.com/finezzo/signature-portal | Manage everyone's Outlook email signatures from your own server. | Web | Install or run it
 - SimpleList | https://github.com/aiguoli/SimpleList | Manage files in OneDrive and other cloud storage. | Desktop app | Install or run it | Can change your tenant
@@ -219,6 +225,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
 - Vex | https://github.com/CodeOne45/vex-tui | View and edit Excel and CSV files in a terminal. | Command line | Install or run it
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
+- Visio Automation skill | https://github.com/renzo1031/visio-automation-skill | Teaches an AI assistant to control Visio, including its shapes and connectors. | AI agent tool | Install or run it
+- Visio COM skill | https://github.com/WUXU-Tech/visio-com-skill | Teaches an AI assistant to make editable Visio diagrams. | AI agent tool | Install or run it
 - Visio Desktop MCP Server | https://github.com/microsoft/Visio-Desktop-MCP-Server | Let an AI assistant create and edit Visio diagrams. | AI agent tool | Install or run it
 - WinApps | https://github.com/winapps-org/winapps | Run Windows apps such as Microsoft Office on a Linux desktop. | Command line | Install or run it
 - Work IQ Dev Tools | https://github.com/microsoft/wiqd | Build, test and publish plugins for Microsoft 365 Copilot. | Command line | Install or run it | Can change your tenant

@@ -1,10 +1,11 @@
 # Copilot and AI tools
 
-228 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+239 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
 - a365cli | https://github.com/sozercan/a365cli | Work with mail, Teams, Planner and more from a terminal. | Command line | Install or run it | Can change your tenant
+- Access VCS MCP | https://github.com/joyfullservice/msaccess-vcs-mcp | Let an AI assistant put Access databases under version control. | AI agent tool | Install or run it
 - Active Directory MCP | https://github.com/alpadalar/ActiveDirectoryMCP | Let an AI assistant manage and audit Active Directory over LDAP. | AI agent tool | Install or run it | Can change your tenant
 - Active Directory MCP server (DevSkillsIT) | https://github.com/DevSkillsIT/Skills-MCP-Active-Directory | Let an AI assistant manage Active Directory for several clients. | AI agent tool | Install or run it
 - Adaptive Cards MCP | https://github.com/VikrantSingh01/adaptive-cards-mcp | Help AI assistants build valid Adaptive Cards for Teams and Outlook. | AI agent tool | Install or run it
@@ -44,6 +45,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Azure Pricing MCP Server | https://github.com/msftnadavbh/AzurePricingMCP | Ask an AI assistant what Azure services cost. | AI agent tool | Install or run it
 - Azure Resource Manager MCP Server | https://github.com/Azure/Azure-Resource-Manager-MCP | Let an AI assistant query Azure resources and deploy templates. | AI agent tool | Needs a sign-in | Can change your tenant
 - Azure Skills | https://github.com/microsoft/azure-skills | Teach AI coding agents how to plan and run Azure work. | AI agent tool | Install or run it
+- Azure SQL best practices skill | https://github.com/amthomas46/azure-sql-best-practices | Teaches an AI assistant to check Azure SQL databases against best practice. | AI agent tool | Install or run it
 - Azure Support Agent | https://github.com/zmustafa/AzureSupportAgent | Ask AI agents to investigate and explain your Azure tenant. | Web | Install or run it | Can change your tenant
 - BC Code Intelligence | https://github.com/JeremyVyska/bc-code-intelligence-mcp | Give your AI assistant Business Central development know-how. | AI agent tool | Install or run it
 - BC Telemetry Buddy | https://marketplace.visualstudio.com/items?itemName=waldoBC.bc-telemetry-buddy | Ask questions about Business Central telemetry in plain language. | Editor extension | Install or run it
@@ -75,6 +77,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Data Factory MCP Server | https://github.com/microsoft/DataFactory.MCP | Let an AI assistant manage Fabric pipelines, dataflows and gateways. | AI agent tool | Install or run it | Can change your tenant
 - DataHub App for Copilot | https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots | Explore how your organisation uses Microsoft 365 Copilot and agents. | Desktop app | Install or run it
 - Dataverse MCP Server | https://github.com/rededis/dataverse-mcp-server | Read and update Dataverse records from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- dbatools MCP Server | https://github.com/dataplat/dbatools-mcp-server | Let an AI assistant manage SQL Server with dbatools. | AI agent tool | Install or run it
 - DBHub | https://github.com/bytebase/dbhub | Connect AI assistants to SQL Server and other databases. | AI agent tool | Install or run it
 - Defender MCP server | https://github.com/MenkW/Defender-MCP | Let an AI assistant investigate Defender alerts and devices. | AI agent tool | Install or run it | Can change your tenant
 - Dev Proxy | https://github.com/dotnet/dev-proxy | Test how your app copes when Microsoft Graph and other APIs fail or slow down. | Command line | Install or run it
@@ -131,11 +134,13 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Marketplace Ingestion MCP Server | https://learn.microsoft.com/en-us/partner-center/marketplace-offers/ingestion-mcp | Let an AI assistant create and publish Microsoft Marketplace offers. | AI agent tool | Needs a sign-in | Can change your tenant
 - MarkItDown | https://github.com/microsoft/markitdown | Convert Office files, PDFs and more to Markdown. | Command line | Install or run it
 - MCP Dataverse | https://codeurali.github.io/mcp-dataverse/ | Let AI assistants work with Dataverse tables and data. | AI agent tool | Install or run it | Can change your tenant
+- MCP for Azure DevOps Boards | https://github.com/danielealbano/mcp-for-azure-devops-boards | Let an AI assistant work with Azure DevOps boards and work items. | AI agent tool | Install or run it | Can change your tenant
 - MCP KQL Server | https://github.com/4R9UN/mcp-kql-server | Let AI assistants write and run KQL queries. | AI agent tool | Install or run it
 - MCP Power Automate | https://github.com/kaael1/mcp-power-automate | Let AI assistants inspect, check and edit your Power Automate flows. | AI agent tool | Install or run it | Can change your tenant
 - MCP servers for Office | https://github.com/dosev-ai/mcp-office | Let an AI assistant work with Office files on your computer. | AI agent tool | Install or run it
 - MCP SQL Server | https://github.com/bilims/mcp-sqlserver | Read-only SQL Server queries from an AI assistant. | AI agent tool | Install or run it
 - MCP Teams Server | https://github.com/InditexTech/mcp-teams-server | Read and post Teams channel messages from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- MCP-Access | https://github.com/unmateria/MCP-Access | Let an AI assistant edit VBA code and forms in an Access database. | AI agent tool | Install or run it
 - Message Center Agent Skill | https://skills.sh/merill/mc/microsoft-365-message-center-archive | Lets an AI agent search Message Center and Roadmap posts. | AI agent tool | Install or run it
 - Microsoft 365 Admin MCP Server | https://github.com/okapi-ca/ms-365-admin-mcp-server | Check security, audit and reports for Microsoft 365 from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Microsoft 365 Advanced Analytics | https://github.com/pnp/Microsoft365-Analytics-Insights | Detailed Copilot and Microsoft 365 usage reports, run in your own Azure subscription. | Web | Install or run it
@@ -143,6 +148,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 Copilot Evaluations | https://github.com/microsoft/m365-copilot-eval | Test how well your Microsoft 365 Copilot agents answer. | Command line | Install or run it
 - Microsoft 365 Copilot MCP Server | https://github.com/chenxizhang/m365copilot-mcp | Use Microsoft 365 Copilot search and chat from another AI assistant. | AI agent tool | Install or run it
 - Microsoft 365 MCP Server | https://github.com/Softeria/ms-365-mcp-server | Let AI assistants work with your mail, calendar, files and Teams. | AI agent tool | Install or run it | Can change your tenant
+- Microsoft Access AI skill | https://github.com/paramountsoftware/ms-access-ai-skill | Teaches an AI assistant to create and edit Access databases. | AI agent tool | Install or run it
 - Microsoft Advertising MCP Server | https://learn.microsoft.com/en-us/advertising/guides/mcp-setup | Let an AI assistant query your Microsoft Advertising accounts. | AI agent tool | Needs a sign-in
 - Microsoft Clarity MCP Server | https://github.com/microsoft/clarity-mcp-server | Let an AI assistant read your Clarity website analytics. | AI agent tool | Install or run it
 - Microsoft Copilot Insights | https://github.com/loryanstrant/MicrosoftCopilot-Insights | Report on who uses Microsoft 365 Copilot and what it costs. | Web | Install or run it
@@ -157,6 +163,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft Sentinel MCP Server | https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview | Let an AI assistant hunt through and triage your Sentinel data. | AI agent tool | Needs a sign-in
 - Microsoft SQL agent skills | https://github.com/microsoft/microsoft-sql | Help an AI assistant run and develop for SQL Server and Azure SQL. | AI agent tool | Install or run it
 - Microsoft To Do MCP | https://github.com/jordanburke/microsoft-todo-mcp-server | Manage Microsoft To Do lists and tasks from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- MOSAIC | https://github.com/microsoft/mosaic-apim | Manage access, usage and cost for AI models and MCP servers behind Azure API Management. | Web | Install or run it | Can change your tenant
 - MSSQL MCP Reader | https://github.com/ConnorBritain/mssql-mcp-reader | Let an AI assistant read SQL Server without changing data. | AI agent tool | Install or run it
 - MSSQL MCP server (Richard Han) | https://github.com/RichardHan/mssql_mcp_server | Let an AI assistant query a SQL Server database. | AI agent tool | Install or run it
 - mssql-mcp | https://github.com/codegiveness/mssql-mcp | Let an AI assistant query SQL Server with safety checks. | AI agent tool | Install or run it
@@ -196,6 +203,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PowerSkills | https://github.com/aloth/PowerSkills | Let AI agents use Outlook, Edge and Windows apps. | AI agent tool | Install or run it | Can change your tenant
 - PR Hub | https://github.com/thechandanbhagat/pr-hub | Review Azure DevOps and GitHub pull requests with AI. | Editor extension | Install or run it | Can change your tenant
 - Purview DLM Diagnostics MCP | https://github.com/microsoft/purview-dlm-mcp | Find out why Purview retention isn't working, using an AI assistant. | AI agent tool | Install or run it
+- RAGOps Studio | https://github.com/nohanaga/ragops-studio | Try out and compare Azure AI Search features and settings. | Web | Install or run it
 - Report Builder MCP server | https://github.com/mafaq229/pbirb-mcp | Let an AI assistant edit paginated reports. | AI agent tool | Install or run it
 - sccm-mcp | https://github.com/NeroDOC/sccm-mcp | Inspect Configuration Manager from an AI assistant, with safeguards on changes. | AI agent tool | Install or run it | Can change your tenant
 - Security Copilot Snippets | https://marketplace.visualstudio.com/items?itemName=mrbrahmbhatt.security-copilot-snippets | Snippets and templates for Microsoft Security Copilot agents and plugins. | Editor extension | Install or run it
@@ -208,6 +216,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Skills for Fabric | https://github.com/microsoft/skills-for-fabric | Teach AI assistants to work with Microsoft Fabric. | AI agent tool | Install or run it | Can change your tenant
 - SQL MCP Server | https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/overview | Give an AI assistant controlled access to a SQL database. | AI agent tool | Install or run it
 - SQL Sentinel | https://github.com/tkmawarire/sql-sentinel | Let an AI assistant monitor and diagnose SQL Server. | AI agent tool | Install or run it
+- SQL Server MCP by TrainerRoad | https://github.com/trainerroad/mcp-sqlserver | Let an AI assistant read SQL Server, with Entra sign-in and no changes allowed. | AI agent tool | Install or run it
 - SQL Server MCP server (aadversteeg) | https://github.com/aadversteeg/mssqlclient-mcp-server | Let an AI assistant explore and query SQL Server. | AI agent tool | Install or run it
 - SQL Server MCP server (Aaronontheweb) | https://github.com/Aaronontheweb/mssql-mcp | Let an AI assistant query SQL Server. | AI agent tool | Install or run it
 - SQL Server MCP server (ConnorBritain) | https://github.com/ConnorBritain/mssql-mcp-server | Give AI assistants controlled access to several SQL Servers. | AI agent tool | Install or run it
@@ -220,6 +229,8 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Teams MCP | https://github.com/floriscornel/teams-mcp | Search and send Teams chats from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - Teams MCP server | https://github.com/m0nkmaster/msteams-mcp | Let an AI assistant search and read Teams messages. | AI agent tool | Install or run it | Can change your tenant
 - To Do MCP by Fabien Butz | https://github.com/fabienbutz/microsoft-todo-mcp | Use Microsoft To Do from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
+- Visio Automation skill | https://github.com/renzo1031/visio-automation-skill | Teaches an AI assistant to control Visio, including its shapes and connectors. | AI agent tool | Install or run it
+- Visio COM skill | https://github.com/WUXU-Tech/visio-com-skill | Teaches an AI assistant to make editable Visio diagrams. | AI agent tool | Install or run it
 - Visio Desktop MCP Server | https://github.com/microsoft/Visio-Desktop-MCP-Server | Let an AI assistant create and edit Visio diagrams. | AI agent tool | Install or run it
 - WinDbg MCP | https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/windbg-mcp-overview | Let an AI assistant help analyse crash dumps in WinDbg. | AI agent tool | Install or run it
 - windbg-mcp | https://github.com/glslang/windbg-mcp | Debug Windows crashes in WinDbg with an AI assistant. | AI agent tool | Install or run it

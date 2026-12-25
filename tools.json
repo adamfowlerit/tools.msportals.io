@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 2122,
+"count": 2171,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -176,6 +176,24 @@
 "sourceCode": "https://github.com/AaronMargosis/AaronLockerV2"
 },
 {
+"name": "aas-sign",
+"url": "https://github.com/skeeto/aas-sign",
+"description": "Sign Windows programs with Azure Artifact Signing.",
+"products": [
+"Azure",
+"Windows",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"skeeto"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/skeeto/aas-sign"
+},
+{
 "name": "Access Package Builder",
 "url": "https://github.com/nicowyss/accesspackagebuilder",
 "description": "Design and view Entra access packages, and manage them.",
@@ -190,6 +208,25 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/nicowyss/accesspackagebuilder"
+},
+{
+"name": "Access VCS MCP",
+"url": "https://github.com/joyfullservice/msaccess-vcs-mcp",
+"description": "Let an AI assistant put Access databases under version control.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"joyfullservice"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Needs the free VCS add-in for Access.",
+"sourceCode": "https://github.com/joyfullservice/msaccess-vcs-mcp"
 },
 {
 "name": "Account Lockout and Management Tools",
@@ -2940,6 +2977,23 @@
 ]
 },
 {
+"name": "az-pim",
+"url": "https://github.com/demoray/azure-pim-cli",
+"description": "List and activate your Azure PIM roles from the command line.",
+"products": [
+"Azure",
+"Entra"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"demoray"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/demoray/azure-pim-cli"
+},
+{
 "name": "az2aws",
 "url": "https://github.com/kuma0128/az2aws",
 "description": "Sign in to the AWS command line with your Entra account.",
@@ -3056,6 +3110,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/XenitAB/azcagit"
+},
+{
+"name": "AzCLIPS",
+"url": "https://github.com/Azure/azclips",
+"description": "A preview of the next Azure CLI and Azure PowerShell.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "In public preview.",
+"sourceCode": "https://github.com/Azure/azclips"
 },
 {
 "name": "AzCopy",
@@ -3200,6 +3271,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/benday-inc/azdoutil"
+},
+{
+"name": "azkv",
+"url": "https://github.com/musukvl/azkv",
+"description": "Browse Azure Key Vault from the terminal.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"musukvl"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/musukvl/azkv"
 },
 {
 "name": "AzLogDcrIngestPS",
@@ -3681,6 +3768,22 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": true
+},
+{
+"name": "Azure CLI Tools",
+"url": "https://github.com/microsoft/vscode-azurecli",
+"description": "Write and run Azure CLI commands in VS Code, with suggestions as you type.",
+"products": [
+"Azure"
+],
+"type": "Editor extension",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/microsoft/vscode-azurecli"
 },
 {
 "name": "Azure Compliance for Powerpipe",
@@ -4636,6 +4739,39 @@
 "sourceCode": "https://github.com/scautomation/Azure-Inventory-Workbook"
 },
 {
+"name": "Azure IoT Edge for Linux on Windows",
+"url": "https://github.com/Azure/iotedge-eflow",
+"description": "Run Azure IoT Edge Linux modules on a Windows device.",
+"products": [
+"Azure",
+"Windows"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Azure/iotedge-eflow"
+},
+{
+"name": "Azure IoT extension for Azure CLI",
+"url": "https://github.com/Azure/azure-iot-cli-extension",
+"description": "Manage and watch Azure IoT Hub, devices and provisioning.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Azure/azure-iot-cli-extension"
+},
+{
 "name": "Azure IoT Hub for VS Code",
 "url": "https://github.com/microsoft/vscode-azure-iot-toolkit",
 "description": "Manage Azure IoT devices in VS Code.",
@@ -4650,6 +4786,22 @@
 "madeByMicrosoft": true,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/microsoft/vscode-azure-iot-toolkit"
+},
+{
+"name": "Azure IoT Operations extension for Azure CLI",
+"url": "https://github.com/Azure/azure-iot-ops-cli-extension",
+"description": "Deploy, check and troubleshoot Azure IoT Operations.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Azure/azure-iot-ops-cli-extension"
 },
 {
 "name": "Azure IP Lookup",
@@ -5405,6 +5557,22 @@
 "sourceCode": "https://github.com/jelledruyts/AzureServiceTags"
 },
 {
+"name": "Azure SignalR Bench",
+"url": "https://github.com/Azure/azure-signalr-bench",
+"description": "Measure how much traffic Azure SignalR and Web PubSub can handle.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Azure/azure-signalr-bench"
+},
+{
 "name": "Azure Skills",
 "url": "https://github.com/microsoft/azure-skills",
 "description": "Teach AI coding agents how to plan and run Azure work.",
@@ -5437,6 +5605,25 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/blrchen/azure-speed-test"
+},
+{
+"name": "Azure SQL best practices skill",
+"url": "https://github.com/amthomas46/azure-sql-best-practices",
+"description": "Teaches an AI assistant to check Azure SQL databases against best practice.",
+"products": [
+"SQL Server",
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"amthomas46"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/amthomas46/azure-sql-best-practices"
 },
 {
 "name": "Azure SQL Connectivity Checker",
@@ -6051,6 +6238,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/vcsjones/AzureSignTool"
+},
+{
+"name": "azureSMTPwithOAuth",
+"url": "https://github.com/mmalcek/azureSMTPwithOAuth",
+"description": "Let old apps and devices that only know SMTP send mail through Microsoft 365.",
+"products": [
+"Exchange",
+"Microsoft 365"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"mmalcek"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own server.",
+"sourceCode": "https://github.com/mmalcek/azureSMTPwithOAuth"
 },
 {
 "name": "Azurite",
@@ -7319,6 +7524,23 @@
 "sourceCode": "https://github.com/rdvansloten/cert-manager-key-vault-sync"
 },
 {
+"name": "cert-manager Key Vault Syncer",
+"url": "https://github.com/jiriwetter/cert-manager-kv-syncer",
+"description": "Copy certificates from Kubernetes into Azure Key Vault automatically.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"jiriwetter"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/jiriwetter/cert-manager-kv-syncer"
+},
+{
 "name": "CertAdmin",
 "url": "https://www.powershellgallery.com/packages/CertAdmin",
 "description": "Manage server certificates and who can use them.",
@@ -7812,6 +8034,25 @@
 "sourceCode": "https://github.com/vuhp/cloud-cost-cli"
 },
 {
+"name": "cloud-sec-auditor",
+"url": "https://github.com/liuxiaomingskm/cloud-sec-auditor",
+"description": "Check Terraform plans and exported Azure settings for security problems.",
+"products": [
+"Azure",
+"Security",
+"Terraform"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"liuxiaomingskm"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Works from files, so it needs no sign-in.",
+"sourceCode": "https://github.com/liuxiaomingskm/cloud-sec-auditor"
+},
+{
 "name": "cloudcost",
 "url": "https://github.com/Simplifi-ED/cloudcost",
 "description": "Compare Azure prices from a terminal.",
@@ -7861,6 +8102,41 @@
 "sourceCode": "https://github.com/Seagate/cloudfuse"
 },
 {
+"name": "CloudGuard",
+"url": "https://github.com/CyberSunil/CloudGuard",
+"description": "Review the security settings of Azure and other clouds, and track each problem until it's fixed.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"CyberSunil"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Read-only.",
+"sourceCode": "https://github.com/CyberSunil/CloudGuard"
+},
+{
+"name": "cloudipam",
+"url": "https://github.com/Nevana/cloudipam",
+"description": "Plan and track IP addresses across Azure, other clouds and your own network.",
+"products": [
+"Azure"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Nevana"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own server.",
+"sourceCode": "https://github.com/Nevana/cloudipam"
+},
+{
 "name": "CloudNet Draw",
 "url": "https://github.com/krhatland/cloudnetdraw",
 "description": "Draw your Azure networks as Draw.io diagrams.",
@@ -7906,6 +8182,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "freeTier": "Full access is paid"
+},
+{
+"name": "CloudTwin",
+"url": "https://github.com/workflow-builder/orbiq-cloudtwin",
+"description": "Map Azure and other cloud resources, and see what's open to the internet.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"workflow-builder"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Works from read-only snapshots on your own computer.",
+"sourceCode": "https://github.com/workflow-builder/orbiq-cloudtwin"
 },
 {
 "name": "CMClientCenter",
@@ -9663,6 +9957,24 @@
 "sourceCode": "https://github.com/dataplat/dbatools"
 },
 {
+"name": "dbatools MCP Server",
+"url": "https://github.com/dataplat/dbatools-mcp-server",
+"description": "Let an AI assistant manage SQL Server with dbatools.",
+"products": [
+"SQL Server",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"dataplat"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dataplat/dbatools-mcp-server"
+},
+{
 "name": "DBCode",
 "url": "https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode",
 "description": "Browse, query and edit SQL Server and other databases in VS Code.",
@@ -11070,6 +11382,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Simsen/Edge-Favorit-Builder"
+},
+{
+"name": "Edge Policy Manager",
+"url": "https://github.com/NXY666/EdgePolicyManager",
+"description": "Set Microsoft Edge policies from a simple window.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"NXY666"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "In English and Chinese.",
+"sourceCode": "https://github.com/NXY666/EdgePolicyManager"
 },
 {
 "name": "Edit",
@@ -14042,6 +14371,23 @@
 "sourceCode": "https://github.com/cilki/goldboot"
 },
 {
+"name": "gossms",
+"url": "https://github.com/radix29/gossms",
+"description": "Manage SQL Server from Windows, macOS or Linux.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"radix29"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs in a terminal window.",
+"sourceCode": "https://github.com/radix29/gossms"
+},
+{
 "name": "GoXDR",
 "url": "https://goxdr.fyi/",
 "description": "Search a library of KQL detections.",
@@ -15178,6 +15524,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/icsharpcode/ILSpy"
+},
+{
+"name": "IMDF Builder for Microsoft Places",
+"url": "https://github.com/loryanstrant/IMDF-Builder-for-Places",
+"description": "Turn floor plans into the map files Microsoft Places needs.",
+"products": [
+"Microsoft 365"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Loryan Strant"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own server.",
+"sourceCode": "https://github.com/loryanstrant/IMDF-Builder-for-Places"
 },
 {
 "name": "Impact IQ",
@@ -16954,6 +17317,23 @@
 "sourceCode": "https://github.com/kerski/fabric-dataops-patterns"
 },
 {
+"name": "IoT Hub Portal",
+"url": "https://github.com/CGI-FR/IoT-Hub-Portal",
+"description": "Manage the devices connected to Azure IoT Hub.",
+"products": [
+"Azure"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"CGI-FR"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "Runs in your own Azure.",
+"sourceCode": "https://github.com/CGI-FR/IoT-Hub-Portal"
+},
+{
 "name": "IPBan",
 "url": "https://github.com/DigitalRuby/IPBan",
 "description": "Block repeated failed sign-ins to RDP, Exchange and SQL Server.",
@@ -17119,6 +17499,24 @@
 "Windows Server Licensing Calculator"
 ],
 "notes": "IT Partner sells Microsoft licences, and the prices are its list prices."
+},
+{
+"name": "ittcsecscan",
+"url": "https://github.com/ittcsec/ittcsecscan-public",
+"description": "Find security problems in Azure and other clouds, and how an attacker could combine them.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"ittcsec"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Read-only, and runs on your own computer.",
+"sourceCode": "https://github.com/ittcsec/ittcsecscan-public"
 },
 {
 "name": "J365 IntunePSApp",
@@ -17394,6 +17792,40 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/cricketthomas/AzureKeyVaultExplorer"
+},
+{
+"name": "keyvault-certsync",
+"url": "https://github.com/carahsoft/keyvault-certsync",
+"description": "Put certificates from Azure Key Vault onto Windows and Linux servers.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"carahsoft"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/carahsoft/keyvault-certsync"
+},
+{
+"name": "Keyweave",
+"url": "https://github.com/bartvdbraak/keyweave",
+"description": "Fetch secrets from Azure Key Vault into an .env file.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"bartvdbraak"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "The file holds your secrets as plain text, so keep it safe.",
+"sourceCode": "https://github.com/bartvdbraak/keyweave"
 },
 {
 "name": "Killer Tools",
@@ -19301,6 +19733,24 @@
 "sourceCode": "https://github.com/codeurali/mcp-dataverse"
 },
 {
+"name": "MCP for Azure DevOps Boards",
+"url": "https://github.com/danielealbano/mcp-for-azure-devops-boards",
+"description": "Let an AI assistant work with Azure DevOps boards and work items.",
+"products": [
+"Azure",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"danielealbano"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/danielealbano/mcp-for-azure-devops-boards"
+},
+{
 "name": "MCP KQL Server",
 "url": "https://github.com/4R9UN/mcp-kql-server",
 "description": "Let AI assistants write and run KQL queries.",
@@ -19389,6 +19839,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/InditexTech/mcp-teams-server"
+},
+{
+"name": "MCP-Access",
+"url": "https://github.com/unmateria/MCP-Access",
+"description": "Let an AI assistant edit VBA code and forms in an Access database.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"unmateria"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/unmateria/MCP-Access"
 },
 {
 "name": "MDE API GUI",
@@ -20059,6 +20527,24 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "Microsoft Access AI skill",
+"url": "https://github.com/paramountsoftware/ms-access-ai-skill",
+"description": "Teaches an AI assistant to create and edit Access databases.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"paramountsoftware"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/paramountsoftware/ms-access-ai-skill"
 },
 {
 "name": "Microsoft Advertising MCP Server",
@@ -20882,6 +21368,23 @@
 "sourceCode": "https://github.com/pathaksomesh06/MISA"
 },
 {
+"name": "mock-devices",
+"url": "https://github.com/codetunez/mock-devices",
+"description": "Simulate devices that connect to Azure IoT Hub.",
+"products": [
+"Azure"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"codetunez"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Archived, so it no longer gets updates.",
+"sourceCode": "https://github.com/codetunez/mock-devices"
+},
+{
 "name": "Model Alchemist",
 "url": "https://github.com/goreckir/model_alchemist",
 "description": "Compare Power BI models and deploy only the changes you pick.",
@@ -20966,6 +21469,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/silverhack/monkey365"
+},
+{
+"name": "MOSAIC",
+"url": "https://github.com/microsoft/mosaic-apim",
+"description": "Manage access, usage and cost for AI models and MCP servers behind Azure API Management.",
+"products": [
+"Azure",
+"Copilot and AI"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"notes": "Runs in your own Azure.",
+"sourceCode": "https://github.com/microsoft/mosaic-apim"
 },
 {
 "name": "Mostly On",
@@ -23268,6 +23789,22 @@
 "sourceCode": "https://github.com/SysAdminDoc/PartitionPilot"
 },
 {
+"name": "Partner Center extension for Azure CLI",
+"url": "https://github.com/Azure/partnercenter-cli-extension",
+"description": "Manage Partner Center marketplace offers from the Azure CLI.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/Azure/partnercenter-cli-extension"
+},
+{
 "name": "PassFiltEx",
 "url": "https://github.com/ryanries/PassFiltEx",
 "description": "Block bad passwords in Active Directory using your own word list.",
@@ -23653,6 +24190,22 @@
 "sourceCode": "https://github.com/d0nk3yhm/pbix-mcp"
 },
 {
+"name": "pcenter",
+"url": "https://github.com/prof18/pcenter-cli",
+"description": "Publish and update Microsoft Store apps from the command line.",
+"products": [
+"Windows"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"prof18"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/prof18/pcenter-cli"
+},
+{
 "name": "Peek (process and lock viewer)",
 "url": "https://github.com/Harukafly/Peek",
 "description": "Find which program is locking a file.",
@@ -23884,6 +24437,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/canix1/PIMSCAN"
+},
+{
+"name": "PIMTools",
+"url": "https://github.com/janegilring/PIMTools",
+"description": "Work with Entra Privileged Identity Management from PowerShell.",
+"products": [
+"Entra",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Jan Egil Ring"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "Archived, so it no longer gets updates.",
+"sourceCode": "https://github.com/janegilring/PIMTools"
 },
 {
 "name": "Ping Castle",
@@ -27077,6 +27648,24 @@
 "sourceCode": "https://github.com/Abbasi26/endpoint-quorum"
 },
 {
+"name": "RAGOps Studio",
+"url": "https://github.com/nohanaga/ragops-studio",
+"description": "Try out and compare Azure AI Search features and settings.",
+"products": [
+"Azure",
+"Copilot and AI"
+],
+"type": "Web",
+"access": "Install or run it",
+"madeBy": [
+"nohanaga"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs on your own computer.",
+"sourceCode": "https://github.com/nohanaga/ragops-studio"
+},
+{
 "name": "Raml KQL",
 "url": "https://kql.raml.ch/",
 "description": "Run one KQL query across many Log Analytics workspaces and tenants.",
@@ -27361,6 +27950,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/merill/refined-microsoft-learn"
+},
+{
+"name": "ReFS Snapshots",
+"url": "https://github.com/microsoft/ReFSSnapshots",
+"description": "Manage snapshots on Windows drives that use ReFS.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"notes": "An experimental preview, so not for production.",
+"sourceCode": "https://github.com/microsoft/ReFSSnapshots"
 },
 {
 "name": "REG2PS",
@@ -28812,6 +29419,24 @@
 "sourceCode": "https://github.com/javiersoriano/sentinel-logseeder"
 },
 {
+"name": "Sentinel Lookout",
+"url": "https://github.com/0xrick-dev/Sentinel_Lookout",
+"description": "See which Azure logs aren't reaching Microsoft Sentinel.",
+"products": [
+"Azure",
+"Security"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"0xrick-dev"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Runs in Azure Cloud Shell.",
+"sourceCode": "https://github.com/0xrick-dev/Sentinel_Lookout"
+},
+{
 "name": "Sentinel MITRE ATT&CK Coverage Analyzer",
 "url": "https://github.com/rohit8096-ag/sentinel-mitre-analyzer",
 "description": "See which attack techniques your Sentinel rules cover.",
@@ -29194,6 +29819,24 @@
 "sourceCode": "https://github.com/microsoft/SharePoint-Embedded-MCP-Server"
 },
 {
+"name": "SharePoint for DuckDB",
+"url": "https://github.com/DataZooDE/duckdb-sharepoint",
+"description": "Query and update SharePoint lists and Excel workbooks with SQL.",
+"products": [
+"SharePoint",
+"Microsoft 365"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"DataZooDE"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"notes": "Needs DuckDB, which is free.",
+"sourceCode": "https://github.com/DataZooDE/duckdb-sharepoint"
+},
+{
 "name": "SharePoint Framework Toolkit",
 "url": "https://github.com/pnp/vscode-viva",
 "description": "Create, upgrade and manage SharePoint Framework projects in VS Code.",
@@ -29406,6 +30049,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/flcdrg/VsShowMissing"
+},
+{
+"name": "Show-AntiSpoof",
+"url": "https://github.com/dmstork/Show-AntiSpoof",
+"description": "Check SPF and DMARC for every accepted domain in Exchange.",
+"products": [
+"Exchange",
+"Security",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Dave Stork"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/dmstork/Show-AntiSpoof"
 },
 {
 "name": "SIGMA Rule Generator",
@@ -30474,6 +31135,24 @@
 "canChangeTenant": true
 },
 {
+"name": "SQL Server MCP by TrainerRoad",
+"url": "https://github.com/trainerroad/mcp-sqlserver",
+"description": "Let an AI assistant read SQL Server, with Entra sign-in and no changes allowed.",
+"products": [
+"SQL Server",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"trainerroad"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/trainerroad/mcp-sqlserver"
+},
+{
 "name": "SQL Server MCP server (aadversteeg)",
 "url": "https://github.com/aadversteeg/mssqlclient-mcp-server",
 "description": "Let an AI assistant explore and query SQL Server.",
@@ -30576,6 +31255,22 @@
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": false
+},
+{
+"name": "SQL Server on Kubernetes operator",
+"url": "https://github.com/nocentino/sql-on-k8s-operator",
+"description": "Set up and run SQL Server availability groups on Kubernetes.",
+"products": [
+"SQL Server"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"nocentino"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/nocentino/sql-on-k8s-operator"
 },
 {
 "name": "SQL Server Performance Monitor",
@@ -32369,6 +33064,24 @@
 "notes": "State and plan files can hold secrets: check where they go before using real ones."
 },
 {
+"name": "Terraform provider for SQL Server",
+"url": "https://github.com/muecahit94/terraform-provider-mssql",
+"description": "Manage SQL Server and Azure SQL databases, users and permissions with Terraform.",
+"products": [
+"SQL Server",
+"Azure",
+"Terraform"
+],
+"type": "Terraform provider",
+"access": "Install or run it",
+"madeBy": [
+"muecahit94"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/muecahit94/terraform-provider-mssql"
+},
+{
 "name": "Terraform State Importer",
 "url": "https://github.com/Azure/terraform-state-importer",
 "description": "Bring large existing Azure environments under Terraform modules.",
@@ -32498,6 +33211,24 @@
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false
+},
+{
+"name": "Test-NetHLK",
+"url": "https://github.com/microsoft/Test-NetHLK",
+"description": "Check that network adapters and switches meet the requirements for Azure Local.",
+"products": [
+"Azure",
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/microsoft/Test-NetHLK"
 },
 {
 "name": "Testimo",
@@ -32631,6 +33362,22 @@
 "madeByMicrosoft": false,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/igoravl/TfsCmdlets"
+},
+{
+"name": "TfsTeams",
+"url": "https://github.com/jessehouwing/azure-boards-team-tools",
+"description": "Manage teams in Azure DevOps from the command line.",
+"products": [
+"Azure"
+],
+"type": "Command line",
+"access": "Install or run it",
+"madeBy": [
+"Jesse Houwing"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": true,
+"sourceCode": "https://github.com/jessehouwing/azure-boards-team-tools"
 },
 {
 "name": "tfupdate",
@@ -33524,6 +34271,44 @@
 "sourceCode": "https://github.com/himselfv/viper"
 },
 {
+"name": "Visio Automation skill",
+"url": "https://github.com/renzo1031/visio-automation-skill",
+"description": "Teaches an AI assistant to control Visio, including its shapes and connectors.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"renzo1031"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Needs Visio on Windows.",
+"sourceCode": "https://github.com/renzo1031/visio-automation-skill"
+},
+{
+"name": "Visio COM skill",
+"url": "https://github.com/WUXU-Tech/visio-com-skill",
+"description": "Teaches an AI assistant to make editable Visio diagrams.",
+"products": [
+"Microsoft 365",
+"Copilot and AI",
+"AI/MCP"
+],
+"type": "AI agent tool",
+"access": "Install or run it",
+"madeBy": [
+"WUXU-Tech"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Needs Visio on Windows.",
+"sourceCode": "https://github.com/WUXU-Tech/visio-com-skill"
+},
+{
 "name": "Visio Desktop MCP Server",
 "url": "https://github.com/microsoft/Visio-Desktop-MCP-Server",
 "description": "Let an AI assistant create and edit Visio diagrams.",
@@ -33670,6 +34455,24 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/Technogeezer50/esd2iso"
+},
+{
+"name": "W365 Connectivity Tool",
+"url": "https://github.com/PaulCollinge/W365ConnectivityTool",
+"description": "Test a PC's network connection to Windows 365 and Azure Virtual Desktop.",
+"products": [
+"Windows",
+"Azure"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"PaulCollinge"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "Needs no install or admin rights.",
+"sourceCode": "https://github.com/PaulCollinge/W365ConnectivityTool"
 },
 {
 "name": "Wait",
@@ -34342,6 +35145,24 @@
 "sourceCode": "https://github.com/mariuszkopowski/WindowsAppForLinux"
 },
 {
+"name": "Windows App Kiosk",
+"url": "https://github.com/Azure/WindowsAppKiosk",
+"description": "Lock down a Windows PC so it only opens Azure Virtual Desktop or Windows 365.",
+"products": [
+"Windows",
+"Azure",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"Microsoft"
+],
+"madeByMicrosoft": true,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/Azure/WindowsAppKiosk"
+},
+{
 "name": "Windows App Updater",
 "url": "https://github.com/ilukezippo/Windows-App-Updater",
 "description": "Update installed Windows apps in one click.",
@@ -34492,6 +35313,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/starkSV/windows-iso-downloader"
+},
+{
+"name": "Windows ISO Updater",
+"url": "https://github.com/bryceforsm/Windows-ISO-Updater",
+"description": "Add the latest updates to a Windows installation ISO.",
+"products": [
+"Windows",
+"PowerShell"
+],
+"type": "PowerShell",
+"access": "Install or run it",
+"madeBy": [
+"bryceforsm"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/bryceforsm/Windows-ISO-Updater"
 },
 {
 "name": "Windows LAPS Self‑Service Portal",
@@ -35738,6 +36576,22 @@
 "madeByMicrosoft": true,
 "canChangeTenant": true,
 "sourceCode": "https://github.com/microsoft/vsts-wsjf-extension"
+},
+{
+"name": "WSL Commander",
+"url": "https://github.com/hpconcept/wsl-commander",
+"description": "Manage your Windows Subsystem for Linux distributions from one window.",
+"products": [
+"Windows"
+],
+"type": "Desktop app",
+"access": "Install or run it",
+"madeBy": [
+"hpconcept"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"sourceCode": "https://github.com/hpconcept/wsl-commander"
 },
 {
 "name": "WSL Container Desktop",

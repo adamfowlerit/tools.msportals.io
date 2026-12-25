@@ -1,6 +1,6 @@
 # Terraform tools
 
-44 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+46 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -19,6 +19,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Bicep to Terraform | https://jsontotable.org/bicep-to-terraform | A first draft of Terraform from a Bicep file. | Web | Paste or type: not tested
 - Brainboard | https://www.brainboard.co/ | Design cloud architecture visually and generate code. | Web | Needs a sign-in | Free tier: Free level with paid plans
 - Checkov | https://github.com/bridgecrewio/checkov | Find misconfigurations in infrastructure code. | Command line | Install or run it
+- cloud-sec-auditor | https://github.com/liuxiaomingskm/cloud-sec-auditor | Check Terraform plans and exported Azure settings for security problems. | Command line | Install or run it
 - CloudForge Terraform Visualizer | https://cloudforge.cloud/terraform-visualizer | Turn pasted code into an architecture diagram. | Web | Paste or type: not tested | Free tier: Cloud import and code generation are paid
 - hcledit | https://github.com/minamijoyo/hcledit | Edit HCL files from the command line. | Command line | Install or run it
 - Infracost | https://github.com/infracost/infracost | Estimate the cost of a change before applying it. | Command line | Install or run it | Free tier: Cloud features are paid
@@ -33,6 +34,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - tenv | https://github.com/tofuutils/tenv | Manage Terraform and OpenTofu versions. | Command line | Install or run it
 - Terraform for VS Code | https://github.com/hashicorp/vscode-terraform | Terraform language support in the editor. | Editor extension | Install or run it
 - Terraform Plan Browser Viewer | https://typicalrunt.me/tfplanviewer/ | Review a plan as an interactive report. | Web | Paste or type: not tested
+- Terraform provider for SQL Server | https://github.com/muecahit94/terraform-provider-mssql | Manage SQL Server and Azure SQL databases, users and permissions with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Terraform State Importer | https://github.com/Azure/terraform-state-importer | Bring large existing Azure environments under Terraform modules. | Command line | Install or run it
 - Terraform State Visualizer (devutils) | https://devutils.lol/tools/terraform-state-visualizer | Draw a diagram from a state file. | Web | Paste or type: not tested
 - Terraform tasks for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.custom-terraform-tasks | Install and run Terraform in Azure Pipelines. | Azure DevOps extension | Install or run it | Can change your tenant

@@ -1,6 +1,6 @@
 # PowerShell tools
 
-508 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+514 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -333,6 +333,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PIM Dashboard | https://github.com/jackozi45/PIM-Dashboard | Report on eligible and active Entra role assignments. | PowerShell | Needs a sign-in
 - PIMActivation | https://www.powershellgallery.com/packages/PIMActivation | Activate your PIM roles from a window. | PowerShell | Install or run it | Can change your tenant
 - PIMSCAN | https://github.com/canix1/PIMSCAN | Report on Entra role assignments. | PowerShell | Install or run it
+- PIMTools | https://github.com/janegilring/PIMTools | Work with Entra Privileged Identity Management from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - Planner Export and Import | https://github.com/walleralexander/planner-export-import | Export and import Planner plans. | PowerShell | Install or run it | Can change your tenant
 - Plaster | https://github.com/PowerShellOrg/Plaster | Start new PowerShell modules from a template. | PowerShell | Install or run it
 - PlatyPS | https://learn.microsoft.com/en-us/powershell/utility-modules/platyps/overview | Write PowerShell help pages in Markdown. | PowerShell | Install or run it
@@ -419,6 +420,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - RDP Tweaks | https://github.com/fstanis/RDP-Tweaks | Make Remote Desktop smoother and sharper. | PowerShell | Install or run it
 - RDP-Forensic | https://github.com/BetaHydri/RDP-Forensic | See who connected to a PC over Remote Desktop. | PowerShell | Install or run it
 - Rebuild-WinREPartition | https://github.com/5a9awneh/Rebuild-WinREPartition | Rebuild a missing Windows recovery partition through Intune. | PowerShell | Install or run it
+- ReFS Snapshots | https://github.com/microsoft/ReFSSnapshots | Manage snapshots on Windows drives that use ReFS. | PowerShell | Install or run it
 - REG2PS | https://reg2ps.azurewebsites.net/ | Convert registry files to PowerShell. | Web | Paste or type: sends to its server
 - ReportingServicesTools | https://www.powershellgallery.com/packages/ReportingServicesTools | Manage SQL Server Reporting Services in bulk. | PowerShell | Install or run it
 - Resolve Intune Policy Conflicts | https://github.com/wbaeck/Resolve-IntunePolicyConflicts | Find and fix clashing Intune settings. | PowerShell | Install or run it | Can change your tenant
@@ -442,6 +444,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
 - Set-OutlookSignatures | https://set-outlooksignatures.com/ | Give everyone the right Outlook signature from central templates. | PowerShell | Install or run it | Free tier: The free version covers classic Outlook for Windows
 - SharePoint Online Management Shell | https://learn.microsoft.com/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online | Manage SharePoint sites and users from PowerShell. | PowerShell | Install or run it | Can change your tenant
+- Show-AntiSpoof | https://github.com/dmstork/Show-AntiSpoof | Check SPF and DMARC for every accepted domain in Exchange. | PowerShell | Install or run it
 - SMB Best Practice Tool | https://github.com/amirjafarian/SMBBestPracticeTool | Set up a small business Microsoft 365 tenant to Microsoft's recommended baselines. | PowerShell | Install or run it | Can change your tenant
 - SPClientCore | https://www.powershellgallery.com/packages/SPClientCore | Manage SharePoint Online sites, lists and files. | PowerShell | Install or run it | Can change your tenant
 - SpecOps | https://github.com/KennethScott/SpecOps | Let other staff run your PowerShell scripts from a web page. | Web | Install or run it
@@ -463,6 +466,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - TenantBaseline | https://www.tenantbaseline.com/ | Watch tenant settings and report when they drift from your baseline. | PowerShell | Install or run it | Can change your tenant
 - TenantLens | https://github.com/xGreeny/tenant-lens | Document a tenant and see what has changed since last time, read-only. | PowerShell | Install or run it
 - TenantReports | https://github.com/systommy/TenantReports | Security reports for Microsoft 365 and Azure tenants. | PowerShell | Install or run it
+- Test-NetHLK | https://github.com/microsoft/Test-NetHLK | Check that network adapters and switches meet the requirements for Azure Local. | PowerShell | Install or run it
 - Testimo | https://github.com/EvotecIT/Testimo | Run a set of health and security checks against Active Directory. | PowerShell | Install or run it
 - TfsCmdlets | https://github.com/igoravl/TfsCmdlets | Manage Azure DevOps and Team Foundation Server from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - TheDashboard | https://github.com/EvotecIT/TheDashboard | Combine PowerShell reports into one web dashboard. | PowerShell | Install or run it
@@ -481,9 +485,11 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - WimWizard | https://github.com/TacII/WimWizard | Build patched Windows 11 images with language packs. | PowerShell | Install or run it
 - Win32 App Migration Tool | https://github.com/byteben/Win32App-Migration-Tool | Move Configuration Manager apps to Intune. | PowerShell | Install or run it | Can change your tenant
 - win32-toolkit | https://win32toolkit.com | Package apps for Intune from start to finish. | PowerShell | Install or run it | Can change your tenant
+- Windows App Kiosk | https://github.com/Azure/WindowsAppKiosk | Lock down a Windows PC so it only opens Azure Virtual Desktop or Windows 365. | PowerShell | Install or run it
 - Windows Diagnostics Toolkit | https://github.com/0x0bug/windows-diagnostics-toolkit | Create security, speed and crash reports for a PC. | PowerShell | Install or run it
 - Windows Enterprise Defaults | https://stealthpuppy.com/defaults/ | Give new Windows machines sensible business defaults. | PowerShell | Install or run it
 - Windows Imaging Tools | https://github.com/cloudbase/windows-imaging-tools | Build Windows images for Hyper-V, KVM and VMware. | PowerShell | Install or run it
+- Windows ISO Updater | https://github.com/bryceforsm/Windows-ISO-Updater | Add the latest updates to a Windows installation ISO. | PowerShell | Install or run it
 - Windows Troubleshooting Report | https://github.com/petripaavola/Get-WindowsTroubleshootingReportCommunity | Combine Windows event logs and log files into one searchable timeline. | PowerShell | Install or run it
 - WindowsAccessControl | https://github.com/raandree/WindowsAccessControl | Manage Windows file, registry and other permissions. | PowerShell | Install or run it
 - WindowsClearCache | https://github.com/inode64/WindowsClearCache | Clear temporary files for every user on a PC. | PowerShell | Install or run it

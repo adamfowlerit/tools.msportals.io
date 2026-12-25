@@ -1,6 +1,6 @@
 # Entra tools
 
-188 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+190 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -21,6 +21,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Autopilot Cleanup | https://github.com/markorr321/Autopilot-Cleanup | Remove devices from Autopilot, Intune and Entra together. | PowerShell | Install or run it | Can change your tenant
 - Awesome Entra | https://github.com/merill/awesome-entra | A list of Entra tools and reading. | Web | No access or data needed
 - aws-azure-login | https://github.com/aws-azure-login/aws-azure-login | Sign in to the AWS command line with your Entra account. | Command line | Install or run it
+- az-pim | https://github.com/demoray/azure-pim-cli | List and activate your Azure PIM roles from the command line. | Command line | Install or run it | Can change your tenant
 - az2aws | https://github.com/kuma0128/az2aws | Sign in to the AWS command line with your Entra account. | Command line | Install or run it
 - AzADServicePrincipalInsights | https://github.com/JulianHayward/AzAdServicePrincipalInsights | Report on app registrations and service principals. | PowerShell | Install or run it
 - AzAdvertizer | https://www.azadvertizer.net | Daily tracking of changes to Azure Policy, RBAC and Entra permissions. | Web | No access or data needed
@@ -162,6 +163,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PIMActivation | https://www.powershellgallery.com/packages/PIMActivation | Activate your PIM roles from a window. | PowerShell | Install or run it | Can change your tenant
 - PIMBuddy | https://pimbuddy.cloudcook.ch/ | Review Privileged Identity Management and deploy its policies. | Web | Needs a sign-in | Can change your tenant
 - PIMSCAN | https://github.com/canix1/PIMSCAN | Report on Entra role assignments. | PowerShell | Install or run it
+- PIMTools | https://github.com/janegilring/PIMTools | Work with Entra Privileged Identity Management from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - Portra | https://github.com/DimaVasilenko-Intune/Portra | Open each customer's admin portals in its own separate browser session. | Desktop app | Install or run it
 - PSAuthClient | https://github.com/alflokken/PSAuthClient | Test OAuth and OpenID Connect sign-ins from PowerShell. | PowerShell | Install or run it
 - PSGraphToolbox | https://github.com/alflokken/PSGraphToolbox | Batch, sync and report on Microsoft Graph data from PowerShell. | PowerShell | Install or run it
