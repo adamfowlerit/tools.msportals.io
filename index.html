@@ -114,6 +114,22 @@ function toResults() {
   const gap = result.getBoundingClientRect().top - searchbar.offsetHeight;
   if (gap < 0) window.scrollBy(0, gap);
 }
+// Tells Analytics what was searched for, once typing has stopped for 2 seconds or the visitor moves on, such as by
+// opening a result. A search that finds nothing, with no filters on, is also sent as search_no_results.
+// Anything with an @ in it is left out, in case it's an email address.
+let reporting, reported = "";
+function reportSearch() {
+  clearTimeout(reporting);
+  const term = search.value.trim().toLowerCase().slice(0, 100);
+  if (term.length < 2 || term === reported || term.includes("@") || typeof gtag !== "function") return;
+  reported = term;
+  gtag("event", "search", { search_term: term });
+  const words = term.split(/\s+/), filtered = picked.size || selects.some(s => s.value);
+  if (!filtered && !tools.some(t => matches(t, words))) gtag("event", "search_no_results", { search_term: term });
+}
+search.addEventListener("input", () => { clearTimeout(reporting); reporting = setTimeout(reportSearch, 2000); });
+search.addEventListener("change", reportSearch);
+
 search.oninput = () => { clearTimeout(typing); typing = setTimeout(() => { state.q = search.value.toLowerCase(); update(); toResults(); }, 150); };
 clear.onclick = () => {
   clearTimeout(typing);
@@ -151,6 +167,8 @@ function fitPicks() {
 }
 window.addEventListener("resize", fitPicks);
 
+const matches = (t, words) => words.every(w => (t.n + " " + t.c.map(c => c[0]).join(" ") + " " + t.d + " " + t.u + " " + t.t.join(" ") + " " + t.k + " " + (t.i || []).join(" ")).toLowerCase().includes(w));
+
 function render() {
   const words = state.q.split(/\s+/).filter(Boolean);
   const shown = tools.filter(t =>
@@ -159,7 +177,7 @@ function render() {
     (!state.type || t.k === state.type) &&
     (!state.maker || (state.maker === "ms") === t.m) &&
     (!state.price || (state.price === "tier") === Boolean(t.f)) &&
-    words.every(w => (t.n + " " + t.c.map(c => c[0]).join(" ") + " " + t.d + " " + t.u + " " + t.t.join(" ") + " " + t.k + " " + (t.i || []).join(" ")).toLowerCase().includes(w)));
+    matches(t, words));
   // Each pill counts the tools left if it is picked too, and one that would leave none is switched off
   pills.forEach(b => {
     const on = picked.has(b.value), left = shown.filter(t => t.t.includes(b.value)).length;
@@ -211,6 +229,7 @@ function render() {
   document.querySelectorAll(".bundle.long").forEach(box => { const hit = box.querySelector("mark"); if (hit) box.scrollTop = hit.offsetTop - box.offsetTop - 24; });
 }
 readAddress();
+reported = search.value.trim().toLowerCase(); // Analytics already gets a search that came in the address
 render();
 </script>
 </body>
