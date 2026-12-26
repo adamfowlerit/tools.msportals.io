@@ -1,0 +1,15 @@
+name: Give feedback
+description: Tell us what you think of the site, or what would make it better.
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: This is for the site itself. To add a tool or report a problem with one, use the [other forms](https://github.com/adamfowlerit/tools.msportals.io/issues/new/choose).
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Please don't include passwords, keys or anything private, because issues are public.
+    validations:
+      required: true

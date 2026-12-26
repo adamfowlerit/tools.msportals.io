@@ -112,6 +112,7 @@ Use it to find a free tool for a Microsoft admin job. Each entry says what the t
 stylesheet = re.search(r'href="(style\.css[^"]*)"', html).group(1)
 analytics = re.search(r"<!-- Google Analytics -->.*?gtag\('config'.*?</script>\r?\n", html, re.S).group(0).replace("\r\n", "\n")
 SUGGEST = "https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=suggest-tool.yml"
+FEEDBACK = "https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=feedback.yml"
 
 
 def link(url, label):
@@ -164,7 +165,7 @@ def page(path, title, description, sub, body, current=False):
 <header><div class="wrap">
   <h1>{escape(title)}</h1>
   <p class="sub">{sub}</p>
-  <nav><a href="../">Tools</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a> <a href="https://github.com/adamfowlerit/tools.msportals.io">GitHub</a></nav>
+  <nav><a href="../">Tools</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="{FEEDBACK}">Feedback</a> <a href="https://msportals.io/">MSPortals.io</a> <a href="https://github.com/adamfowlerit/tools.msportals.io">GitHub</a></nav>
 </div></header>
 <div class="wrap">
 {body}
