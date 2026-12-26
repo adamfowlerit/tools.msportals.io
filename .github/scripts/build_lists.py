@@ -170,7 +170,8 @@ def page(path, title, description, sub, body, current=False):
 <div class="wrap">
 {body}
   <footer>Listing a tool is not an endorsement. These tools are run by other people: check what you paste or grant before using one.<br>
-  <a href="https://msportals.io/">MSPortals.io</a> &middot; <a href="./"{here}>Products</a> &middot; <a href="../faq.html">FAQ</a> &middot; <a href="{SUGGEST}">Suggest a tool</a></footer>
+  <a href="https://msportals.io/">MSPortals.io</a> &middot; <a href="./"{here}>Products</a> &middot; <a href="../faq.html">FAQ</a> &middot; <a href="{SUGGEST}">Suggest a tool</a><br>
+  Using an AI assistant? <a href="../llms.txt">Tool lists for AI</a></footer>
 </div>
 </body>
 </html>
