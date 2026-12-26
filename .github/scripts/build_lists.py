@@ -164,7 +164,7 @@ def page(path, title, description, sub, body, current=False):
 <header><div class="wrap">
   <h1>{escape(title)}</h1>
   <p class="sub">{sub}</p>
-  <nav><a href="../">Tools</a> <a href="./"{here}>Products</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a></nav>
+  <nav><a href="../">Tools</a> <a href="./"{here}>Products</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a> <a href="https://github.com/adamfowlerit/tools.msportals.io">GitHub</a></nav>
 </div></header>
 <div class="wrap">
 {body}
