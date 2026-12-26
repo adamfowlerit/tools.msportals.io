@@ -1,6 +1,6 @@
 # Community tools for Microsoft admins
 
-> 2171 free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
+> 2172 free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
 
 Use it to find a free tool for a Microsoft admin job. Each entry says what the tool does and what access it needs. The lists are rebuilt whenever the site changes. The full lists are large, so start with one product if you can.
 
@@ -11,7 +11,7 @@ Use it to find a free tool for a Microsoft admin job. Each entry says what the t
 - [Azure](https://tools.msportals.io/lists/azure.txt): 492 tools
 - [Security](https://tools.msportals.io/lists/security.txt): 325 tools
 - [Copilot and AI](https://tools.msportals.io/lists/copilot-and-ai.txt): 239 tools
-- [Microsoft 365](https://tools.msportals.io/lists/microsoft-365.txt): 237 tools
+- [Microsoft 365](https://tools.msportals.io/lists/microsoft-365.txt): 238 tools
 - [Intune](https://tools.msportals.io/lists/intune.txt): 211 tools
 - [AI/MCP](https://tools.msportals.io/lists/ai-mcp.txt): 204 tools
 - [Entra](https://tools.msportals.io/lists/entra.txt): 190 tools
@@ -26,7 +26,7 @@ Use it to find a free tool for a Microsoft admin job. Each entry says what the t
 - [Apple](https://tools.msportals.io/lists/apple.txt): 30 tools
 - [Teams](https://tools.msportals.io/lists/teams.txt): 28 tools
 - [Purview](https://tools.msportals.io/lists/purview.txt): 22 tools
-- [Licensing](https://tools.msportals.io/lists/licensing.txt): 10 tools
+- [Licensing](https://tools.msportals.io/lists/licensing.txt): 11 tools
 - [Training](https://tools.msportals.io/lists/training.txt): 7 tools
 
 ## Full list

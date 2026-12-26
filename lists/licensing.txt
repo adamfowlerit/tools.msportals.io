@@ -1,6 +1,6 @@
 # Licensing tools
 
-10 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+11 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -14,3 +14,4 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Microsoft 365 Maps | https://m365maps.com/ | Licensing diagrams and feature comparisons. | Web | No access or data needed
 - MSCommerce | https://www.powershellgallery.com/packages/MSCommerce | Control which Microsoft 365 products staff can buy themselves. | PowerShell | Install or run it | Can change your tenant
 - SeanShares Microsoft 365 tools | https://seanshares.com/microsoft-365-tools/ | Check tenant names, decode licence SKUs, read email headers and look up sign-in errors. | Web | Paste or type: not tested | Includes: AADSTS Error Code Lookup, M365 Graph Permissions Lookup, M365 License SKU Lookup, Microsoft 365 Email Header Analyzer, Microsoft 365 Tenant Name Check
+- Unused Microsoft 365 License Finder | https://tekautomations.com/unused-license-finder/ | List paid licences nobody seems to be using, from an Active users report. | Web | Paste or type: nothing sent in our test

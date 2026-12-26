@@ -1,6 +1,6 @@
 # Microsoft 365 tools
 
-237 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+238 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -223,6 +223,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - To Do MCP by Fabien Butz | https://github.com/fabienbutz/microsoft-todo-mcp | Use Microsoft To Do from an AI assistant. | AI agent tool | Install or run it | Can change your tenant
 - TrustM365 | https://github.com/antoporter/trustm365 | Spot changes to Microsoft 365 settings against a baseline. | Web | Install or run it | Can change your tenant
 - Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
+- Unused Microsoft 365 License Finder | https://tekautomations.com/unused-license-finder/ | List paid licences nobody seems to be using, from an Active users report. | Web | Paste or type: nothing sent in our test
 - Vex | https://github.com/CodeOne45/vex-tui | View and edit Excel and CSV files in a terminal. | Command line | Install or run it
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
 - Visio Automation skill | https://github.com/renzo1031/visio-automation-skill | Teaches an AI assistant to control Visio, including its shapes and connectors. | AI agent tool | Install or run it

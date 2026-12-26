@@ -1,6 +1,6 @@
 # Community tools for Microsoft admins
 
-2171 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
+2172 free tools, from https://tools.msportals.io/ (a community list, not run by Microsoft).
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
@@ -1964,6 +1964,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - unix-pwsh | https://github.com/CrazyWolf13/unix-pwsh | Make PowerShell feel like a Linux shell. | PowerShell | Install or run it
 - UnpackDacPac | https://github.com/devlead/UnpackDacPac | Create a deployment script from a dacpac without a database. | Command line | Install or run it
 - Untitled Goose Tool | https://github.com/cisagov/untitledgoosetool | Collect logs and settings from Entra, Azure and Microsoft 365 during an incident. | Command line | Install or run it
+- Unused Microsoft 365 License Finder | https://tekautomations.com/unused-license-finder/ | List paid licences nobody seems to be using, from an Active users report. | Web | Paste or type: nothing sent in our test
 - Update-IntuneAssignment | https://github.com/powerstacks-corp/Update-IntuneAssignments | Add or remove Intune assignments and scope tags in bulk. | PowerShell | Install or run it | Can change your tenant
 - UpdateHub | https://github.com/CameronCodesStuff/UpdateHub | Pick which drivers, apps and Windows updates to install. | PowerShell | Install or run it
 - UpdateServicesDsc | https://github.com/dsccommunity/UpdateServicesDsc | Set up Windows Server Update Services with DSC. | PowerShell | Install or run it

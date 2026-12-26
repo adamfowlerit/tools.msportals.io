@@ -3,7 +3,7 @@
 "description": "Free tools from the community and from Microsoft. A community list, not run by Microsoft.",
 "source": "https://tools.msportals.io/",
 "help": "Access labels come from public pages and code, not from signing in. canChangeTenant means the tool can change or delete things in a Microsoft tenant. includes names the tools inside a bundle.",
-"count": 2171,
+"count": 2172,
 "tools": [
 {
 "name": "1PhoneMirror",
@@ -33990,6 +33990,23 @@
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "sourceCode": "https://github.com/cisagov/untitledgoosetool"
+},
+{
+"name": "Unused Microsoft 365 License Finder",
+"url": "https://tekautomations.com/unused-license-finder/",
+"description": "List paid licences nobody seems to be using, from an Active users report.",
+"products": [
+"Licensing",
+"Microsoft 365"
+],
+"type": "Web",
+"access": "Paste or type: nothing sent in our test",
+"madeBy": [
+"Tanner Sprague"
+],
+"madeByMicrosoft": false,
+"canChangeTenant": false,
+"notes": "The page also offers a paid licence check. Data test, 26 December 2026. Tried with a made-up user report. It only told its server that the tool was used. The optional form for the paid check wasn't tested."
 },
 {
 "name": "Update-IntuneAssignment",
