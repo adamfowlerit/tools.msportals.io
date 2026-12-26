@@ -1,7 +1,7 @@
 name: Update tool lists
 
 # When the tools in index.html change, rebuild llms.txt, tools.json, tools.txt and lists/,
-# which AI apps read.
+# which AI apps read, and the product pages and sitemap.xml, which search engines read.
 
 on:
   workflow_dispatch:
@@ -38,7 +38,7 @@ jobs:
       - name: Commit the lists
         id: commit
         run: |
-          git add llms.txt tools.json tools.txt lists
+          git add llms.txt tools.json tools.txt lists products sitemap.xml
           if git diff --cached --quiet; then
             echo "The lists are already up to date."
             exit 0

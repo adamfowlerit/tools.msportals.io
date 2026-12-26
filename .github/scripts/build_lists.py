@@ -1,10 +1,12 @@
-"""Write the tool list as JSON and plain text, plus llms.txt, from the data in index.html.
+"""Write the tool list as JSON and plain text, a page for each product, llms.txt and the sitemap, from the data in index.html.
 
 Usage: python .github/scripts/build_lists.py
 """
 import json
 import pathlib
 import re
+from html import escape
+from urllib.parse import urlsplit
 
 SITE = "https://tools.msportals.io/"
 html = pathlib.Path("index.html").read_text(encoding="utf-8")
@@ -63,13 +65,14 @@ products = {}
 for t in tools:
     for p in t["t"]:
         products.setdefault(p, []).append(t)
-slug = {p: re.sub(r"[^a-z0-9]+", "-", p.lower()) + ".txt" for p in products}
+slug = {p: re.sub(r"[^a-z0-9]+", "-", p.lower()) for p in products}
+by_size = sorted(products, key=lambda p: (-len(products[p]), p))
 
-for old in pathlib.Path("lists").glob("*.txt"):
-    if old.name not in slug.values():
+for old in [*pathlib.Path("lists").glob("*.txt"), *pathlib.Path("products").glob("*.html")]:
+    if old.stem not in slug.values():
         old.unlink()
 for p, rows in products.items():
-    write(f"lists/{slug[p]}", text(f"{p} tools", rows))
+    write(f"lists/{slug[p]}.txt", text(f"{p} tools", rows))
 write("tools.txt", text("Community tools for Microsoft admins", tools))
 write("tools.json", json.dumps({
     "name": "Community tools for Microsoft admins",
@@ -83,7 +86,7 @@ write("tools.json", json.dumps({
 }, ensure_ascii=False, indent=0) + "\n")
 
 by_product = "\n".join(
-    f"- [{p}]({SITE}lists/{slug[p]}): {len(products[p])} tools" for p in sorted(products, key=lambda p: (-len(products[p]), p)))
+    f"- [{p}]({SITE}lists/{slug[p]}.txt): {len(products[p])} tools" for p in by_size)
 write("llms.txt", f"""# Community tools for Microsoft admins
 
 > {len(tools)} free tools for people who run Microsoft 365, Entra, Intune, Azure, Windows and related products, from the community and from Microsoft. A community list, not run by Microsoft.
@@ -104,4 +107,103 @@ Use it to find a free tool for a Microsoft admin job. Each entry says what the t
 - [FAQ]({SITE}faq.html): what a tool needs to be listed, and how to suggest or question one
 - [MSPortals.io](https://msportals.io/llms.txt): a directory of Microsoft portals
 """)
+
+# --- Product pages: plain HTML that needs no script, so search engines and links can use them ---
+stylesheet = re.search(r'href="(style\.css[^"]*)"', html).group(1)
+analytics = re.search(r"<!-- Google Analytics -->.*?gtag\('config'.*?</script>\r?\n", html, re.S).group(0).replace("\r\n", "\n")
+SUGGEST = "https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=suggest-tool.yml"
+
+
+def link(url, label):
+    return f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{escape(label)}</a>'
+
+
+def card(t):
+    """The same card that index.html draws."""
+    by = "by " + " &amp; ".join(link(url, name) if url else escape(name) for name, url in t["c"]) if t["c"] else "Creator not listed here"
+    out = [
+        f'<div class="card"><h2>{link(t["u"], t["n"])}</h2>',
+        f'<div class="by">{by}</div>',
+        f'<div class="host">{escape(re.sub("^www[.]", "", urlsplit(t["u"]).hostname))}</div>',
+        f'<p>{escape(t["d"])}</p>',
+    ]
+    if t.get("i"):
+        attributes = 'class="bundle long" tabindex="0"' if len(t["i"]) > 80 else 'class="bundle"'
+        out.append(f'<div {attributes}><b>{len(t["i"])} tools inside: </b>{escape(", ".join(t["i"]))}</div>')
+    labels = ['<span class="writes">Can write to your tenant</span>'] if t["w"] else []
+    labels += [f'<span class="access a-{t["a"]}">{escape(access[t["a"]])}</span>', f'<span class="tag">{escape(t["k"])}</span>']
+    if t["m"]:
+        labels.append('<span class="tag">Made by Microsoft</span>')
+    if t["f"]:
+        labels.append('<span class="flag">Free tier</span>')
+    out.append(f'<div class="labels">{"".join(labels)}</div>')
+    notes = [t["f"], t["x"], t.get("tx"), t.get("b") and "Evidence: " + t["b"].lower()]
+    out += [f'<span class="basis">{escape(n)}</span>' for n in notes if n]
+    if t["s"]:
+        out.append(f'<div class="basis">{link(t["s"], "Source code")}</div>')
+    tags = t["t"] + (["Bundles"] if t.get("i") else [])
+    out.append(f'<div class="tags">{"".join(f"""<span class="tag">{escape(x)}</span>""" for x in tags)}</div></div>')
+    return "".join(out)
+
+
+def page(path, title, description, sub, body, current=False):
+    """A page in products/, in the same shell as the FAQ page."""
+    here = ' aria-current="page"' if current else ""
+    write(path, f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)} - Tools.MSPortals.io</title>
+<meta name="description" content="{escape(description)}">
+<link rel="canonical" href="{SITE}{path.removesuffix("index.html")}">
+<link rel="stylesheet" href="../{stylesheet}">
+<link rel="describedby" type="text/plain" href="/llms.txt" title="Tool lists for AI apps">
+{analytics}</head>
+<body>
+<header><div class="wrap">
+  <h1>{escape(title)}</h1>
+  <p class="sub">{sub}</p>
+  <nav><a href="../">Tools</a> <a href="./"{here}>Products</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a></nav>
+</div></header>
+<div class="wrap">
+{body}
+  <footer>Listing a tool is not an endorsement. These tools are run by other people: check what you paste or grant before using one.<br>
+  <a href="https://msportals.io/">MSPortals.io</a> &middot; <a href="../faq.html">FAQ</a> &middot; <a href="{SUGGEST}">Suggest a tool</a></footer>
+</div>
+</body>
+</html>
+""")
+
+
+def pills(current=None):
+    here = ' aria-current="page"'
+    links = "".join(
+        f'<a class="chip" href="{slug[p]}.html"{here if p == current else ""}>{escape(p)}<span>{len(products[p])}</span></a>'
+        for p in by_size)
+    return f'  <div class="products" role="group" aria-label="Product">{links}</div>'
+
+
+BANNER = ("""  <div class="banner"><b>Before you use one:</b> check what it asks for before you approve it, and don't paste real secrets. """
+          """Our labels come from public pages and code, not from signing in. <a href="../faq.html#labels">What the labels mean</a></div>""")
+for p, rows in products.items():
+    page(
+        f"products/{slug[p]}.html",
+        f"Free {p} tools",
+        f"{len(rows)} free {p} tools for Microsoft admins, from the community and from Microsoft, with labels showing what access each one wants.",
+        f'{len(rows)} tools, A to Z. <a href="../?product={slug[p]}">Search and filter them on the main list</a>.',
+        "\n".join([BANNER, pills(p), '  <div id="list">', *map(card, rows), "  </div>"]),
+    )
+page(
+    "products/index.html",
+    "Free tools by product",
+    f"{len(tools)} free tools for Microsoft admins, sorted by product: {', '.join(by_size[:8])} and more.",
+    f'Pick a product to see its tools, or <a href="../">search all {len(tools)}</a>.',
+    pills(),
+    current=True,
+)
+
+urls = ["", "faq.html", "products/", *sorted(f"products/{s}.html" for s in slug.values())]
+write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+      + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 print(f"{len(tools)} tools, {len(products)} products")
