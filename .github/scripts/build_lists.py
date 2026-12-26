@@ -164,12 +164,12 @@ def page(path, title, description, sub, body, current=False):
 <header><div class="wrap">
   <h1>{escape(title)}</h1>
   <p class="sub">{sub}</p>
-  <nav><a href="../">Tools</a> <a href="./"{here}>Products</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a> <a href="https://github.com/adamfowlerit/tools.msportals.io">GitHub</a></nav>
+  <nav><a href="../">Tools</a> <a href="../faq.html">FAQ</a> <a href="{SUGGEST}">Suggest a tool</a> <a href="https://msportals.io/">MSPortals.io</a> <a href="https://github.com/adamfowlerit/tools.msportals.io">GitHub</a></nav>
 </div></header>
 <div class="wrap">
 {body}
   <footer>Listing a tool is not an endorsement. These tools are run by other people: check what you paste or grant before using one.<br>
-  <a href="https://msportals.io/">MSPortals.io</a> &middot; <a href="../faq.html">FAQ</a> &middot; <a href="{SUGGEST}">Suggest a tool</a></footer>
+  <a href="https://msportals.io/">MSPortals.io</a> &middot; <a href="./"{here}>Products</a> &middot; <a href="../faq.html">FAQ</a> &middot; <a href="{SUGGEST}">Suggest a tool</a></footer>
 </div>
 </body>
 </html>
