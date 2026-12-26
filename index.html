@@ -6,7 +6,7 @@
 <meta name="msvalidate.01" content="8998A20411C8467E85D2E8AB8C6B164E">
 <title>Tools.MSPortals.io - Community Tools for Microsoft Administrators</title>
 <meta name="description" content="Free tools for Microsoft admins, from the community and from Microsoft, with labels showing what access each one wants.">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <link rel="describedby" type="text/plain" href="/llms.txt" title="Tool lists for AI apps">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L7S9SLHDE4"></script>
@@ -34,6 +34,11 @@
     <label>Price <select id="price"></select></label>
   </div>
   <div class="result"><div id="count" aria-live="polite"></div><button type="button" id="clear" hidden>Clear filters</button></div>
+  <section id="picks" hidden>
+    <p class="row-label" id="picks-label"></p>
+    <div id="picks-row"></div>
+    <p class="row-label">All tools, A to Z</p>
+  </section>
   <div id="list"></div>
   <footer>Listing a tool is not an endorsement. These tools are run by other people: check what you paste or grant before using one.<br>
   Links were last requested on 23 December 2026. <a href="https://msportals.io/">MSPortals.io</a> &middot; <a href="faq.html">FAQ</a> &middot; <a href="https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=suggest-tool.yml">Suggest a tool</a></footer>
@@ -105,6 +110,20 @@ function bundle(names, words) {
   return box;
 }
 
+// The full list starts with a row of random tools, chosen again on each page load: three on a desktop, one on a phone.
+// Tools whose notes say they are no longer updated are left out.
+const NOT_UPDATED = /no longer (updated|gets updates)|last updated in/i;
+const picks = [];
+for (const pool = tools.filter(t => !NOT_UPDATED.test(t.x)); picks.length < 3;) picks.push(...pool.splice(Math.floor(Math.random() * pool.length), 1));
+const picksBox = document.getElementById("picks"), picksRow = document.getElementById("picks-row");
+function fitPicks() {
+  if (picksBox.hidden) return;
+  const fit = Math.min(3, getComputedStyle(picksRow).gridTemplateColumns.split(" ").length); // one card for each column
+  [...picksRow.children].forEach((card, i) => { card.hidden = i >= fit; });
+  document.getElementById("picks-label").textContent = ["", "Random pick", "Two random picks", "Three random picks"][fit];
+}
+window.addEventListener("resize", fitPicks);
+
 function render() {
   const words = state.q.split(/\s+/).filter(Boolean);
   const shown = tools.filter(t =>
@@ -124,7 +143,7 @@ function render() {
   selects.forEach(s => { s.value = state[s.id]; s.classList.toggle("on", Boolean(s.value)); });
   clear.hidden = !picked.size && !Object.values(state).some(Boolean);
   document.getElementById("count").textContent = `${shown.length} of ${tools.length} tools` + (picked.size ? ` (in ${[...picked].join(" and ")})` : "");
-  document.getElementById("list").replaceChildren(...shown.map(t => {
+  const drawCard = t => {
     const card = el("div", "card");
     const h = el("h2"), a = el("a", "", t.n);
     a.href = t.u; a.target = "_blank"; a.rel = "noopener noreferrer";
@@ -156,7 +175,11 @@ function render() {
     t.t.forEach(x => tags.append(el("span", "tag", x)));
     card.append(tags);
     return card;
-  }));
+  };
+  picksBox.hidden = !clear.hidden; // only on the full list, not with a search or filter on
+  if (!picksBox.hidden && !picksRow.children.length) picksRow.append(...picks.map(drawCard));
+  fitPicks();
+  document.getElementById("list").replaceChildren(...shown.map(drawCard));
   // Long bundles scroll, so bring the first search match into view
   document.querySelectorAll(".bundle.long").forEach(box => { const hit = box.querySelector("mark"); if (hit) box.scrollTop = hit.offsetTop - box.offsetTop - 24; });
 }
