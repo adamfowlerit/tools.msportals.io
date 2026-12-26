@@ -48,9 +48,14 @@ select.on { border-color:var(--green); color:var(--green); }
 #clear[hidden] { display:none; }
 
 #count { color:var(--green); font-size:13px; }
-#list { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap:10px; }
+#list, #picks-row { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap:10px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:4px; padding:12px 14px; display:flex; flex-direction:column; gap:6px; min-width:0; content-visibility:auto; contain-intrinsic-size:auto 200px; }
 .card:hover { border-color:var(--green); }
+.card[hidden] { display:none; }
+.row-label { margin:0 0 8px; color:var(--green); font-size:13px; }
+#picks { margin-bottom:8px; }
+#picks-row .card { content-visibility:visible; } /* always on screen, so measure it before the list is placed */
+#picks .row-label:last-child { margin-top:18px; }
 .card h2 { margin:0; font-size:17px; font-weight:normal; }
 .card h2 a { color:var(--green); text-decoration:none; }
 .card h2 a:hover { text-decoration:underline; }
