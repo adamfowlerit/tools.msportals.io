@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="msvalidate.01" content="8998A20411C8467E85D2E8AB8C6B164E">
 <title>Tools.MSPortals.io - Community Tools for Microsoft Administrators</title>
+<link rel="canonical" href="https://tools.msportals.io/">
 <meta name="description" content="Free tools for Microsoft admins, from the community and from Microsoft, with labels showing what access each one wants.">
 <link rel="stylesheet" href="style.css?v=10">
 <link rel="describedby" type="text/plain" href="/llms.txt" title="Tool lists for AI apps">
@@ -57,7 +58,7 @@ const pills = Object.keys(tagCounts).sort((a, b) => tagCounts[b] - tagCounts[a])
   b.type = "button";
   b.value = tag;
   b.append(el("span", "", String(tagCounts[tag])));
-  b.onclick = () => { if (!picked.delete(tag)) picked.add(tag); render(); };
+  b.onclick = () => { if (!picked.delete(tag)) picked.add(tag); update(); };
   return b;
 });
 document.getElementById("tags").append(...pills);
@@ -67,12 +68,37 @@ const selects = ["type", "access", "maker", "price"].map(key => document.getElem
 function options(key, all, items) {
   const box = document.getElementById(key);
   box.append(new Option(all, ""), ...items.filter(([, , n]) => n).map(([value, label, n]) => new Option(`${label} (${n})`, value)));
-  box.onchange = () => { state[key] = box.value; render(); };
+  box.onchange = () => { state[key] = box.value; update(); };
 }
 options("type", "Any type", [...new Set(tools.map(t => t.k))].sort().map(k => [k, k, count(t => t.k === k)]));
 options("access", "Any access", Object.entries(ACCESS).map(([k, v]) => [k, v, count(t => t.a === k)]));
 options("maker", "Anyone", [["ms", "Microsoft", count(t => t.m)], ["community", "Community and vendors", count(t => !t.m)]]);
 options("price", "Any price", [["free", "No paid tier seen", count(t => !t.f)], ["tier", "Free tier, paid options", count(t => t.f)]]);
+
+// The search and filters go in the address, so a view can be shared: ?q=mfa&product=entra&product=intune&type=web
+const slug = text => text.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+function readAddress() {
+  const params = new URLSearchParams(location.search), q = (params.get("q") || "").trim();
+  search.value = q;
+  state.q = q.toLowerCase();
+  const products = params.getAll("product").map(slug);
+  pills.forEach(b => { if (products.includes(slug(b.value))) picked.add(b.value); });
+  selects.forEach(s => {
+    const wanted = slug(params.get(s.id) || ""), option = [...s.options].find(o => o.value && slug(o.value) === wanted);
+    if (option) state[s.id] = option.value;
+  });
+}
+function writeAddress() {
+  const url = new URL(location.href), params = url.searchParams;
+  ["q", "product", ...selects.map(s => s.id)].forEach(key => params.delete(key));
+  if (search.value.trim()) params.set("q", search.value.trim());
+  picked.forEach(tag => params.append("product", slug(tag)));
+  selects.forEach(s => { if (state[s.id]) params.set(s.id, slug(state[s.id])); });
+  // Replaces the address instead of adding to the browser history. Analytics counts a page view each time
+  // history.replaceState is called, so this calls the browser's own copy, which Analytics doesn't watch
+  if (url.href !== location.href) History.prototype.replaceState.call(history, history.state, "", url.href);
+}
+function update() { writeAddress(); render(); }
 
 // Wait for a pause in typing, because every search redraws the whole list
 let typing;
@@ -82,14 +108,14 @@ function toResults() {
   const gap = result.getBoundingClientRect().top - searchbar.offsetHeight;
   if (gap < 0) window.scrollBy(0, gap);
 }
-search.oninput = () => { clearTimeout(typing); typing = setTimeout(() => { state.q = search.value.toLowerCase(); render(); toResults(); }, 150); };
+search.oninput = () => { clearTimeout(typing); typing = setTimeout(() => { state.q = search.value.toLowerCase(); update(); toResults(); }, 150); };
 clear.onclick = () => {
   clearTimeout(typing);
   for (const key in state) state[key] = "";
   picked.clear();
   document.getElementById("tags").scrollLeft = 0;
   search.value = "";
-  render();
+  update();
   search.focus();
 };
 
@@ -160,6 +186,7 @@ function render() {
   // Long bundles scroll, so bring the first search match into view
   document.querySelectorAll(".bundle.long").forEach(box => { const hit = box.querySelector("mark"); if (hit) box.scrollTop = hit.offsetTop - box.offsetTop - 24; });
 }
+readAddress();
 render();
 </script>
 </body>
