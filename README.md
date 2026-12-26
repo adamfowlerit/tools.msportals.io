@@ -12,10 +12,11 @@ It's part of [MSPortals.io](https://msportals.io/), which lists Microsoft's own 
 
 The labels come from each tool's public pages and code, and most tools haven't been installed or signed in to. Being listed isn't an endorsement, so check a tool yourself before you give it data or access.
 
-## Suggesting or questioning a tool
+## Suggestions and feedback
 
 - [Suggest a tool](https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=suggest-tool.yml). Your own is fine, just say that it's yours.
 - [Question a listed tool](https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=query-listing.yml) if the link is broken, a label is wrong, it isn't free any more or it looks unsafe. Use this one too if it's your tool and you want it changed or removed.
+- [Give feedback](https://github.com/adamfowlerit/tools.msportals.io/issues/new?template=feedback.yml) about the site itself.
 
 The [FAQ](https://tools.msportals.io/faq.html) has the full rules for what gets listed. In short, a tool has to be free, work, be useful to a Microsoft admin and say what it does. Trials, attack tools, licence bypasses and one-off scripts aren't listed.
 
