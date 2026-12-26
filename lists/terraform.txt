@@ -4,7 +4,7 @@
 Each line is: name | address | what it does | type | access it needs | other notes.
 Nobody has signed in to these tools to confirm the access labels, so check what a tool asks for before approving it.
 
-- ARM to Terraform | https://jsontotable.org/arm-to-terraform | A first draft of Terraform from an ARM template. | Web | Paste or type: not tested
+- ARM to Terraform | https://jsontotable.org/arm-to-terraform | A first draft of Terraform from an ARM template. | Web | Paste or type: sends to another service
 - Atlantis | https://github.com/runatlantis/atlantis | Run Terraform from pull requests, self-hosted. | Command line | Install or run it | Can change your tenant
 - AzAPI provider | https://registry.terraform.io/providers/Azure/azapi/latest | Use any Azure API from Terraform, including new features. | Terraform provider | Install or run it | Can change your tenant
 - aztfmigrate | https://github.com/Azure/aztfmigrate | Move Terraform resources between the AzAPI and AzureRM providers. | Command line | Install or run it
@@ -16,15 +16,15 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AzureAD provider | https://registry.terraform.io/providers/hashicorp/azuread/latest/docs | Manage Entra ID users, groups and apps with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - azurecaf provider | https://github.com/aztfmod/terraform-provider-azurecaf | Consistent Azure resource names in Terraform. | Terraform provider | Install or run it
 - AzureRM provider | https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs | The main Terraform provider for managing Azure. | Terraform provider | Install or run it | Can change your tenant
-- Bicep to Terraform | https://jsontotable.org/bicep-to-terraform | A first draft of Terraform from a Bicep file. | Web | Paste or type: not tested
+- Bicep to Terraform | https://jsontotable.org/bicep-to-terraform | A first draft of Terraform from a Bicep file. | Web | Paste or type: sends to another service
 - Brainboard | https://www.brainboard.co/ | Design cloud architecture visually and generate code. | Web | Needs a sign-in | Free tier: Free level with paid plans
 - Checkov | https://github.com/bridgecrewio/checkov | Find misconfigurations in infrastructure code. | Command line | Install or run it
 - cloud-sec-auditor | https://github.com/liuxiaomingskm/cloud-sec-auditor | Check Terraform plans and exported Azure settings for security problems. | Command line | Install or run it
-- CloudForge Terraform Visualizer | https://cloudforge.cloud/terraform-visualizer | Turn pasted code into an architecture diagram. | Web | Paste or type: not tested | Free tier: Cloud import and code generation are paid
+- CloudForge Terraform Visualizer | https://cloudforge.cloud/terraform-visualizer | Turn pasted code into an architecture diagram. | Web | Paste or type: sends to its server | Free tier: Cloud import and code generation are paid
 - hcledit | https://github.com/minamijoyo/hcledit | Edit HCL files from the command line. | Command line | Install or run it
 - Infracost | https://github.com/infracost/infracost | Estimate the cost of a change before applying it. | Command line | Install or run it | Free tier: Cloud features are paid
 - InfraMap | https://github.com/cycloidio/inframap | Graph resources from state or code. | Command line | Install or run it
-- InfraMap online (8gwifi) | https://8gwifi.org/inframap.jsp | Diagrams from state files or code. | Web | Paste or type: not tested
+- InfraMap online (8gwifi) | https://8gwifi.org/inframap.jsp | Diagrams from state files or code. | Web | Paste or type: nothing sent in our test
 - Microsoft 365 provider (Deployment Theory) | https://github.com/deploymenttheory/terraform-provider-microsoft365 | Manage Microsoft 365 settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft 365 provider (TerraProvider) | https://github.com/terraprovider/terraform-provider-microsoft365wp | Manage Intune and Entra settings with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Microsoft Fabric provider | https://registry.terraform.io/providers/microsoft/fabric | Manage Microsoft Fabric with Terraform. | Terraform provider | Install or run it | Can change your tenant
@@ -33,10 +33,10 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Rover | https://github.com/im2nguyen/rover | Explore state and configuration visually. | Command line | Install or run it
 - tenv | https://github.com/tofuutils/tenv | Manage Terraform and OpenTofu versions. | Command line | Install or run it
 - Terraform for VS Code | https://github.com/hashicorp/vscode-terraform | Terraform language support in the editor. | Editor extension | Install or run it
-- Terraform Plan Browser Viewer | https://typicalrunt.me/tfplanviewer/ | Review a plan as an interactive report. | Web | Paste or type: not tested
+- Terraform Plan Browser Viewer | https://typicalrunt.me/tfplanviewer/ | Review a plan as an interactive report. | Web | Paste or type: nothing sent in our test
 - Terraform provider for SQL Server | https://github.com/muecahit94/terraform-provider-mssql | Manage SQL Server and Azure SQL databases, users and permissions with Terraform. | Terraform provider | Install or run it | Can change your tenant
 - Terraform State Importer | https://github.com/Azure/terraform-state-importer | Bring large existing Azure environments under Terraform modules. | Command line | Install or run it
-- Terraform State Visualizer (devutils) | https://devutils.lol/tools/terraform-state-visualizer | Draw a diagram from a state file. | Web | Paste or type: not tested
+- Terraform State Visualizer (devutils) | https://devutils.lol/tools/terraform-state-visualizer | Draw a diagram from a state file. | Web | Paste or type: nothing sent in our test
 - Terraform tasks for Azure DevOps | https://marketplace.visualstudio.com/items?itemName=ms-devlabs.custom-terraform-tasks | Install and run Terraform in Azure Pipelines. | Azure DevOps extension | Install or run it | Can change your tenant
 - terraform-docs | https://github.com/terraform-docs/terraform-docs | Generate documentation for modules. | Command line | Install or run it
 - Terragrunt | https://github.com/gruntwork-io/terragrunt | Organise and scale Terraform code. | Command line | Install or run it | Can change your tenant
@@ -49,4 +49,4 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - tfupdate | https://github.com/minamijoyo/tfupdate | Update version constraints. | Command line | Install or run it
 - Trivy | https://github.com/aquasecurity/trivy | Scan infrastructure code for security problems. | Command line | Install or run it
 - WinDNS provider | https://github.com/nrkno/terraform-provider-windns | Manage Windows DNS server records with Terraform. | Terraform provider | Install or run it
-- Zactra Terraform Plan Viewer | https://tools.zactra.com/terraform-plan-viewer | View a plan in a structured layout. | Web | Paste or type: not tested
+- Zactra Terraform Plan Viewer | https://tools.zactra.com/terraform-plan-viewer | View a plan in a structured layout. | Web | Paste or type: nothing sent in our test

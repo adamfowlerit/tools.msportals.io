@@ -23,7 +23,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Kusto Workbench | https://marketplace.visualstudio.com/items?itemName=angelos-petropoulos.vscode-kusto-workbench | Run KQL in a notebook with charts. | Editor extension | Install or run it
 - KustoForge | https://github.com/ChrisHuber1/KustoForge | Build KQL queries for Defender and Sentinel from a form. | Desktop app | Install or run it
 - KustoHawk | https://github.com/Bert-JanP/KustoHawk | Collect signs of compromise for a user or device from Defender and Sentinel. | PowerShell | Install or run it
-- LogLens | https://zrnge.com/LogLens/ | Explore any log file and query it with KQL. | Web | Paste or type: not tested
+- LogLens | https://zrnge.com/LogLens/ | Explore any log file and query it with KQL. | Web | Paste or type: nothing sent in our test
 - M365DefenderStuff | https://www.powershellgallery.com/packages/M365DefenderStuff | Work with Defender APIs from PowerShell. | PowerShell | Install or run it
 - macOS Device Control Editor | https://macdevicecontrol.sastu-insights.com | Edit Defender device control policies for macOS. | Web | No access or data needed
 - MDE API GUI | https://github.com/microsoft/mde-api-gui | Run Defender for Endpoint actions on many devices at once. | PowerShell | Install or run it | Can change your tenant
@@ -42,7 +42,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Security Investigator | https://github.com/SCStelz/security-investigator | Automate investigations across Sentinel and Defender XDR. | AI agent tool | Install or run it
 - SentinelToXDR | https://github.com/pkhabazi/SentinelToXDR | Move Sentinel analytics rules to Defender XDR custom detections. | PowerShell | Install or run it | Can change your tenant
 - SIGMA Rule Generator | https://wadforth.github.io/sigma-generator/ | Build Sigma rules and convert them to KQL. | Web | No access or data needed
-- Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: not tested | Free tier: The site also has paid plans
+- Sigma to KQL | https://df00tech.com/detections/tools/sigma-to-kql | Convert Sigma rules to KQL. | Web | Paste or type: nothing sent in our test | Free tier: The site also has paid plans
 - Telemetry Collection Manager | https://github.com/FalconForceTeam/TelemetryCollectionManager | Manage Defender XDR custom data collection rules as files. | Command line | Install or run it | Can change your tenant
 - vigil365 | https://github.com/sameerk27/vigil365 | Self-hosted dashboard that brings Microsoft 365 security alerts together. | Web | Install or run it
 - XDR Story Parser | https://github.com/f-bader/XDRStoryParser | View Defender XDR attack stories as a process tree. | Web | Install or run it

@@ -31,6 +31,6 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - MISA | https://github.com/pathaksomesh06/MISA | Troubleshoot Intune management on a Mac. | Desktop app | Install or run it
 - Package & Push | https://github.com/pathaksomesh06/Package-and-Push | Build macOS packages from Homebrew and publish them to Intune. | Desktop app | Install or run it | Can change your tenant
 - SupportCompanion | https://github.com/macadmins/SupportCompanion | Give Mac users quick access to information and fixes. | Desktop app | Install or run it
-- swiftDialog ESP Configurator | https://www.mac-esp.com/ | Build progress dialog packages for Mac enrolment. | Web | Paste or type: not tested
+- swiftDialog ESP Configurator | https://www.mac-esp.com/ | Build progress dialog packages for Mac enrolment. | Web | Paste or type: sends to its server
 - Third Party Patcher | https://github.com/gilburns/Third-Party-Patcher | Patch third-party apps on Macs. | Desktop app | Install or run it | Can change your tenant
 - Windows AirPrint Bridge | https://github.com/salmanasmat/Windows-AirPrint-Bridge | Print from Apple devices to any Windows printer. | Command line | Install or run it

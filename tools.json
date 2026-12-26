@@ -529,13 +529,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "LodIT"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up timestamp."
 },
 {
 "name": "AD Tools",
@@ -1020,7 +1020,7 @@
 "Intune"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "AdminSignal"
 ],
@@ -1053,7 +1053,8 @@
 "Windows Update Centre",
 "Windows Update Troubleshooter"
 ],
-"freeTier": "Also sells Pro kits"
+"freeTier": "Also sells Pro kits",
+"notes": "Data test, 26 December 2026. Only the Incident Triage, Error Code & Log Lookup and Patch Compliance Analyser were tried, with made-up log lines and a made-up file."
 },
 {
 "name": "AdminToolbox",
@@ -2019,13 +2020,13 @@
 "Entra"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "tranet"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Asks for a client secret or certificate. For testing only; rotate the secret afterwards."
+"notes": "Asks for a client secret or certificate. For testing only; rotate the secret afterwards. Data test, 26 December 2026. Tried with a made-up client ID and secret. What you enter, including the secret, is sent to its server to request the token."
 },
 {
 "name": "APIOps CLI",
@@ -2299,12 +2300,13 @@
 "Azure"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "JSON to Table"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. The template was converted on the page, but Microsoft Clarity session replay, which runs on the page, recorded and sent what we pasted."
 },
 {
 "name": "Armite",
@@ -2471,13 +2473,13 @@
 "Microsoft 365"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "xpert4cyber"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. The site says logs stay on the page, but Microsoft Clarity session replay, which runs on the page, recorded and sent an email address from our made-up log."
 },
 {
 "name": "Authenticated Scripts",
@@ -2780,13 +2782,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Florian Salzmann"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a QR code for a made-up device."
 },
 {
 "name": "AutoRuns PowerShell module",
@@ -4680,12 +4682,13 @@
 "Azure"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "endgor"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. The domain you look up is sent to its server."
 },
 {
 "name": "Azure icons for draw.io",
@@ -4811,12 +4814,13 @@
 "Azure"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "endgor"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. The IP address you look up is sent to its server, in the web address."
 },
 {
 "name": "Azure IPAM",
@@ -6066,7 +6070,7 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "AzureBlog"
 ],
@@ -6139,7 +6143,7 @@
 "Win32 app command builder",
 "Windows Sandbox config builder"
 ],
-"notes": "Says tools run in your browser and need no sign-up."
+"notes": "Data test, 26 December 2026. Only five tools were tried. The JWT decoder, email header analyser and sign-in log explainer sent nothing. The tenant ID lookup sent the domain to Microsoft, and the email security checker sent it to Google's public DNS."
 },
 {
 "name": "azurecaf provider",
@@ -6769,12 +6773,13 @@
 "Azure"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "JSON to Table"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. The file was converted on the page, but Microsoft Clarity session replay, which runs on the page, recorded and sent what we pasted."
 },
 {
 "name": "Bicep Toolkit",
@@ -7033,7 +7038,7 @@
 "Power Platform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "BuilderVault"
 ],
@@ -7065,7 +7070,7 @@
 "Solution Layering Checklist Generator",
 "Trigger Condition Builder"
 ],
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Only the Power Fx formatter, Parse JSON Schema Generator, Deployment Settings File Generator and Delegation Checker were tried."
 },
 {
 "name": "Bulk Crap Uninstaller",
@@ -7262,13 +7267,13 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Cloudek"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up policy. The optional Explain with AI button sent a summary of the findings to its server, without the policy name."
 },
 {
 "name": "CA Policy Simulator",
@@ -7279,13 +7284,13 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Jasper Bernaers"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up policy."
 },
 {
 "name": "CA Simulator",
@@ -8076,14 +8081,14 @@
 "Terraform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "CloudForge"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "freeTier": "Cloud import and code generation are paid",
-"notes": "State and plan files can hold secrets: check where they go before using real ones."
+"notes": "State and plan files can hold secrets, so remove them first. Data test, 26 December 2026. The code you enter is sent to its server to be drawn."
 },
 {
 "name": "Cloudfuse",
@@ -9170,13 +9175,13 @@
 "Purview"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Luke Baumber"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up pattern and sample text."
 },
 {
 "name": "Customize Visual Studio Window Title",
@@ -11047,13 +11052,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "EndpointWeekly"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with made-up dsregcmd output."
 },
 {
 "name": "DuckDB Excel Add-in",
@@ -11492,13 +11497,13 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Cloudek"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with made-up headers. The optional Explain with AI button wasn't tested."
 },
 {
 "name": "Email Health Check",
@@ -11509,13 +11514,13 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "Cloudek"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. The domain was sent to Cloudflare's public DNS to look up its records. The message headers we pasted were not sent."
 },
 {
 "name": "Email MCP",
@@ -12341,13 +12346,13 @@
 "Entra"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Cloudek"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up error. The optional Explain with AI button wasn't tested."
 },
 {
 "name": "Estimate",
@@ -13475,12 +13480,13 @@
 "Power Platform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Ashish Vishwakarma"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried with a made-up query.",
 "sourceCode": "https://github.com/AshV/FetchXmlFormatter"
 },
 {
@@ -14546,12 +14552,13 @@
 "Entra"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "Roy Klooster"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. What you search for is sent to its usage tracking server, in the page address."
 },
 {
 "name": "GraphMind",
@@ -15009,13 +15016,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "EndpointWeekly"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up sign-in file."
 },
 {
 "name": "Himmelblau",
@@ -15380,7 +15387,7 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "Merill Fernando"
 ],
@@ -15389,7 +15396,8 @@
 "includes": [
 "Conditional Access Documenter",
 "Microsoft Entra Mind Map"
-]
+],
+"notes": "Data test, 26 December 2026. Only manual generation in the Conditional Access Documenter was tried. The policies you paste are sent to its server to build the presentation. Automatic generation needs a sign-in and wasn't tested."
 },
 {
 "name": "IDWolf",
@@ -15584,7 +15592,7 @@
 "Microsoft 365"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Rizwan Shoaib"
 ],
@@ -15604,7 +15612,7 @@
 "SharePoint & Power Platform Error Decoder",
 "Site Script Generator"
 ],
-"notes": "Says nothing you paste is uploaded or stored."
+"notes": "Data test, 26 December 2026. Only the Error Decoder, JSON Column Formatter and Adaptive Card generator were tried."
 },
 {
 "name": "Incident Response PowerShell",
@@ -15666,13 +15674,13 @@
 "Terraform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "8gwifi.org"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "State and plan files can hold secrets: check where they go before using real ones."
+"notes": "State and plan files can hold secrets. Data test, 26 December 2026. Tried with made-up Terraform code. The page also runs many advertising services, and we did not see our code sent to them."
 },
 {
 "name": "Inno Setup",
@@ -16206,12 +16214,13 @@
 "PowerShell"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "Nicola Suter"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. The file you upload is sent to its server.",
 "sourceCode": "https://github.com/nicolonsky/IntuneDriveMapping"
 },
 {
@@ -16461,12 +16470,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "greebo-labs"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried with made-up patch and Windows inventory files."
 },
 {
 "name": "Intune PPPC Utility",
@@ -16545,13 +16555,13 @@
 "PowerShell"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Daniel Fraubaum"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says everything happens locally in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up registry setting."
 },
 {
 "name": "Intune Remote Help Launcher",
@@ -16749,13 +16759,13 @@
 "Intune"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "MrtnRQL"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up app. The Generate Description with AI button wasn't tested."
 },
 {
 "name": "IntuneBrew",
@@ -17376,7 +17386,7 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Marius Wyss"
 ],
@@ -17402,7 +17412,7 @@
 "Update Simulator",
 "Windows Sandbox Config Generator"
 ],
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Only the Entra ID ObjectID to SID converter, and the Autopilot DeviceLink Decoder with its built-in example, were tried."
 },
 {
 "name": "IROD",
@@ -17837,7 +17847,7 @@
 "Exchange"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "Steve the Killer"
 ],
@@ -17856,6 +17866,7 @@
 "Windows Error Code Lookup",
 "Windows Event Lookup"
 ],
+"notes": "Data test, 26 December 2026. Only four tools were tried. The Email Header Parser, Windows Error Code Lookup and M365 License SKU Decoder sent nothing. Domain Lookup sent the domain to rdap.org and Cloudflare's public DNS.",
 "sourceCode": "https://github.com/SteveTheKiller/killer-tools-site"
 },
 {
@@ -18817,13 +18828,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Jasper Bernaers"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up sign-in log."
 },
 {
 "name": "Log Horizon",
@@ -18902,13 +18913,13 @@
 "Defender"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "zrnge"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up log file. The optional AI analyst wasn't tested."
 },
 {
 "name": "LogonTracer",
@@ -19021,10 +19032,10 @@
 "Microsoft 365"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. What you search for from the home page is sent to its server, in the web address."
 },
 {
 "name": "M365 ARGUS",
@@ -20151,12 +20162,13 @@
 "Microsoft 365"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Microsoft"
 ],
 "madeByMicrosoft": true,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried with made-up headers. The page sent usage data to Microsoft's Application Insights, without anything from the headers.",
 "sourceCode": "https://github.com/microsoft/MHA"
 },
 {
@@ -21683,12 +21695,13 @@
 "Microsoft 365"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Torben Buck"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried with a made-up email.",
 "sourceCode": "https://github.com/Rasalas/msg-reader"
 },
 {
@@ -23863,13 +23876,13 @@
 "SharePoint"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "SharePoint Smart Solutions"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. The site says data stays on the page, but Microsoft Clarity session replay, which runs on the page, recorded and sent the site address and folder path we typed."
 },
 {
 "name": "PATHS",
@@ -24065,13 +24078,13 @@
 "Power BI"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "jonathanjihwankim"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up project. The page only told its usage tracker, Plausible, how many tables and measures there were."
 },
 {
 "name": "PBIP Impact Analyzer",
@@ -24081,12 +24094,13 @@
 "Power BI"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Jihwan Kim"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried by opening a made-up project.",
 "sourceCode": "https://github.com/JonathanJihwanKim/pbip-impact-analyzer"
 },
 {
@@ -24097,13 +24111,13 @@
 "Power BI"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "jonathanjihwankim"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried by opening a made-up project."
 },
 {
 "name": "PBIP Studio",
@@ -25254,7 +25268,7 @@
 "Power Platform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "wyattdave"
 ],
@@ -25287,7 +25301,8 @@
 "Unmanaged",
 "Utility",
 "VS Orchestrator"
-]
+],
+"notes": "Data test, 26 December 2026. Only Unmanaged, AutoReview and Flow Utilizer were tried, with a made-up solution."
 },
 {
 "name": "Power DevOps Tools",
@@ -25675,7 +25690,7 @@
 "Power Platform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "PowerApps Ninja"
 ],
@@ -25688,7 +25703,7 @@
 "Power Fx Formula Checker",
 "SVG to Power Fx Converter"
 ],
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Only the JWT Decoder, Power Fx Formula Checker and SVG to Power Fx Converter were tried."
 },
 {
 "name": "PowerAppsControl",
@@ -26481,12 +26496,13 @@
 "PowerShell"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "CloudCook"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Only the command builder was tried, with the telemetry option left off as it is by default."
 },
 {
 "name": "PSADTree",
@@ -28564,7 +28580,7 @@
 "Intune"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "RVA Tech Visions"
 ],
@@ -28621,7 +28637,7 @@
 "Windows Server end-of-life check",
 "Windows version and update check"
 ],
-"notes": "Its page says exports stay in your browser and only an anonymous count is sent."
+"notes": "Data test, 26 December 2026. Only two tools were tried. The MFA Coverage Gap Report sent its server only the tool name and score. The Email Domain Check also sent the domain to Cloudflare's public DNS."
 },
 {
 "name": "S.DS.P",
@@ -28880,12 +28896,13 @@
 "SQL Server"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to another service",
 "madeBy": [
 "shane-jacobeen"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. The PostHog session replay that runs on the page recorded and sent the SQL we pasted.",
 "sourceCode": "https://github.com/shane-jacobeen/schema3d"
 },
 {
@@ -29052,7 +29069,7 @@
 "Exchange"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends only to Microsoft",
 "madeBy": [
 "SeanShares"
 ],
@@ -29064,7 +29081,8 @@
 "M365 License SKU Lookup",
 "Microsoft 365 Email Header Analyzer",
 "Microsoft 365 Tenant Name Check"
-]
+],
+"notes": "Data test, 26 December 2026. Only three tools were tried. The Email Header Analyzer and AADSTS lookup sent nothing. The Tenant Name Check sent the name only to Microsoft."
 },
 {
 "name": "Search aka.ms",
@@ -29108,13 +29126,13 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "EndpointWeekly"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up device list."
 },
 {
 "name": "Security Compliance Toolkit",
@@ -29304,12 +29322,13 @@
 "Power BI"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "MrPerfectH"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried with a made-up model.",
 "sourceCode": "https://github.com/MrPerfectH/Semantic-Model-Viewer"
 },
 {
@@ -30093,14 +30112,14 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "df00tech"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "freeTier": "The site also has paid plans",
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up rule."
 },
 {
 "name": "Sign-in Log Analyzer",
@@ -30111,14 +30130,14 @@
 "Security"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "A2Z Tools"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
 "freeTier": "The site also has paid plans",
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up log. Microsoft Clarity session replay runs on the page, but we did not see anything from the log in what it sent."
 },
 {
 "name": "SignaturePortal",
@@ -30227,13 +30246,13 @@
 "Teams"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "James Arber"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up SIP message. The Analyse in Copilot button wasn't tested."
 },
 {
 "name": "SIT Explorer",
@@ -30258,13 +30277,13 @@
 "Purview"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Luke Baumber"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says your data stays in your browser."
+"notes": "Data test, 26 December 2026. Tried with made-up text."
 },
 {
 "name": "Skills for Fabric",
@@ -31808,13 +31827,13 @@
 "Windows"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "StateFile"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "Says packaging happens privately in your browser."
+"notes": "Data test, 26 December 2026. Tried with a made-up script."
 },
 {
 "name": "Static Web Apps CLI",
@@ -31873,7 +31892,7 @@
 "Power Platform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Stephan Theron"
 ],
@@ -31914,7 +31933,8 @@
 "SQL to Power Fx",
 "Theme Generator",
 "Trigger Expression Reference"
-]
+],
+"notes": "Data test, 26 December 2026. Only the Microsoft URL Parser, Flow Documentation Generator, Power Fx Formatter and API Response Analyzer were tried."
 },
 {
 "name": "Storage Cost Calculator",
@@ -32072,12 +32092,13 @@
 "Apple"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeBy": [
 "Artem Brening"
 ],
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Create .pkg automatically sends your settings to its server to build the package. Generate Local Package only told its server that it was used."
 },
 {
 "name": "SwitchCraft",
@@ -32105,12 +32126,13 @@
 "Intune"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "RFF"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
+"notes": "Data test, 26 December 2026. Tried with a made-up installer.",
 "sourceCode": "https://github.com/deadarcher/SwitchHunt"
 },
 {
@@ -32923,9 +32945,10 @@
 "Entra"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: sends to its server",
 "madeByMicrosoft": false,
-"canChangeTenant": false
+"canChangeTenant": false,
+"notes": "Data test, 26 December 2026. What you look up is sent to its server, in the web address."
 },
 {
 "name": "TenantBaseline",
@@ -33055,13 +33078,13 @@
 "Terraform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "typicalrunt"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "State and plan files can hold secrets: check where they go before using real ones."
+"notes": "State and plan files can hold secrets. Data test, 26 December 2026. Tried with a made-up plan."
 },
 {
 "name": "Terraform provider for SQL Server",
@@ -33106,13 +33129,13 @@
 "Terraform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "devutils.lol"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "State and plan files can hold secrets: check where they go before using real ones."
+"notes": "State and plan files can hold secrets. Data test, 26 December 2026. Tried with a made-up state file. PostHog session replay runs on the page, but we did not see anything from the file in what it recorded."
 },
 {
 "name": "Terraform tasks for Azure DevOps",
@@ -37438,13 +37461,13 @@
 "Terraform"
 ],
 "type": "Web",
-"access": "Paste or type: not tested",
+"access": "Paste or type: nothing sent in our test",
 "madeBy": [
 "Zactra Technologies"
 ],
 "madeByMicrosoft": false,
 "canChangeTenant": false,
-"notes": "State and plan files can hold secrets: check where they go before using real ones."
+"notes": "State and plan files can hold secrets. Data test, 26 December 2026. Tried with a made-up plan."
 },
 {
 "name": "Zero Trust Assessment",

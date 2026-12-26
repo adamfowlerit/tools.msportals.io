@@ -217,14 +217,14 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Intune Device Details GUI | https://github.com/petripaavola/IntuneDeviceDetailsGUI | See everything assigned to an Intune device, and why, in one report. | PowerShell | Install or run it
 - Intune Device Troubleshooter | https://github.com/JayRHa/intune-device-troubleshooter | Diagnose problems on an Intune device from one window. | PowerShell | Install or run it | Can change your tenant
 - Intune Device Workbench | https://github.com/tomkimberlin/intune-device-workbench | Get LAPS passwords and support Intune devices from one window. | PowerShell | Install or run it | Can change your tenant
-- Intune Drive Mapping Generator | https://intunedrivemapping.azurewebsites.net/ | Turn drive mapping Group Policy into a PowerShell script for Intune. | Web | Paste or type: not tested
+- Intune Drive Mapping Generator | https://intunedrivemapping.azurewebsites.net/ | Turn drive mapping Group Policy into a PowerShell script for Intune. | Web | Paste or type: sends to its server
 - Intune Firewall Migration | https://github.com/ennnbeee/IntuneFirewallMigration | Move Windows firewall rules from Group Policy to Intune. | PowerShell | Install or run it | Can change your tenant
 - Intune Housekeeper | https://github.com/kbentis/IntuneHousekeeper | Read-only check that lists Intune policies, apps and devices worth cleaning up. | PowerShell | Install or run it
 - Intune Hydration Kit | https://intunehydrationkit.com/ | Set up a new Intune tenant with starter policies and groups. | PowerShell | Install or run it | Can change your tenant
 - Intune Management Extension Diagnostics | https://github.com/petripaavola/Get-IntuneManagementExtensionDiagnostics | Turn Intune app and script logs into a readable timeline. | PowerShell | Install or run it
 - Intune Network Requirements | https://github.com/MHimken/IntuneNetworkRequirements | Test whether your network lets Intune through. | PowerShell | Install or run it
 - Intune One Data Collector | https://github.com/markstan/IntuneOneDataCollector | Collect the logs needed for an Intune support case. | PowerShell | Install or run it
-- Intune Registry Builder | https://headsinthecloud.blog/intuneregistrybuilder/ | Build PowerShell scripts for Windows registry changes. | Web | Paste or type: not tested
+- Intune Registry Builder | https://headsinthecloud.blog/intuneregistrybuilder/ | Build PowerShell scripts for Windows registry changes. | Web | Paste or type: nothing sent in our test
 - Intune Remote Help Launcher | https://github.com/Kanlikilic/Intune-Remote-Help-Launcher | Search for a device and start Remote Help quickly. | PowerShell | Install or run it
 - Intune Server Readiness | https://github.com/SimoneTermine/IntuneServerReadiness | Check if a tenant is ready to manage Windows Server with Intune. | PowerShell | Install or run it
 - Intune Troubleshooter | https://www.intunetroubleshooter.com/ | Turn an Intune diagnostic package into a report showing what failed on the device, and why. | PowerShell | Install or run it
@@ -366,7 +366,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PS2EXE | https://github.com/MScholtes/PS2EXE | Package a PowerShell script as a Windows program. | PowerShell | Install or run it
 - PS2EXE.Core | https://github.com/FabienTschanz/PS2EXE.Core | Turn PowerShell 5 and 7 scripts into EXE files. | PowerShell | Install or run it
 - PSADT Generator | https://psadt.workplacebuilder.nl/ | Generate deployment scripts and packages. | Web | Needs a sign-in
-- PSADT Helper | https://psadt.cloudcook.ch/ | Migrate PowerShell App Deployment Toolkit 3.x scripts. | Web | Paste or type: not tested
+- PSADT Helper | https://psadt.cloudcook.ch/ | Migrate PowerShell App Deployment Toolkit 3.x scripts. | Web | Paste or type: nothing sent in our test
 - PSADTree | https://github.com/santisq/PSADTree | Show nested Active Directory group membership as a tree. | PowerShell | Install or run it
 - PSAppDeployToolkit | https://psappdeploytoolkit.com/ | Framework for wrapping Windows app installs with user prompts, logging and deferrals. | PowerShell | Install or run it
 - PSAppDeployToolkit.WinGet | https://www.powershellgallery.com/packages/PSAppDeployToolkit.WinGet | Use WinGet inside PSAppDeployToolkit packages. | PowerShell | Install or run it

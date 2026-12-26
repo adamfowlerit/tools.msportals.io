@@ -7,7 +7,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - AIPService | https://www.powershellgallery.com/packages/AIPService | Manage the Azure Rights Management service behind Purview encryption. | PowerShell | Install or run it | Can change your tenant
 - Compliance to SKU Mapper | https://m365admintools.com/compliance-sku-mapper | Map compliance frameworks to the licences needed. | Web | No access or data needed
 - ComplianceUtility | https://www.powershellgallery.com/packages/ComplianceUtility | Collect logs to troubleshoot Purview labelling. | PowerShell | Install or run it
-- Custom SIT Builder | https://www.thepurviewpractitioner.com/tools/sit-builder | Build and test custom sensitive information types. | Web | Paste or type: not tested
+- Custom SIT Builder | https://www.thepurviewpractitioner.com/tools/sit-builder | Build and test custom sensitive information types. | Web | Paste or type: nothing sent in our test
 - DLP Planner | https://www.thepurviewpractitioner.com/tools/dlp | Plan data loss prevention policies. | Web | No access or data needed
 - DLPaC | https://github.com/s0undsystem/DLP-as-Code | Write Purview data loss prevention policies as files, test them and deploy them. | Command line | Install or run it | Can change your tenant
 - Exchange Online PowerShell | https://learn.microsoft.com/en-us/powershell/exchange/exchange-online-powershell-v2 | Manage Exchange Online, and connect to Purview, from PowerShell. | PowerShell | Install or run it | Can change your tenant
@@ -25,4 +25,4 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - PurviewPS | https://github.com/ittytheitstar/PurviewPS | Work with Purview's data governance from PowerShell. | PowerShell | Install or run it | Can change your tenant
 - Retention Builder | https://www.thepurviewpractitioner.com/tools/retention | Plan retention policies. | Web | No access or data needed
 - SIT Explorer | https://www.thepurviewpractitioner.com/tools/sit-explorer | Browse sensitive information types. | Web | No access or data needed
-- SIT X-Ray | https://www.thepurviewpractitioner.com/tools/sit-xray | See why a built-in sensitive information type matches. | Web | Paste or type: not tested
+- SIT X-Ray | https://www.thepurviewpractitioner.com/tools/sit-xray | See why a built-in sensitive information type matches. | Web | Paste or type: nothing sent in our test

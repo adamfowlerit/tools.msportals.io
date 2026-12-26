@@ -68,9 +68,9 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - pbi-context | https://github.com/Osc2405/pbi-context | Give AI assistants a readable copy of a Power BI model. | AI agent tool | Install or run it
 - pbi-tools | https://pbi.tools/ | Put Power BI files under source control. | Command line | Install or run it
 - pbidriver | https://github.com/speak2jerome/pbidriver | Let an AI assistant build and check Power BI Desktop reports. | AI agent tool | Install or run it
-- PBIP Documenter | https://jonathanjihwankim.github.io/pbip-documenter/ | Document Power BI semantic models. | Web | Paste or type: not tested
-- PBIP Impact Analyzer | https://jonathanjihwankim.github.io/pbip-impact-analyzer/ | See what breaks before you rename things in a Power BI model. | Web | Paste or type: not tested
-- PBIP Lineage Explorer | https://jonathanjihwankim.github.io/pbip-lineage-explorer/ | Trace where Power BI measures get their data. | Web | Paste or type: not tested
+- PBIP Documenter | https://jonathanjihwankim.github.io/pbip-documenter/ | Document Power BI semantic models. | Web | Paste or type: nothing sent in our test
+- PBIP Impact Analyzer | https://jonathanjihwankim.github.io/pbip-impact-analyzer/ | See what breaks before you rename things in a Power BI model. | Web | Paste or type: nothing sent in our test
+- PBIP Lineage Explorer | https://jonathanjihwankim.github.io/pbip-lineage-explorer/ | Trace where Power BI measures get their data. | Web | Paste or type: nothing sent in our test
 - PBIP Studio | https://github.com/mohammedadnant/pbip-studio | Edit and check Power BI projects and move their data sources. | Desktop app | Install or run it
 - PBIR Design Analyzer | https://github.com/bulova23/pbir-design-analyzer | Review the design of Power BI reports in VS Code. | Editor extension | Install or run it
 - pbir-utils | https://github.com/akhilannan/pbir-utils | Automate repeated clean-up jobs in Power BI report files. | Command line | Install or run it
@@ -97,7 +97,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Semantic Link Labs | https://github.com/microsoft/semantic-link-labs | Python library for managing Power BI and Fabric from a notebook. | Command line | Install or run it | Can change your tenant
 - Semantic Model Explainer | https://github.com/mjtpena/fabric-app-model-explainer | Understand a Power BI model quickly. | Web | Install or run it
 - Semantic Model Health | https://github.com/fowzanmohamed/semantic-model-health | Score Power BI semantic models and suggest fixes from a Fabric notebook. | Command line | Needs a sign-in
-- Semantic Model Viewer | https://mrperfecth.github.io/Semantic-Model-Viewer/ | View the tables, relationships and measures in a Power BI model. | Web | Paste or type: not tested
+- Semantic Model Viewer | https://mrperfecth.github.io/Semantic-Model-Viewer/ | View the tables, relationships and measures in a Power BI model. | Web | Paste or type: nothing sent in our test
 - SemanticOps MCP for Power BI | https://marketplace.visualstudio.com/items?itemName=maxanatsko.mcp-engine | Let an AI assistant read and change Power BI models. | Editor extension | Install or run it | Free tier: The core is free. Pro features need a paid licence
 - Semanticus | https://github.com/tenfingerseddy/semanticus-vscode | Build and test Power BI models in VS Code, alongside an AI assistant. | Editor extension | Install or run it | Can change your tenant | Free tier: The basic version is free. Pro is a paid upgrade
 - Skills for Fabric | https://github.com/microsoft/skills-for-fabric | Teach AI assistants to work with Microsoft Fabric. | AI agent tool | Install or run it | Can change your tenant

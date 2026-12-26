@@ -83,7 +83,7 @@ Nobody has signed in to these tools to confirm the access labels, so check what 
 - Rivet | https://github.com/webmd-health-services/Rivet | Manage SQL Server schema changes with PowerShell migrations. | PowerShell | Install or run it
 - SCD Merge Wizard | https://github.com/azure-player/SCD-Merge-Wizard | Create T-SQL merge statements between two tables. | Desktop app | Install or run it
 - Schema Zen | https://github.com/sethreno/schemazen | Script a SQL Server database to files and create it again. | Command line | Install or run it
-- Schema3D | https://schema3d.com | Explore a database schema in 3D from pasted T-SQL. | Web | Paste or type: not tested
+- Schema3D | https://schema3d.com | Explore a database schema in 3D from pasted T-SQL. | Web | Paste or type: sends to another service
 - SchemaSmith | https://github.com/Schema-Smith/SchemaSmith | Deploy database structure from files. | Command line | Install or run it | Free tier: Community edition. Paid edition adds more
 - Setup SSIS DevOps Tools action | https://github.com/jonlabelle/setup-ssis-devops-tools | Install Microsoft's SSIS DevOps Tools in GitHub Actions. | Command line | Install or run it
 - SolarWinds free tools | https://www.solarwinds.com/free-tools | Small tools for networks, Active Directory, Windows event logs and SQL Server. | Desktop app | Install or run it | Includes: Access Rights Auditor, Admin Bundle for Active Directory, Advanced Subnet Calculator, DBA xPress, Event Log Forwarder for Windows, Flow Tool Bundle, FTP Voyager, GNS3 Network Emulator, Kiwi Syslog Server Free Edition, NetFlow Configurator, Permissions Analyzer for Active Directory, Plan Explorer, SFTP/SCP Server, Solar-PuTTY, TFTP Server, Traceroute NG
