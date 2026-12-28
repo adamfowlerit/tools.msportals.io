@@ -53,7 +53,6 @@ const state = { q:"", access:"", type:"", price:"", maker:"" };
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 
 const search = document.getElementById("q"), clear = document.getElementById("clear");
-const count = test => tools.filter(test).length;
 
 // Products are pills: pick any number to see tools in all of them, or pick one again to switch it off
 tools.forEach(t => { if (t.i) t.t.push("Bundles"); }); // sites and suites that name several tools
@@ -69,17 +68,27 @@ const pills = Object.keys(tagCounts).sort((a, b) => tagCounts[b] - tagCounts[a])
 });
 document.getElementById("tags").append(...pills);
 
-// Everything else is a dropdown
+// Everything else is a dropdown. Each test says whether a tool fits a dropdown's choice
+const fits = {
+  type: (t, v) => t.k === v,
+  access: (t, v) => t.a === v,
+  maker: (t, v) => (v === "ms") === t.m,
+  price: (t, v) => (v === "tier") === Boolean(t.f)
+};
 const selects = ["type", "access", "maker", "price"].map(key => document.getElementById(key));
 function options(key, all, items) {
   const box = document.getElementById(key);
-  box.append(new Option(all, ""), ...items.filter(([, , n]) => n).map(([value, label, n]) => new Option(`${label} (${n})`, value)));
+  box.append(new Option(all, ""), ...items.filter(([value]) => tools.some(t => fits[key](t, value))).map(([value, label]) => {
+    const o = new Option(label, value);
+    o.dataset.label = label; // render() adds the count
+    return o;
+  }));
   box.onchange = () => { state[key] = box.value; update(); };
 }
-options("type", "Any type", [...new Set(tools.map(t => t.k))].sort().map(k => [k, k, count(t => t.k === k)]));
-options("access", "Any access", Object.entries(ACCESS).map(([k, v]) => [k, v, count(t => t.a === k)]));
-options("maker", "Anyone", [["ms", "Microsoft", count(t => t.m)], ["community", "Community and vendors", count(t => !t.m)]]);
-options("price", "Any price", [["free", "No paid tier seen", count(t => !t.f)], ["tier", "Free tier, paid options", count(t => t.f)]]);
+options("type", "Any type", [...new Set(tools.map(t => t.k))].sort().map(k => [k, k]));
+options("access", "Any access", Object.entries(ACCESS));
+options("maker", "Anyone", [["ms", "Microsoft"], ["community", "Community and vendors"]]);
+options("price", "Any price", [["free", "No paid tier seen"], ["tier", "Free tier, paid options"]]);
 
 // The search and filters go in the address, so a view can be shared: ?q=mfa&product=entra&product=intune&type=web
 const slug = text => text.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -171,13 +180,10 @@ const matches = (t, words) => words.every(w => (t.n + " " + t.c.map(c => c[0]).j
 
 function render() {
   const words = state.q.split(/\s+/).filter(Boolean);
-  const shown = tools.filter(t =>
-    [...picked].every(tag => t.t.includes(tag)) &&
-    (!state.access || t.a === state.access) &&
-    (!state.type || t.k === state.type) &&
-    (!state.maker || (state.maker === "ms") === t.m) &&
-    (!state.price || (state.price === "tier") === Boolean(t.f)) &&
-    matches(t, words));
+  const found = tools.filter(t => [...picked].every(tag => t.t.includes(tag)) && matches(t, words));
+  // Tools that fit the search, the products and every dropdown, or every dropdown but one
+  const fitting = except => found.filter(t => selects.every(({ id }) => id === except || !state[id] || fits[id](t, state[id])));
+  const shown = fitting();
   // Each pill counts the tools left if it is picked too, and one that would leave none is switched off
   pills.forEach(b => {
     const on = picked.has(b.value), left = shown.filter(t => t.t.includes(b.value)).length;
@@ -185,7 +191,17 @@ function render() {
     b.lastChild.textContent = left;
     b.disabled = !on && !left;
   });
-  selects.forEach(s => { s.value = state[s.id]; s.classList.toggle("on", Boolean(s.value)); });
+  // Each dropdown choice counts the tools left if it is picked, and one that would leave none is switched off
+  selects.forEach(s => {
+    const rest = fitting(s.id);
+    [...s.options].filter(o => o.value).forEach(o => {
+      const left = rest.filter(t => fits[s.id](t, o.value)).length;
+      o.text = `${o.dataset.label} (${left})`;
+      o.disabled = !left && o.value !== state[s.id];
+    });
+    s.value = state[s.id];
+    s.classList.toggle("on", Boolean(s.value));
+  });
   clear.hidden = !picked.size && !Object.values(state).some(Boolean);
   document.getElementById("count").textContent = `${shown.length} of ${tools.length} tools` + (picked.size ? ` (in ${[...picked].join(" and ")})` : "");
   const drawCard = t => {
